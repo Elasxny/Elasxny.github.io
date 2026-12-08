@@ -1,4 +1,4 @@
-const VERSION = "1789638949910";const preCache = ["/images/taichi.png","/images/banner.webp","/css/loader.css","/css/style.css","/js/script.js"];const cacheDomain = [
+const VERSION = "1796748225182";const preCache = ["/images/taichi.png","/images/hero-mesh.svg","/css/loader.css","/css/style.css","/js/script.js"];const cacheDomain = [
   "fonts.googleapis.com",
   "npm.webcache.cn",
   "unpkg.com",
