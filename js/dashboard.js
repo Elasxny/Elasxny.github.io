@@ -65,4 +65,15 @@
       document.querySelector('#sub-nav .dark-mode-btn')?.click();
     });
   }
+
+  const categoryStat = document.querySelector('.sidebar-state-category');
+  if (categoryStat && !categoryStat.querySelector('a')) {
+    const link = document.createElement('a');
+    link.href = '/categories/';
+    link.style.color = 'inherit';
+    link.style.textDecoration = 'none';
+    link.setAttribute('aria-label', '查看文章分类');
+    while (categoryStat.firstChild) link.appendChild(categoryStat.firstChild);
+    categoryStat.appendChild(link);
+  }
 })();

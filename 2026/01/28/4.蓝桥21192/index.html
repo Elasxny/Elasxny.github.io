@@ -12,15 +12,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap" media="print" onload="this.media='all'">
     <link rel="preload" href="//at.alicdn.com/t/c/font_4552607_ex15nbittbh.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-    <meta name="description" content="通过对字符串s进行遍历，判断当前字符是否在res中出现过，如果没有出现过，就将其加入res中；如果出现过，就将其从res中删除。   易得，res中剩余的字符就是不重复的字符，其长度就是不重复字符的个数。 代码如下 12345678910111213141516171819202122232425262728293031#include &lt;iostream&gt;    #include &amp;">
+    <meta name="description" content="蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="蓝桥21192">
 <meta property="og:url" content="https://elasxny.github.io/2026/01/28/4.%E8%93%9D%E6%A1%A521192/index.html">
 <meta property="og:site_name" content="Elasxny">
-<meta property="og:description" content="通过对字符串s进行遍历，判断当前字符是否在res中出现过，如果没有出现过，就将其加入res中；如果出现过，就将其从res中删除。   易得，res中剩余的字符就是不重复的字符，其长度就是不重复字符的个数。 代码如下 12345678910111213141516171819202122232425262728293031#include &lt;iostream&gt;    #include &amp;">
+<meta property="og:description" content="蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-01-28T11:31:35.000Z">
-<meta property="article:modified_time" content="2026-01-29T12:52:04.306Z">
+<meta property="article:modified_time" content="2026-12-09T05:29:12.147Z">
 <meta property="article:author" content="熄灭月亮陷入你">
 <meta property="article:tag" content="蓝桥">
 <meta name="twitter:card" content="summary">
@@ -74,9 +74,8 @@
   </nav>
 </div>
 <header id="header" aria-label="Site header">
-        <picture>
-        </picture>
-          <img  fetchpriority="high" src="/images/hero-mesh.svg" alt="蓝桥21192">
+    <picture></picture>
+    <img  fetchpriority="high" src="/covers/abstract-violet.svg" alt="蓝桥21192">
   <div id="header-outer">
     <div id="header-title">
           <span id="logo">
@@ -110,7 +109,7 @@
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
-    <div class="sidebar-state-number">0</div>
+    <div class="sidebar-state-number">4</div>
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
@@ -170,7 +169,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-01-28T11:31:35.000Z" itemprop="datePublished">2026-01-28</time>
-    <time style="display: none;" id="post-update-time">2026-01-29</time>
+    <time style="display: none;" id="post-update-time">2026-12-09</time>
   </span>
 </div>
 
@@ -179,7 +178,12 @@
     <div class="hr-line"></div>
     
     <div class="e-content article-entry" itemprop="articleBody">
-        <p>通过对字符串s进行遍历，判断当前字符是否在res中出现过，如果没有出现过，就将其加入res中；如果出现过，就将其从res中删除。  </p>
+        <p>蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。</p>
+<span id="more"></span>
+
+
+
+<p>通过对字符串s进行遍历，判断当前字符是否在res中出现过，如果没有出现过，就将其加入res中；如果出现过，就将其从res中删除。  </p>
 <p>易得，res中剩余的字符就是不重复的字符，其长度就是不重复字符的个数。</p>
 <p>代码如下</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br></pre></td><td class="code"><pre><span class="line">#include &lt;iostream&gt;</span><br><span class="line">    #include &lt;string&gt;   </span><br><span class="line">    using namespace std;</span><br><span class="line">    int n;</span><br><span class="line">    string s,res;</span><br><span class="line">    int main()</span><br><span class="line">    &#123;</span><br><span class="line">        cin &gt;&gt; n &gt;&gt; s;</span><br><span class="line">    </span><br><span class="line">        for (int i = 0; i &lt; n; i++) &#123;</span><br><span class="line">            auto pos = res.find(s[i]);</span><br><span class="line">		</span><br><span class="line">            if (pos== string::npos) &#123;</span><br><span class="line">                //no</span><br><span class="line">                res = res + s[i];</span><br><span class="line">				</span><br><span class="line">          </span><br><span class="line">            &#125;</span><br><span class="line">            else &#123;</span><br><span class="line">                //yes</span><br><span class="line">                </span><br><span class="line">                res.erase(pos,1);</span><br><span class="line">            &#125;</span><br><span class="line"></span><br><span class="line">        &#125;</span><br><span class="line">        cout &lt;&lt;  res.size() &lt;&lt; endl;</span><br><span class="line">        return 0;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">    &#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
@@ -203,14 +207,15 @@
 
     </div>
     <footer class="article-footer">
-      
+        <a class="article-category-link" href="/categories/%E7%AE%97%E6%B3%95%E9%A2%98%E8%A7%A3/" title="算法题解" data-aos="zoom-in">算法题解</a>
+
         <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item" data-aos="zoom-in"><a class="article-tag-list-link" href="/tags/%E8%93%9D%E6%A1%A5/" rel="tag" title="蓝桥">蓝桥</a></li></ul>
 
     </footer>
   </div>
     <nav id="article-nav" aria-label="Article navigation" data-aos="fade-up">
       <div class="article-nav-link-wrap left">
-            <img data-src="/covers/furina-01.jpg" data-sizes="auto" alt="蓝桥21215" class="lazyload">
+          <img data-src="/covers/abstract-mint.svg" data-sizes="auto" alt="蓝桥21215" class="lazyload">
         <a href="/2026/01/29/5.%E8%93%9D%E6%A1%A521215/" aria-label="前一篇: 蓝桥21215" title="前一篇: 蓝桥21215"></a>
         <div class="article-nav-caption">前一篇</div>
         <h3 class="article-nav-title">
@@ -218,7 +223,7 @@
         </h3>
       </div>
     <div class="article-nav-link-wrap right">
-          <img data-src="/covers/furina-02.jpg" data-sizes="auto" alt="杭电2092解题思路" class="lazyload">
+        <img data-src="/covers/furina-07.jpg" data-sizes="auto" alt="杭电2092解题思路" class="lazyload">
       <a href="/2026/01/25/3.%E6%9D%AD%E7%94%B52092%E8%A7%A3%E9%A2%98%E6%80%9D%E8%B7%AF/" aria-label="后一篇: 杭电2092解题思路"  title="后一篇: 杭电2092解题思路"></a>
       <div class="article-nav-caption">后一篇</div>
       <h3 class="article-nav-title">
@@ -249,7 +254,7 @@
       </div>
       <div>
         <span class="icon-brush"></span>
-        7.9k
+        8.3k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
         00:44
@@ -289,7 +294,7 @@
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
-    <div class="sidebar-state-number">0</div>
+    <div class="sidebar-state-number">4</div>
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
@@ -373,12 +378,12 @@
           author: "熄灭月亮陷入你",
           title: "蓝桥21192",
           url: "https://elasxny.github.io/2026/01/28/4.%E8%93%9D%E6%A1%A521192/",
-          excerpt: "",
-          description: "",
-          stripContent: "通过对字符串s进行遍历，判断当前字符是否在res中出现过，如果没有出现过，就将其加入res中；如果出现过，就将其从res中删除。   易得，res中剩余的字符就是不重复的字符，其长度就是不重复字符的个数。 代码如下 12345678910111213141516171819202122232425262728293031#include &amp;lt;iostream&amp;gt;    #include &amp;lt;string&amp;gt;       using namespace std;    int n;",
+          excerpt: "蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。",
+          description: "蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。",
+          stripContent: "蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。     通过对字符串s进行遍历，判断当前字符是否在res中出现过，如果没有出现过，就将其加入res中；如果出现过，就将其从res中删除。   易得，res中剩余的字符就是不重复的字符，其长度就是不重复字符的个数。 代码如下 12345678910111213141516171819202122232425262728293031#include &amp;lt;iostream&amp;gt;    #include &amp;lt;string&amp;gt;    ",
           date: "Wed Jan 28 2026 19:31:35 GMT+0800",
-          updated: "Thu Jan 29 2026 20:52:04 GMT+0800",
-          cover: "/images/hero-mesh.svg",
+          updated: "Wed Dec 09 2026 13:29:12 GMT+0800",
+          cover: "/covers/abstract-violet.svg",
         };
       </script>
         

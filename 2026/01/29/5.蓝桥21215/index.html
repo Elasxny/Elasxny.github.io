@@ -12,15 +12,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap" media="print" onload="this.media='all'">
     <link rel="preload" href="//at.alicdn.com/t/c/font_4552607_ex15nbittbh.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-    <meta name="description" content="求最大公因数gcd（） 123456789int gcd(int b, int a) &#123;    while (b !&#x3D; 0) &#123;        int temp &#x3D; b;        b &#x3D; a % b;        a &#x3D; temp;    &#125;    return a;&#125;   完整代码 123456789101112131415161718192021">
+    <meta name="description" content="蓝桥杯练习记录：最大公因数的实现与欧几里得算法。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="蓝桥21215">
 <meta property="og:url" content="https://elasxny.github.io/2026/01/29/5.%E8%93%9D%E6%A1%A521215/index.html">
 <meta property="og:site_name" content="Elasxny">
-<meta property="og:description" content="求最大公因数gcd（） 123456789int gcd(int b, int a) &#123;    while (b !&#x3D; 0) &#123;        int temp &#x3D; b;        b &#x3D; a % b;        a &#x3D; temp;    &#125;    return a;&#125;   完整代码 123456789101112131415161718192021">
+<meta property="og:description" content="蓝桥杯练习记录：最大公因数的实现与欧几里得算法。">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-01-29T12:48:38.000Z">
-<meta property="article:modified_time" content="2026-01-30T03:03:52.251Z">
+<meta property="article:modified_time" content="2026-12-09T05:29:13.476Z">
 <meta property="article:author" content="熄灭月亮陷入你">
 <meta property="article:tag" content="蓝桥">
 <meta name="twitter:card" content="summary">
@@ -74,9 +74,8 @@
   </nav>
 </div>
 <header id="header" aria-label="Site header">
-        <picture>
-        </picture>
-          <img  fetchpriority="high" src="/images/hero-mesh.svg" alt="蓝桥21215">
+    <picture></picture>
+    <img  fetchpriority="high" src="/covers/abstract-mint.svg" alt="蓝桥21215">
   <div id="header-outer">
     <div id="header-title">
           <span id="logo">
@@ -110,7 +109,7 @@
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
-    <div class="sidebar-state-number">0</div>
+    <div class="sidebar-state-number">4</div>
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
@@ -170,7 +169,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-01-29T12:48:38.000Z" itemprop="datePublished">2026-01-29</time>
-    <time style="display: none;" id="post-update-time">2026-01-30</time>
+    <time style="display: none;" id="post-update-time">2026-12-09</time>
   </span>
 </div>
 
@@ -179,7 +178,12 @@
     <div class="hr-line"></div>
     
     <div class="e-content article-entry" itemprop="articleBody">
-        <p>求最大公因数gcd（）</p>
+        <p>蓝桥杯练习记录：最大公因数的实现与欧几里得算法。</p>
+<span id="more"></span>
+
+
+
+<p>求最大公因数gcd（）</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">int gcd(int b, int a) &#123;</span><br><span class="line">    while (b != 0) &#123;</span><br><span class="line">        int temp = b;</span><br><span class="line">        b = a % b;</span><br><span class="line">        a = temp;</span><br><span class="line">    &#125;</span><br><span class="line">    return a;</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
 
@@ -195,14 +199,15 @@
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br></pre></td><td class="code"><pre><span class="line">int main()</span><br><span class="line">&#123;</span><br><span class="line">    int res = 0;</span><br><span class="line">    for (int i = 1; i &lt;= 987; i++) &#123;</span><br><span class="line">        if (i % 2 == 0) &#123;</span><br><span class="line"></span><br><span class="line">            </span><br><span class="line"></span><br><span class="line">            for (int k = 1; k &lt;= (i * 2025) / 2; k++) &#123;</span><br><span class="line">                if (gcd(k, i * 2025 - k) == 1 &amp;&amp; i * 2025 - k&lt;1000000) &#123;</span><br><span class="line">                    res += 1;</span><br><span class="line">                &#125;</span><br><span class="line"></span><br><span class="line">            &#125;</span><br><span class="line"></span><br><span class="line">        &#125;</span><br><span class="line">        </span><br><span class="line">        else &#123;</span><br><span class="line"></span><br><span class="line">            for (int j = 1; j &lt;= (i * 2025-1)/2; j++) &#123;</span><br><span class="line">                if (gcd(j, i * 2025 - j) == 1&amp;&amp; i * 2025 - j &lt; 1000000) &#123;</span><br><span class="line">                    res += 1;</span><br><span class="line">                &#125;</span><br><span class="line"></span><br><span class="line">            &#125;</span><br><span class="line">        &#125;</span><br><span class="line"></span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"></span><br><span class="line">	cout &lt;&lt; res &lt;&lt; endl;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
     </div>
     <footer class="article-footer">
-      
+        <a class="article-category-link" href="/categories/%E7%AE%97%E6%B3%95%E9%A2%98%E8%A7%A3/" title="算法题解" data-aos="zoom-in">算法题解</a>
+
         <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item" data-aos="zoom-in"><a class="article-tag-list-link" href="/tags/%E8%93%9D%E6%A1%A5/" rel="tag" title="蓝桥">蓝桥</a></li></ul>
 
     </footer>
   </div>
     <nav id="article-nav" aria-label="Article navigation" data-aos="fade-up">
       <div class="article-nav-link-wrap left">
-            <img data-src="/covers/furina-05.jpg" data-sizes="auto" alt="C++专用语法" class="lazyload">
+          <img data-src="/covers/furina-02.jpg" data-sizes="auto" alt="C++专用语法" class="lazyload">
         <a href="/2026/01/29/6.C-%E4%B8%93%E7%94%A8%E8%AF%AD%E6%B3%95/" aria-label="前一篇: C++专用语法" title="前一篇: C++专用语法"></a>
         <div class="article-nav-caption">前一篇</div>
         <h3 class="article-nav-title">
@@ -210,7 +215,7 @@
         </h3>
       </div>
     <div class="article-nav-link-wrap right">
-          <img data-src="/covers/furina-06.jpg" data-sizes="auto" alt="蓝桥21192" class="lazyload">
+        <img data-src="/covers/abstract-violet.svg" data-sizes="auto" alt="蓝桥21192" class="lazyload">
       <a href="/2026/01/28/4.%E8%93%9D%E6%A1%A521192/" aria-label="后一篇: 蓝桥21192"  title="后一篇: 蓝桥21192"></a>
       <div class="article-nav-caption">后一篇</div>
       <h3 class="article-nav-title">
@@ -241,7 +246,7 @@
       </div>
       <div>
         <span class="icon-brush"></span>
-        7.9k
+        8.3k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
         00:44
@@ -281,7 +286,7 @@
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
-    <div class="sidebar-state-number">0</div>
+    <div class="sidebar-state-number">4</div>
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
@@ -365,12 +370,12 @@
           author: "熄灭月亮陷入你",
           title: "蓝桥21215",
           url: "https://elasxny.github.io/2026/01/29/5.%E8%93%9D%E6%A1%A521215/",
-          excerpt: "",
-          description: "",
-          stripContent: "求最大公因数gcd（） 123456789int gcd(int b, int a) &amp;#123;    while (b != 0) &amp;#123;        int temp = b;        b = a % b;        a = temp;    &amp;#125;    return a;&amp;#125;   完整代码 123456789101112131415161718192021222324252627#include &amp;lt;iostream&amp;gt;using namespa",
+          excerpt: "蓝桥杯练习记录：最大公因数的实现与欧几里得算法。",
+          description: "蓝桥杯练习记录：最大公因数的实现与欧几里得算法。",
+          stripContent: "蓝桥杯练习记录：最大公因数的实现与欧几里得算法。     求最大公因数gcd（） 123456789int gcd(int b, int a) &amp;#123;    while (b != 0) &amp;#123;        int temp = b;        b = a % b;        a = temp;    &amp;#125;    return a;&amp;#125;   完整代码 123456789101112131415161718192021222324252627#include ",
           date: "Thu Jan 29 2026 20:48:38 GMT+0800",
-          updated: "Fri Jan 30 2026 11:03:52 GMT+0800",
-          cover: "/images/hero-mesh.svg",
+          updated: "Wed Dec 09 2026 13:29:13 GMT+0800",
+          cover: "/covers/abstract-mint.svg",
         };
       </script>
         

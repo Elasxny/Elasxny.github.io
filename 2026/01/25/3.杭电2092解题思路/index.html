@@ -12,18 +12,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap" media="print" onload="this.media='all'">
     <link rel="preload" href="//at.alicdn.com/t/c/font_4552607_ex15nbittbh.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-    <meta name="description" content="把x表示为两个完全平方数的和，即x&#x3D;a^2+b^2，其中a,b为整数。是完全平方数的和，当且仅当x为偶数，且x的平方根为整数。先判断是否为完全平方数，再判断是否为两个完全平方数的和。 1234567891011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556">
+    <meta name="description" content="杭电 2092 解题思路：判断整数能否表示为两个完全平方数之和。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="杭电2092解题思路">
 <meta property="og:url" content="https://elasxny.github.io/2026/01/25/3.%E6%9D%AD%E7%94%B52092%E8%A7%A3%E9%A2%98%E6%80%9D%E8%B7%AF/index.html">
 <meta property="og:site_name" content="Elasxny">
-<meta property="og:description" content="把x表示为两个完全平方数的和，即x&#x3D;a^2+b^2，其中a,b为整数。是完全平方数的和，当且仅当x为偶数，且x的平方根为整数。先判断是否为完全平方数，再判断是否为两个完全平方数的和。 1234567891011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556">
+<meta property="og:description" content="杭电 2092 解题思路：判断整数能否表示为两个完全平方数之和。">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://elasxny.github.io/2026/01/25/3.%E6%9D%AD%E7%94%B52092%E8%A7%A3%E9%A2%98%E6%80%9D%E8%B7%AF/image-2.png">
 <meta property="og:image" content="https://elasxny.github.io/2026/01/25/3.%E6%9D%AD%E7%94%B52092%E8%A7%A3%E9%A2%98%E6%80%9D%E8%B7%AF/image.png">
 <meta property="og:image" content="https://elasxny.github.io/2026/01/25/3.%E6%9D%AD%E7%94%B52092%E8%A7%A3%E9%A2%98%E6%80%9D%E8%B7%AF/image-1.png">
 <meta property="article:published_time" content="2026-01-25T13:27:20.000Z">
-<meta property="article:modified_time" content="2026-01-29T12:52:02.590Z">
+<meta property="article:modified_time" content="2026-12-09T05:29:11.256Z">
 <meta property="article:author" content="熄灭月亮陷入你">
 <meta property="article:tag" content="杭电">
 <meta name="twitter:card" content="summary">
@@ -78,9 +78,8 @@
   </nav>
 </div>
 <header id="header" aria-label="Site header">
-        <picture>
-        </picture>
-          <img  fetchpriority="high" src="/images/hero-mesh.svg" alt="杭电2092解题思路">
+    <picture></picture>
+    <img  fetchpriority="high" src="/covers/furina-07.jpg" alt="杭电2092解题思路">
   <div id="header-outer">
     <div id="header-title">
           <span id="logo">
@@ -114,7 +113,7 @@
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
-    <div class="sidebar-state-number">0</div>
+    <div class="sidebar-state-number">4</div>
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
@@ -174,7 +173,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-01-25T13:27:20.000Z" itemprop="datePublished">2026-01-25</time>
-    <time style="display: none;" id="post-update-time">2026-01-29</time>
+    <time style="display: none;" id="post-update-time">2026-12-09</time>
   </span>
 </div>
 
@@ -183,7 +182,12 @@
     <div class="hr-line"></div>
     
     <div class="e-content article-entry" itemprop="articleBody">
-        <p>把x表示为两个完全平方数的和，即x&#x3D;a^2+b^2，其中a,b为整数。<br>是完全平方数的和，当且仅当x为偶数，且x的平方根为整数。<br>先判断是否为完全平方数，再判断是否为两个完全平方数的和。</p>
+        <p>杭电 2092 解题思路：判断整数能否表示为两个完全平方数之和。</p>
+<span id="more"></span>
+
+
+
+<p>把x表示为两个完全平方数的和，即x&#x3D;a^2+b^2，其中a,b为整数。<br>是完全平方数的和，当且仅当x为偶数，且x的平方根为整数。<br>先判断是否为完全平方数，再判断是否为两个完全平方数的和。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br><span class="line">69</span><br><span class="line">70</span><br><span class="line">71</span><br><span class="line">72</span><br><span class="line">73</span><br><span class="line">74</span><br><span class="line">75</span><br><span class="line">76</span><br><span class="line">77</span><br><span class="line">78</span><br><span class="line">79</span><br><span class="line">80</span><br><span class="line">81</span><br></pre></td><td class="code"><pre><span class="line">#include &lt;iostream&gt;</span><br><span class="line">#include &lt;vector&gt;</span><br><span class="line">#include &lt;string&gt;</span><br><span class="line"></span><br><span class="line">using namespace std;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"></span><br><span class="line">int n,m,a,pingfang;</span><br><span class="line">vector&lt;string&gt; v ;</span><br><span class="line">vector&lt;int&gt; ptr ;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"></span><br><span class="line"></span><br><span class="line"></span><br><span class="line"></span><br><span class="line">int Seek(int a, int b) &#123;</span><br><span class="line">    ptr.clear();</span><br><span class="line">    pingfang = a * a - 2 * b;</span><br><span class="line">    if (pingfang &lt; 0) &#123;</span><br><span class="line">		return 1;</span><br><span class="line">    &#125;</span><br><span class="line">    for (int i = 1; i &lt;= 100003; i++)</span><br><span class="line">    &#123;</span><br><span class="line">        ptr.push_back(i * i);</span><br><span class="line">        if(i*i== pingfang) &#123;</span><br><span class="line">            return 0;</span><br><span class="line">		&#125;</span><br><span class="line">        if (i * i &gt; pingfang) &#123;</span><br><span class="line">            ptr.pop_back();</span><br><span class="line">            break;</span><br><span class="line">        &#125;</span><br><span class="line">        </span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    for (int i = 0; i &lt; ptr.size(); i++) &#123;</span><br><span class="line">        for (int j = i; j &lt; ptr.size(); j++) &#123;</span><br><span class="line">            if (ptr[i] + ptr[j] == pingfang) &#123;</span><br><span class="line">                return 0;</span><br><span class="line">            &#125;</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line">    </span><br><span class="line"></span><br><span class="line">    return 1;</span><br><span class="line"></span><br><span class="line">    </span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">int main()</span><br><span class="line">&#123;</span><br><span class="line">    while (cin &gt;&gt; n &gt;&gt; m) &#123;</span><br><span class="line"></span><br><span class="line">        if (n == 0 &amp;&amp; m == 0) &#123;</span><br><span class="line">            break;</span><br><span class="line">        &#125;</span><br><span class="line">        </span><br><span class="line">		a = Seek(n, m);</span><br><span class="line"></span><br><span class="line">        if (a == 1) &#123;</span><br><span class="line">            v.push_back(&quot;No&quot;);</span><br><span class="line"></span><br><span class="line">        &#125;</span><br><span class="line">        if (a == 0) &#123;</span><br><span class="line">            v.push_back(&quot;Yes&quot;);</span><br><span class="line">        &#125;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">    for (int i = 0; i &lt; v.size(); i++) &#123;</span><br><span class="line">        cout &lt;&lt; v[i] &lt;&lt; endl;</span><br><span class="line"></span><br><span class="line">	&#125;</span><br><span class="line"></span><br><span class="line">    return 0;</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
 <p>后发现时间超出限制，改变思路</p>
@@ -203,14 +207,15 @@
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line"></span><br><span class="line"></span><br><span class="line"></span><br><span class="line"></span><br><span class="line">int main()</span><br><span class="line">&#123;</span><br><span class="line">    int m, n;</span><br><span class="line">    while (cin &gt;&gt; m &gt;&gt; n)</span><br><span class="line">    &#123;</span><br><span class="line">        if (m == 0 &amp;&amp; n == 0)</span><br><span class="line">            break;</span><br><span class="line">        if (m * m - 4 * n &gt;= 0 &amp;&amp; (int)sqrt(m * m - 4 * n) == sqrt(m * m - 4 * n))</span><br><span class="line">            cout &lt;&lt; &quot;Yes&quot; &lt;&lt; endl;//</span><br><span class="line">        else</span><br><span class="line">            cout &lt;&lt; &quot;No&quot; &lt;&lt; endl;</span><br><span class="line">    &#125;</span><br><span class="line">    return 0;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"></span><br></pre></td></tr></table></figure>
     </div>
     <footer class="article-footer">
-      
+        <a class="article-category-link" href="/categories/%E7%AE%97%E6%B3%95%E9%A2%98%E8%A7%A3/" title="算法题解" data-aos="zoom-in">算法题解</a>
+
         <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item" data-aos="zoom-in"><a class="article-tag-list-link" href="/tags/%E6%9D%AD%E7%94%B5/" rel="tag" title="杭电">杭电</a></li></ul>
 
     </footer>
   </div>
     <nav id="article-nav" aria-label="Article navigation" data-aos="fade-up">
       <div class="article-nav-link-wrap left">
-            <img data-src="/covers/furina-06.jpg" data-sizes="auto" alt="蓝桥21192" class="lazyload">
+          <img data-src="/covers/abstract-violet.svg" data-sizes="auto" alt="蓝桥21192" class="lazyload">
         <a href="/2026/01/28/4.%E8%93%9D%E6%A1%A521192/" aria-label="前一篇: 蓝桥21192" title="前一篇: 蓝桥21192"></a>
         <div class="article-nav-caption">前一篇</div>
         <h3 class="article-nav-title">
@@ -218,7 +223,7 @@
         </h3>
       </div>
     <div class="article-nav-link-wrap right">
-          <img data-src="/covers/furina-05.jpg" data-sizes="auto" alt="解锁所有媒体流" class="lazyload">
+        <img data-src="/covers/abstract-blue.svg" data-sizes="auto" alt="解锁所有媒体流" class="lazyload">
       <a href="/2026/01/24/2.%E8%A7%A3%E9%94%81%E6%89%80%E6%9C%89%E5%AA%92%E4%BD%93%E6%B5%81/" aria-label="后一篇: 解锁所有媒体流"  title="后一篇: 解锁所有媒体流"></a>
       <div class="article-nav-caption">后一篇</div>
       <h3 class="article-nav-title">
@@ -249,7 +254,7 @@
       </div>
       <div>
         <span class="icon-brush"></span>
-        7.9k
+        8.3k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
         00:44
@@ -289,7 +294,7 @@
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
-    <div class="sidebar-state-number">0</div>
+    <div class="sidebar-state-number">4</div>
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
@@ -373,12 +378,12 @@
           author: "熄灭月亮陷入你",
           title: "杭电2092解题思路",
           url: "https://elasxny.github.io/2026/01/25/3.%E6%9D%AD%E7%94%B52092%E8%A7%A3%E9%A2%98%E6%80%9D%E8%B7%AF/",
-          excerpt: "",
-          description: "",
-          stripContent: "把x表示为两个完全平方数的和，即x&amp;#x3D;a^2+b^2，其中a,b为整数。是完全平方数的和，当且仅当x为偶数，且x的平方根为整数。先判断是否为完全平方数，再判断是否为两个完全平方数的和。 123456789101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081",
+          excerpt: "杭电 2092 解题思路：判断整数能否表示为两个完全平方数之和。",
+          description: "杭电 2092 解题思路：判断整数能否表示为两个完全平方数之和。",
+          stripContent: "杭电 2092 解题思路：判断整数能否表示为两个完全平方数之和。     把x表示为两个完全平方数的和，即x&amp;#x3D;a^2+b^2，其中a,b为整数。是完全平方数的和，当且仅当x为偶数，且x的平方根为整数。先判断是否为完全平方数，再判断是否为两个完全平方数的和。 12345678910111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626",
           date: "Sun Jan 25 2026 21:27:20 GMT+0800",
-          updated: "Thu Jan 29 2026 20:52:02 GMT+0800",
-          cover: "/images/hero-mesh.svg",
+          updated: "Wed Dec 09 2026 13:29:11 GMT+0800",
+          cover: "/covers/furina-07.jpg",
         };
       </script>
         

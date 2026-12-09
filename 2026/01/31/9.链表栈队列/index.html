@@ -12,17 +12,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap" media="print" onload="this.media='all'">
     <link rel="preload" href="//at.alicdn.com/t/c/font_4552607_ex15nbittbh.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-    <meta name="description" content="链表链表是一种物理存储结构上非连续存储结构，数据元素的逻辑顺序是通过链表中的指针链接次序实现的 。 因此无法使用下标访问链表中的元素，只能从前往后遍历链表。 单链表遍历123for (ListNode* p &#x3D; head; p !&#x3D; nullptr; p &#x3D; p-&gt;next) &#123;    std::cout &lt;&lt; p-&gt;val &lt;&lt; std::endl;">
+    <meta name="description" content="梳理链表、栈与队列的结构特点、遍历方式和常见操作。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="链表栈队列">
 <meta property="og:url" content="https://elasxny.github.io/2026/01/31/9.%E9%93%BE%E8%A1%A8%E6%A0%88%E9%98%9F%E5%88%97/index.html">
 <meta property="og:site_name" content="Elasxny">
-<meta property="og:description" content="链表链表是一种物理存储结构上非连续存储结构，数据元素的逻辑顺序是通过链表中的指针链接次序实现的 。 因此无法使用下标访问链表中的元素，只能从前往后遍历链表。 单链表遍历123for (ListNode* p &#x3D; head; p !&#x3D; nullptr; p &#x3D; p-&gt;next) &#123;    std::cout &lt;&lt; p-&gt;val &lt;&lt; std::endl;">
+<meta property="og:description" content="梳理链表、栈与队列的结构特点、遍历方式和常见操作。">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://elasxny.github.io/2026/01/31/9.%E9%93%BE%E8%A1%A8%E6%A0%88%E9%98%9F%E5%88%97/xw_20260204225503.png">
 <meta property="og:image" content="https://elasxny.github.io/2026/01/31/9.%E9%93%BE%E8%A1%A8%E6%A0%88%E9%98%9F%E5%88%97/xw_20260204225503.png">
 <meta property="article:published_time" content="2026-01-31T08:54:52.000Z">
-<meta property="article:modified_time" content="2026-02-05T15:04:12.964Z">
+<meta property="article:modified_time" content="2026-12-09T05:29:38.314Z">
 <meta property="article:author" content="熄灭月亮陷入你">
 <meta property="article:tag" content="个人博客">
 <meta property="article:tag" content="技术笔记">
@@ -80,9 +80,8 @@
   </nav>
 </div>
 <header id="header" aria-label="Site header">
-        <picture>
-        </picture>
-          <img  fetchpriority="high" src="/images/hero-mesh.svg" alt="链表栈队列">
+    <picture></picture>
+    <img  fetchpriority="high" src="/covers/abstract-violet.svg" alt="链表栈队列">
   <div id="header-outer">
     <div id="header-title">
           <span id="logo">
@@ -116,7 +115,7 @@
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
-    <div class="sidebar-state-number">0</div>
+    <div class="sidebar-state-number">4</div>
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
@@ -176,7 +175,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-01-31T08:54:52.000Z" itemprop="datePublished">2026-01-31</time>
-    <time style="display: none;" id="post-update-time">2026-02-05</time>
+    <time style="display: none;" id="post-update-time">2026-12-09</time>
   </span>
 </div>
 
@@ -185,7 +184,10 @@
     <div class="hr-line"></div>
     
     <div class="e-content article-entry" itemprop="articleBody">
-        <h1 id="链表"><a href="#链表" class="headerlink" title="链表"></a>链表</h1><p>链表是一种物理存储结构上非连续存储结构，数据元素的逻辑顺序是通过链表中的指针链接次序实现的 。</p>
+        <p>梳理链表、栈与队列的结构特点、遍历方式和常见操作。</p>
+<span id="more"></span>
+
+<h1 id="链表"><a href="#链表" class="headerlink" title="链表"></a>链表</h1><p>链表是一种物理存储结构上非连续存储结构，数据元素的逻辑顺序是通过链表中的指针链接次序实现的 。</p>
 <p>因此无法使用下标访问链表中的元素，只能从前往后遍历链表。</p>
 <h2 id="单链表"><a href="#单链表" class="headerlink" title="单链表"></a>单链表</h2><h3 id="遍历"><a href="#遍历" class="headerlink" title="遍历"></a>遍历</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">for (ListNode* p = head; p != nullptr; p = p-&gt;next) &#123;</span><br><span class="line">    std::cout &lt;&lt; p-&gt;val &lt;&lt; std::endl;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
@@ -354,13 +356,14 @@
 
     </div>
     <footer class="article-footer">
-      
+        <a class="article-category-link" href="/categories/%E7%AE%97%E6%B3%95%E9%A2%98%E8%A7%A3/" title="算法题解" data-aos="zoom-in">算法题解</a>
+
       
     </footer>
   </div>
     <nav id="article-nav" aria-label="Article navigation" data-aos="fade-up">
       <div class="article-nav-link-wrap left">
-            <img data-src="/covers/furina-01.jpg" data-sizes="auto" alt="心得" class="lazyload">
+          <img data-src="/covers/abstract-lavender.svg" data-sizes="auto" alt="心得" class="lazyload">
         <a href="/2026/02/03/10.%E5%BF%83%E5%BE%97/" aria-label="前一篇: 心得" title="前一篇: 心得"></a>
         <div class="article-nav-caption">前一篇</div>
         <h3 class="article-nav-title">
@@ -368,7 +371,7 @@
         </h3>
       </div>
     <div class="article-nav-link-wrap right">
-          <img data-src="/covers/furina-04.jpg" data-sizes="auto" alt="acwing3498" class="lazyload">
+        <img data-src="/covers/abstract-pink.svg" data-sizes="auto" alt="acwing3498" class="lazyload">
       <a href="/2026/01/31/8.acwing3498/" aria-label="后一篇: acwing3498"  title="后一篇: acwing3498"></a>
       <div class="article-nav-caption">后一篇</div>
       <h3 class="article-nav-title">
@@ -399,7 +402,7 @@
       </div>
       <div>
         <span class="icon-brush"></span>
-        7.9k
+        8.3k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
         00:44
@@ -439,7 +442,7 @@
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
-    <div class="sidebar-state-number">0</div>
+    <div class="sidebar-state-number">4</div>
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
@@ -523,12 +526,12 @@
           author: "熄灭月亮陷入你",
           title: "链表栈队列",
           url: "https://elasxny.github.io/2026/01/31/9.%E9%93%BE%E8%A1%A8%E6%A0%88%E9%98%9F%E5%88%97/",
-          excerpt: "",
-          description: "",
-          stripContent: "链表链表是一种物理存储结构上非连续存储结构，数据元素的逻辑顺序是通过链表中的指针链接次序实现的 。 因此无法使用下标访问链表中的元素，只能从前往后遍历链表。 单链表遍历123for (ListNode* p = head; p != nullptr; p = p-&amp;gt;next) &amp;#123;    std::cout &amp;lt;&amp;lt; p-&amp;gt;val &amp;lt;&amp;lt; std::endl;&amp;#125;  头插1234567// 创建一条单链表ListNode* head = create",
+          excerpt: "梳理链表、栈与队列的结构特点、遍历方式和常见操作。",
+          description: "梳理链表、栈与队列的结构特点、遍历方式和常见操作。",
+          stripContent: "梳理链表、栈与队列的结构特点、遍历方式和常见操作。   链表链表是一种物理存储结构上非连续存储结构，数据元素的逻辑顺序是通过链表中的指针链接次序实现的 。 因此无法使用下标访问链表中的元素，只能从前往后遍历链表。 单链表遍历123for (ListNode* p = head; p != nullptr; p = p-&amp;gt;next) &amp;#123;    std::cout &amp;lt;&amp;lt; p-&amp;gt;val &amp;lt;&amp;lt; std::endl;&amp;#125;  头插1234567// 创建",
           date: "Sat Jan 31 2026 16:54:52 GMT+0800",
-          updated: "Thu Feb 05 2026 23:04:12 GMT+0800",
-          cover: "/images/hero-mesh.svg",
+          updated: "Wed Dec 09 2026 13:29:38 GMT+0800",
+          cover: "/covers/abstract-violet.svg",
         };
       </script>
         

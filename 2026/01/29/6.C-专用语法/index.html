@@ -12,17 +12,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap" media="print" onload="this.media='all'">
     <link rel="preload" href="//at.alicdn.com/t/c/font_4552607_ex15nbittbh.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-    <meta name="description" content="指针 当定义int *p &#x3D; &amp;a; 时，p指向a的地址，*p指向a的值。 1234int *p &#x3D; &amp;a;*p &#x3D; 5;  &#x2F;&#x2F; a&#x3D;5&#x2F;&#x2F;p是a的存储位置    string vector12345678910111213141516int a&#x3D;s.size() &#x2F;&#x2F;取大小int a&#x3D;s.find(&quot;orl&quot;) &#x2F;&#x2F;查找字符串，返回所在下标s.erase(2">
+    <meta name="description" content="记录 C++ 中指针、引用、模板等常用但容易混淆的语法点。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="C++专用语法">
 <meta property="og:url" content="https://elasxny.github.io/2026/01/29/6.C-%E4%B8%93%E7%94%A8%E8%AF%AD%E6%B3%95/index.html">
 <meta property="og:site_name" content="Elasxny">
-<meta property="og:description" content="指针 当定义int *p &#x3D; &amp;a; 时，p指向a的地址，*p指向a的值。 1234int *p &#x3D; &amp;a;*p &#x3D; 5;  &#x2F;&#x2F; a&#x3D;5&#x2F;&#x2F;p是a的存储位置    string vector12345678910111213141516int a&#x3D;s.size() &#x2F;&#x2F;取大小int a&#x3D;s.find(&quot;orl&quot;) &#x2F;&#x2F;查找字符串，返回所在下标s.erase(2">
+<meta property="og:description" content="记录 C++ 中指针、引用、模板等常用但容易混淆的语法点。">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://elasxny.github.io/2026/01/29/6.C-%E4%B8%93%E7%94%A8%E8%AF%AD%E6%B3%95/image.png">
 <meta property="og:image" content="https://elasxny.github.io/2026/01/29/6.C-%E4%B8%93%E7%94%A8%E8%AF%AD%E6%B3%95/image-1.png">
 <meta property="article:published_time" content="2026-01-29T12:58:02.000Z">
-<meta property="article:modified_time" content="2026-01-30T09:38:50.319Z">
+<meta property="article:modified_time" content="2026-12-09T05:29:29.081Z">
 <meta property="article:author" content="熄灭月亮陷入你">
 <meta property="article:tag" content="个人博客">
 <meta property="article:tag" content="技术笔记">
@@ -80,9 +80,8 @@
   </nav>
 </div>
 <header id="header" aria-label="Site header">
-        <picture>
-        </picture>
-          <img  fetchpriority="high" src="/images/hero-mesh.svg" alt="C++专用语法">
+    <picture></picture>
+    <img  fetchpriority="high" src="/covers/furina-02.jpg" alt="C++专用语法">
   <div id="header-outer">
     <div id="header-title">
           <span id="logo">
@@ -116,7 +115,7 @@
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
-    <div class="sidebar-state-number">0</div>
+    <div class="sidebar-state-number">4</div>
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
@@ -176,7 +175,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-01-29T12:58:02.000Z" itemprop="datePublished">2026-01-29</time>
-    <time style="display: none;" id="post-update-time">2026-01-30</time>
+    <time style="display: none;" id="post-update-time">2026-12-09</time>
   </span>
 </div>
 
@@ -185,7 +184,11 @@
     <div class="hr-line"></div>
     
     <div class="e-content article-entry" itemprop="articleBody">
-        <h1 id="指针"><a href="#指针" class="headerlink" title="指针"></a>指针</h1><hr>
+        <p>记录 C++ 中指针、引用、模板等常用但容易混淆的语法点。</p>
+<span id="more"></span>
+
+
+<h1 id="指针"><a href="#指针" class="headerlink" title="指针"></a>指针</h1><hr>
 <p>当定义<code>int *p = &amp;a; </code>时，<code>p</code>指向<code>a</code>的地址，<code>*p</code>指向<code>a</code>的值。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">int *p = &amp;a;</span><br><span class="line">*p = 5;  // a=5</span><br><span class="line">//p是a的存储位置</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
@@ -207,13 +210,14 @@
 
     </div>
     <footer class="article-footer">
-      
+        <a class="article-category-link" href="/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/" title="技术笔记" data-aos="zoom-in">技术笔记</a>
+
       
     </footer>
   </div>
     <nav id="article-nav" aria-label="Article navigation" data-aos="fade-up">
       <div class="article-nav-link-wrap left">
-            <img data-src="/covers/furina-01.jpg" data-sizes="auto" alt="prompt库" class="lazyload">
+          <img data-src="/covers/furina-01.jpg" data-sizes="auto" alt="prompt库" class="lazyload">
         <a href="/2026/01/30/7.prompt%E5%BA%93/" aria-label="前一篇: prompt库" title="前一篇: prompt库"></a>
         <div class="article-nav-caption">前一篇</div>
         <h3 class="article-nav-title">
@@ -221,7 +225,7 @@
         </h3>
       </div>
     <div class="article-nav-link-wrap right">
-          <img data-src="/covers/furina-04.jpg" data-sizes="auto" alt="蓝桥21215" class="lazyload">
+        <img data-src="/covers/abstract-mint.svg" data-sizes="auto" alt="蓝桥21215" class="lazyload">
       <a href="/2026/01/29/5.%E8%93%9D%E6%A1%A521215/" aria-label="后一篇: 蓝桥21215"  title="后一篇: 蓝桥21215"></a>
       <div class="article-nav-caption">后一篇</div>
       <h3 class="article-nav-title">
@@ -252,7 +256,7 @@
       </div>
       <div>
         <span class="icon-brush"></span>
-        7.9k
+        8.3k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
         00:44
@@ -292,7 +296,7 @@
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
-    <div class="sidebar-state-number">0</div>
+    <div class="sidebar-state-number">4</div>
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
@@ -376,12 +380,12 @@
           author: "熄灭月亮陷入你",
           title: "C++专用语法",
           url: "https://elasxny.github.io/2026/01/29/6.C-%E4%B8%93%E7%94%A8%E8%AF%AD%E6%B3%95/",
-          excerpt: "",
-          description: "",
-          stripContent: "指针 当定义int *p = &amp;amp;a; 时，p指向a的地址，*p指向a的值。 1234int *p = &amp;amp;a;*p = 5;  // a=5//p是a的存储位置    string vector12345678910111213141516int a=s.size() //取大小int a=s.find(&amp;quot;orl&amp;quot;) //查找字符串，返回所在下标s.erase(2,3) //删除从下标2开始的3个字符vector::push_back(x) //在容器最后一个位",
+          excerpt: "记录 C++ 中指针、引用、模板等常用但容易混淆的语法点。",
+          description: "记录 C++ 中指针、引用、模板等常用但容易混淆的语法点。",
+          stripContent: "记录 C++ 中指针、引用、模板等常用但容易混淆的语法点。    指针 当定义int *p = &amp;amp;a; 时，p指向a的地址，*p指向a的值。 1234int *p = &amp;amp;a;*p = 5;  // a=5//p是a的存储位置    string vector12345678910111213141516int a=s.size() //取大小int a=s.find(&amp;quot;orl&amp;quot;) //查找字符串，返回所在下标s.erase(2,3) //删除从下标2开始的3个",
           date: "Thu Jan 29 2026 20:58:02 GMT+0800",
-          updated: "Fri Jan 30 2026 17:38:50 GMT+0800",
-          cover: "/images/hero-mesh.svg",
+          updated: "Wed Dec 09 2026 13:29:29 GMT+0800",
+          cover: "/covers/furina-02.jpg",
         };
       </script>
         

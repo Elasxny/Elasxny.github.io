@@ -12,15 +12,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap" media="print" onload="this.media='all'">
     <link rel="preload" href="//at.alicdn.com/t/c/font_4552607_ex15nbittbh.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-    <meta name="description" content="思路： 假设date1和date2都是合法的日期，且date1早于date2。则date2到1年1月1日的天数减去date1到1年1月1日的天数，就是date1到date2的天数。 1234567891011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859">
+    <meta name="description" content="AcWing 3498 解题思路：把日期转换为距元年天数，通过差值快速求间隔。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="acwing3498">
 <meta property="og:url" content="https://elasxny.github.io/2026/01/31/8.acwing3498/index.html">
 <meta property="og:site_name" content="Elasxny">
-<meta property="og:description" content="思路： 假设date1和date2都是合法的日期，且date1早于date2。则date2到1年1月1日的天数减去date1到1年1月1日的天数，就是date1到date2的天数。 1234567891011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859">
+<meta property="og:description" content="AcWing 3498 解题思路：把日期转换为距元年天数，通过差值快速求间隔。">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-01-31T08:22:07.000Z">
-<meta property="article:modified_time" content="2026-01-31T08:35:20.782Z">
+<meta property="article:modified_time" content="2026-12-09T05:29:37.272Z">
 <meta property="article:author" content="熄灭月亮陷入你">
 <meta property="article:tag" content="个人博客">
 <meta property="article:tag" content="技术笔记">
@@ -77,9 +77,8 @@
   </nav>
 </div>
 <header id="header" aria-label="Site header">
-        <picture>
-        </picture>
-          <img  fetchpriority="high" src="/images/hero-mesh.svg" alt="acwing3498">
+    <picture></picture>
+    <img  fetchpriority="high" src="/covers/abstract-pink.svg" alt="acwing3498">
   <div id="header-outer">
     <div id="header-title">
           <span id="logo">
@@ -113,7 +112,7 @@
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
-    <div class="sidebar-state-number">0</div>
+    <div class="sidebar-state-number">4</div>
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
@@ -173,7 +172,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-01-31T08:22:07.000Z" itemprop="datePublished">2026-01-31</time>
-    <time style="display: none;" id="post-update-time">2026-01-31</time>
+    <time style="display: none;" id="post-update-time">2026-12-09</time>
   </span>
 </div>
 
@@ -182,18 +181,22 @@
     <div class="hr-line"></div>
     
     <div class="e-content article-entry" itemprop="articleBody">
-        <p>思路：</p>
+        <p>AcWing 3498 解题思路：把日期转换为距元年天数，通过差值快速求间隔。</p>
+<span id="more"></span>
+
+<p>思路：</p>
 <p>假设date1和date2都是合法的日期，且date1早于date2。<br>则date2到1年1月1日的天数减去date1到1年1月1日的天数，就是date1到date2的天数。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br><span class="line">69</span><br><span class="line">70</span><br><span class="line">71</span><br><span class="line">72</span><br><span class="line">73</span><br></pre></td><td class="code"><pre><span class="line">#include &lt;iostream&gt;</span><br><span class="line">#include &lt;cmath&gt;</span><br><span class="line">#include &lt;vector&gt;</span><br><span class="line">using namespace std;</span><br><span class="line"></span><br><span class="line">vector&lt;int&gt; _thedate = &#123; 31,28,31,30,31,30,31,31,30,31,30,31 &#125;;</span><br><span class="line"></span><br><span class="line">struct date &#123;</span><br><span class="line">    int year;</span><br><span class="line">    int month;</span><br><span class="line">    int day;</span><br><span class="line">&#125;;</span><br><span class="line"></span><br><span class="line">date div(int a) &#123;</span><br><span class="line">    date res;</span><br><span class="line">    int year, month, day;</span><br><span class="line">    res.year = a / 10000;</span><br><span class="line">    res.month = a % 10000 / 100;</span><br><span class="line">    res.day = a % 10000 % 100;</span><br><span class="line">    return res;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line">int whobig(int dault1, int dault2) &#123;</span><br><span class="line">    if (dault1 &gt; dault2)</span><br><span class="line">        return 1;</span><br><span class="line">    else</span><br><span class="line">        return 2;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line">// 辅助函数：计算从1年1月1日到给定日期的天数</span><br><span class="line">int days_from_start(int year, int month, int day) &#123;</span><br><span class="line">    int days = 0;</span><br><span class="line">    </span><br><span class="line">    for (int y = 1; y &lt; year; y++) &#123;</span><br><span class="line">        days += 365;</span><br><span class="line">        if ((y % 4 == 0 &amp;&amp; y % 100 != 0) || y % 400 == 0) &#123;</span><br><span class="line">            days++;</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    for (int m = 1; m &lt; month; m++) &#123;</span><br><span class="line">        days += _thedate[m - 1];</span><br><span class="line">        // 如果是闰年且月份为2月，额外加一天</span><br><span class="line">        if (m == 2 &amp;&amp; ((year % 4 == 0 &amp;&amp; year % 100 != 0) || year % 400 == 0)) &#123;</span><br><span class="line">            days++;</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line">    </span><br><span class="line">    days += day;</span><br><span class="line">    return days;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line">int cha_year(int year1, int year2, int month1, int month2, int day1, int day2) &#123;</span><br><span class="line">    int days1 = days_from_start(year1, month1, day1);</span><br><span class="line">    int days2 = days_from_start(year2, month2, day2);</span><br><span class="line">    return days2 - days1 + 1;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line">int main()</span><br><span class="line">&#123;</span><br><span class="line">    int date1, date2;</span><br><span class="line">    while (cin &gt;&gt; date1 &gt;&gt; date2) &#123;</span><br><span class="line">        date r1 = div(date1);</span><br><span class="line">        date r2 = div(date2);</span><br><span class="line">        if (whobig(date1, date2) == 1) &#123;</span><br><span class="line">            cout &lt;&lt; cha_year(r2.year, r1.year, r2.month, r1.month, r2.day, r1.day) &lt;&lt; endl;</span><br><span class="line">        &#125;</span><br><span class="line">        else &#123;</span><br><span class="line">            cout &lt;&lt; cha_year(r1.year, r2.year, r1.month, r2.month, r1.day, r2.day) &lt;&lt; endl;</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;;</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
     </div>
     <footer class="article-footer">
-      
+        <a class="article-category-link" href="/categories/%E7%AE%97%E6%B3%95%E9%A2%98%E8%A7%A3/" title="算法题解" data-aos="zoom-in">算法题解</a>
+
       
     </footer>
   </div>
     <nav id="article-nav" aria-label="Article navigation" data-aos="fade-up">
       <div class="article-nav-link-wrap left">
-            <img data-src="/covers/furina-05.jpg" data-sizes="auto" alt="链表栈队列" class="lazyload">
+          <img data-src="/covers/abstract-violet.svg" data-sizes="auto" alt="链表栈队列" class="lazyload">
         <a href="/2026/01/31/9.%E9%93%BE%E8%A1%A8%E6%A0%88%E9%98%9F%E5%88%97/" aria-label="前一篇: 链表栈队列" title="前一篇: 链表栈队列"></a>
         <div class="article-nav-caption">前一篇</div>
         <h3 class="article-nav-title">
@@ -201,7 +204,7 @@
         </h3>
       </div>
     <div class="article-nav-link-wrap right">
-          <img data-src="/covers/furina-07.jpg" data-sizes="auto" alt="prompt库" class="lazyload">
+        <img data-src="/covers/furina-01.jpg" data-sizes="auto" alt="prompt库" class="lazyload">
       <a href="/2026/01/30/7.prompt%E5%BA%93/" aria-label="后一篇: prompt库"  title="后一篇: prompt库"></a>
       <div class="article-nav-caption">后一篇</div>
       <h3 class="article-nav-title">
@@ -232,7 +235,7 @@
       </div>
       <div>
         <span class="icon-brush"></span>
-        7.9k
+        8.3k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
         00:44
@@ -272,7 +275,7 @@
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
-    <div class="sidebar-state-number">0</div>
+    <div class="sidebar-state-number">4</div>
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
@@ -356,12 +359,12 @@
           author: "熄灭月亮陷入你",
           title: "acwing3498",
           url: "https://elasxny.github.io/2026/01/31/8.acwing3498/",
-          excerpt: "",
-          description: "",
-          stripContent: "思路： 假设date1和date2都是合法的日期，且date1早于date2。则date2到1年1月1日的天数减去date1到1年1月1日的天数，就是date1到date2的天数。 12345678910111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364656667686970717273#include &amp;lt;iostream&amp;",
+          excerpt: "AcWing 3498 解题思路：把日期转换为距元年天数，通过差值快速求间隔。",
+          description: "AcWing 3498 解题思路：把日期转换为距元年天数，通过差值快速求间隔。",
+          stripContent: "AcWing 3498 解题思路：把日期转换为距元年天数，通过差值快速求间隔。   思路： 假设date1和date2都是合法的日期，且date1早于date2。则date2到1年1月1日的天数减去date1到1年1月1日的天数，就是date1到date2的天数。 123456789101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263",
           date: "Sat Jan 31 2026 16:22:07 GMT+0800",
-          updated: "Sat Jan 31 2026 16:35:20 GMT+0800",
-          cover: "/images/hero-mesh.svg",
+          updated: "Wed Dec 09 2026 13:29:37 GMT+0800",
+          cover: "/covers/abstract-pink.svg",
         };
       </script>
         
