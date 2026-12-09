@@ -32,7 +32,7 @@
     </author>
     <category term="技术笔记" scheme="https://elasxny.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
     <content>
-      <![CDATA[<p>常用 Markdown 语法速查：标题、强调、列表、代码块、表格与链接。</p><span id="more"></span><h1 id="一级标题"><a href="#一级标题" class="headerlink" title="一级标题"></a>一级标题</h1><h2 id="二级标题"><a href="#二级标题" class="headerlink" title="二级标题"></a>二级标题</h2><h3 id="三级标题"><a href="#三级标题" class="headerlink" title="三级标题"></a>三级标题</h3><h4 id="四级标题"><a href="#四级标题" class="headerlink" title="四级标题"></a>四级标题</h4><h5 id="五级标题"><a href="#五级标题" class="headerlink" title="五级标题"></a>五级标题</h5><h6 id="六级标题"><a href="#六级标题" class="headerlink" title="六级标题"></a>六级标题</h6><h1 id="一级标题-1"><a href="#一级标题-1" class="headerlink" title="一级标题"></a>一级标题</h1><h2 id="二级标题-1"><a href="#二级标题-1" class="headerlink" title="二级标题"></a>二级标题</h2><p>段落之间用空行分隔。</p><p>行尾两个空格<br>强制换行。</p><p>行尾反斜杠<br>也可以换行。</p><p>也可以使用：<br></p><p><em>斜体</em> 或 <em>斜体</em><br><strong>粗体</strong> 或 <strong>粗体</strong><br><em><strong>粗斜体</strong></em> 或 <em><strong>粗斜体</strong></em><br><del>删除线</del><br>&#x3D;&#x3D;高亮&#x3D;&#x3D;         部分支持<br>H<del>2</del>O            部分支持<br>X^2^             部分支持<br><sub>下标</sub><br><sup>上标</sup></p><ul><li>无序列表</li></ul><ul><li>无序列表</li></ul><ul><li>无序列表</li></ul><ol><li>有序列表</li><li>第二项<ol><li>子项</li></ol></li></ol><ul><li><input disabled="" type="checkbox"> 未完成任务</li><li><input checked="" disabled="" type="checkbox"> 已完成任务</li></ul><p><a href="https://example.com/">链接文字</a><br><a href="https://example.com/" title="标题">带标题</a><br><a href="https://example.com/">https://example.com</a><br><a href="mailto:&#x73;&#x6f;&#x6d;&#x65;&#x6f;&#x6e;&#x65;&#64;&#x65;&#120;&#97;&#x6d;&#x70;&#108;&#x65;&#46;&#x63;&#111;&#x6d;">someone@example.com</a></p><p>[引用式链接][id]<br>[id]: <a href="https://example.com/">https://example.com</a> “标题”</p><p><a href="#anchor">跳转到锚点</a></p><p><img src="https://example.com/image.png" alt="alt 文本"><br><img src="https://example.com/image.png" alt="alt 文本" title="图片标题"></p><p><a href="https://example.com/"><img src="https://example.com/img.png" alt="图片alt"></a></p><img src="https://example.com/image.png" alt="alt" width="200"><blockquote><p>引用内容</p><p>多段引用</p><blockquote><p>嵌套引用</p></blockquote></blockquote><p>行内代码：<code>code</code></p><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">hello</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello&quot;</span>)</span><br></pre></td></tr></table></figure><hr><hr><hr><table><thead><tr><th align="left">左对齐</th><th align="center">居中</th><th align="right">右对齐</th></tr></thead><tbody><tr><td align="left">A</td><td align="center">B</td><td align="right">C</td></tr></tbody></table><table><thead><tr><th>姓名</th><th align="right">年龄</th></tr></thead><tbody><tr><td>张三</td><td align="right">18</td></tr><tr><td>李四</td><td align="right">20</td></tr></tbody></table><p>这里有一个脚注<a href="%E8%84%9A%E6%B3%A8%E5%86%85%E5%AE%B9%E3%80%82">^1</a>。</p>]]>
+      <![CDATA[<p>常用 Markdown 语法速查：标题、强调、列表、代码块、表格与链接。</p><span id="more"></span><h1 id="一级标题"><a href="#一级标题" class="headerlink" title="一级标题"></a>一级标题</h1><h2 id="二级标题"><a href="#二级标题" class="headerlink" title="二级标题"></a>二级标题</h2><h3 id="三级标题"><a href="#三级标题" class="headerlink" title="三级标题"></a>三级标题</h3><h4 id="四级标题"><a href="#四级标题" class="headerlink" title="四级标题"></a>四级标题</h4><h5 id="五级标题"><a href="#五级标题" class="headerlink" title="五级标题"></a>五级标题</h5><h6 id="六级标题"><a href="#六级标题" class="headerlink" title="六级标题"></a>六级标题</h6><h1 id="一级标题-1"><a href="#一级标题-1" class="headerlink" title="一级标题"></a>一级标题</h1><h2 id="二级标题-1"><a href="#二级标题-1" class="headerlink" title="二级标题"></a>二级标题</h2><p>段落之间用空行分隔。</p><p>行尾两个空格<br>强制换行。</p><p>行尾反斜杠<br>也可以换行。</p><p>也可以使用：<br></p><p><em>斜体</em> 或 <em>斜体</em><br><strong>粗体</strong> 或 <strong>粗体</strong><br><em><strong>粗斜体</strong></em> 或 <em><strong>粗斜体</strong></em><br><del>删除线</del><br>&#x3D;&#x3D;高亮&#x3D;&#x3D;         部分支持<br>H<del>2</del>O            部分支持<br>X^2^             部分支持<br><sub>下标</sub><br><sup>上标</sup></p><ul><li>无序列表</li></ul><ul><li>无序列表</li></ul><ul><li>无序列表</li></ul><ol><li>有序列表</li><li>第二项<ol><li>子项</li></ol></li></ol><ul><li><input disabled="" type="checkbox"> 未完成任务</li><li><input checked="" disabled="" type="checkbox"> 已完成任务</li></ul><p><a href="https://example.com/">链接文字</a><br><a href="https://example.com/" title="标题">带标题</a><br><a href="https://example.com/">https://example.com</a><br><a href="mailto:&#115;&#x6f;&#x6d;&#x65;&#111;&#x6e;&#101;&#64;&#101;&#120;&#97;&#x6d;&#x70;&#x6c;&#101;&#46;&#x63;&#x6f;&#x6d;">someone@example.com</a></p><p>[引用式链接][id]<br>[id]: <a href="https://example.com/">https://example.com</a> “标题”</p><p><a href="#anchor">跳转到锚点</a></p><p><img src="https://example.com/image.png" alt="alt 文本"><br><img src="https://example.com/image.png" alt="alt 文本" title="图片标题"></p><p><a href="https://example.com/"><img src="https://example.com/img.png" alt="图片alt"></a></p><img src="https://example.com/image.png" alt="alt" width="200"><blockquote><p>引用内容</p><p>多段引用</p><blockquote><p>嵌套引用</p></blockquote></blockquote><p>行内代码：<code>code</code></p><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">hello</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello&quot;</span>)</span><br></pre></td></tr></table></figure><hr><hr><hr><table><thead><tr><th align="left">左对齐</th><th align="center">居中</th><th align="right">右对齐</th></tr></thead><tbody><tr><td align="left">A</td><td align="center">B</td><td align="right">C</td></tr></tbody></table><table><thead><tr><th>姓名</th><th align="right">年龄</th></tr></thead><tbody><tr><td>张三</td><td align="right">18</td></tr><tr><td>李四</td><td align="right">20</td></tr></tbody></table><p>这里有一个脚注<a href="%E8%84%9A%E6%B3%A8%E5%86%85%E5%AE%B9%E3%80%82">^1</a>。</p>]]>
     </content>
     <id>https://elasxny.github.io/2026/09/12/markdown%E8%AF%AD%E6%B3%95/</id>
     <link href="https://elasxny.github.io/2026/09/12/markdown%E8%AF%AD%E6%B3%95/"/>
@@ -69,7 +69,7 @@
     <published>2026-05-12T12:30:35.000Z</published>
     <summary>整理参与导医与银龄引航等志愿服务的经历，持续更新中。</summary>
     <title>志愿经历记录（持续更新）</title>
-    <updated>2026-12-09T05:30:03.491Z</updated>
+    <updated>2026-12-09T06:00:00.378Z</updated>
   </entry>
   <entry>
     <author>
@@ -84,7 +84,7 @@
     <published>2026-02-05T12:59:15.000Z</published>
     <summary>用固定数组配合取余运算模拟环形结构，实现循环队列与环形遍历。</summary>
     <title>12.环形数组</title>
-    <updated>2026-12-09T05:29:58.844Z</updated>
+    <updated>2026-12-09T06:00:01.376Z</updated>
   </entry>
   <entry>
     <author>
@@ -99,7 +99,7 @@
     <published>2026-02-03T10:26:53.000Z</published>
     <summary>整理 OI 与算法竞赛中常见的编程思想，包括泛型编程、递归与贪心等。</summary>
     <title>OI常见的思想</title>
-    <updated>2026-12-09T05:29:55.729Z</updated>
+    <updated>2026-12-09T06:00:02.870Z</updated>
   </entry>
   <entry>
     <author>
@@ -114,7 +114,7 @@
     <published>2026-02-03T10:24:53.000Z</published>
     <summary>记录近期在学习、项目与生活上的一些阶段性心得。</summary>
     <title>心得</title>
-    <updated>2026-12-09T05:29:39.578Z</updated>
+    <updated>2026-12-09T06:00:03.580Z</updated>
   </entry>
   <entry>
     <author>
@@ -129,7 +129,7 @@
     <published>2026-01-31T08:54:52.000Z</published>
     <summary>梳理链表、栈与队列的结构特点、遍历方式和常见操作。</summary>
     <title>链表栈队列</title>
-    <updated>2026-12-09T05:29:38.314Z</updated>
+    <updated>2026-12-09T06:00:05.860Z</updated>
   </entry>
   <entry>
     <author>
@@ -144,7 +144,7 @@
     <published>2026-01-31T08:22:07.000Z</published>
     <summary>AcWing 3498 解题思路：把日期转换为距元年天数，通过差值快速求间隔。</summary>
     <title>acwing3498</title>
-    <updated>2026-12-09T05:29:37.272Z</updated>
+    <updated>2026-12-09T06:00:08.741Z</updated>
   </entry>
   <entry>
     <author>
