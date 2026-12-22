@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://elasxny.github.io/2026/01/31/9.%E9%93%BE%E8%A1%A8%E6%A0%88%E9%98%9F%E5%88%97/xw_20260204225503.png">
 <meta property="og:image" content="https://elasxny.github.io/2026/01/31/9.%E9%93%BE%E8%A1%A8%E6%A0%88%E9%98%9F%E5%88%97/xw_20260204225503.png">
 <meta property="article:published_time" content="2026-01-31T08:54:52.000Z">
-<meta property="article:modified_time" content="2026-12-09T06:00:05.860Z">
+<meta property="article:modified_time" content="2026-12-22T04:35:32.281Z">
 <meta property="article:author" content="熄灭月亮陷入你">
 <meta property="article:tag" content="个人博客">
 <meta property="article:tag" content="技术笔记">
@@ -111,7 +111,7 @@
 <div class="sidebar-state">
   <div class="sidebar-state-article">
     <div>文章</div>
-    <div class="sidebar-state-number">16</div>
+    <div class="sidebar-state-number">17</div>
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
@@ -119,7 +119,7 @@
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
-    <div class="sidebar-state-number">4</div>
+    <div class="sidebar-state-number">8</div>
   </div>
 </div>
 <div class="sidebar-social" >
@@ -175,7 +175,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-01-31T08:54:52.000Z" itemprop="datePublished">2026-01-31</time>
-    <time style="display: none;" id="post-update-time">2026-12-09</time>
+    <time style="display: none;" id="post-update-time">2026-12-22</time>
   </span>
 </div>
 
@@ -187,30 +187,30 @@
         <p>梳理链表、栈与队列的结构特点、遍历方式和常见操作。</p>
 <span id="more"></span>
 
-<h1 id="链表"><a href="#链表" class="headerlink" title="链表"></a>链表</h1><p>链表是一种物理存储结构上非连续存储结构，数据元素的逻辑顺序是通过链表中的指针链接次序实现的 。</p>
-<p>因此无法使用下标访问链表中的元素，只能从前往后遍历链表。</p>
+<h1 id="链表"><a href="#链表" class="headerlink" title="链表"></a>链表</h1><p>链表在物理存储上是非连续的结构，数据元素的逻辑顺序通过链表中的指针链接次序来实现。</p>
+<p>因此无法用下标直接访问链表中的元素，只能从前往后依次遍历。</p>
 <h2 id="单链表"><a href="#单链表" class="headerlink" title="单链表"></a>单链表</h2><h3 id="遍历"><a href="#遍历" class="headerlink" title="遍历"></a>遍历</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">for (ListNode* p = head; p != nullptr; p = p-&gt;next) &#123;</span><br><span class="line">    std::cout &lt;&lt; p-&gt;val &lt;&lt; std::endl;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
 <h3 id="头插"><a href="#头插" class="headerlink" title="头插"></a>头插</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">// 创建一条单链表</span><br><span class="line">ListNode* head = createLinkedList(&#123;1, 2, 3, 4, 5&#125;);</span><br><span class="line"></span><br><span class="line">ListNode* newNode = new ListNode(0);</span><br><span class="line">newNode-&gt;next = head;</span><br><span class="line">head = newNode;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 <h3 id="尾插"><a href="#尾插" class="headerlink" title="尾插"></a>尾插</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line"></span><br><span class="line">// 在单链表尾部插入一个新节点 </span><br><span class="line">ListNode* p = head;</span><br><span class="line">// 先走到链表的最后一个节点</span><br><span class="line">while (p-&gt;next != nullptr) &#123;</span><br><span class="line">    p = p-&gt;next;</span><br><span class="line">&#125;</span><br><span class="line">// 现在 p 就是链表的最后一个节点</span><br><span class="line">// 在 p 后面插入新节点</span><br><span class="line">p-&gt;next = new ListNode(xxx);     //xxx表示要插入的节点的值</span><br><span class="line"></span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
-<p>如果需要在中间插入则需要额外步骤：</p>
+<p>如果需要在中间插入节点，则需要额外的步骤：</p>
 <ul>
-<li>把指针移动到要插入位置的前一个节点（前驱节点）</li>
-<li>组装新节点的后驱指针<code> newNode-&gt;next = p-&gt;next;</code></li>
-<li>组装前驱节点的后驱指针<code> p-&gt;next = newNode;</code></li>
+<li>把指针移动到待插入位置的前一个节点（前驱节点）</li>
+<li>让新节点指向原来的后继节点：<code>newNode-&gt;next = p-&gt;next;</code></li>
+<li>让前驱节点指向新节点：<code>p-&gt;next = newNode;</code></li>
 </ul>
-<h3 id="删除节点"><a href="#删除节点" class="headerlink" title="删除节点"></a>删除节点</h3><p>要找到要被删除节点的前驱节点，然后把这个前驱节点的 next 指针指向被删除节点的下一个节点</p>
+<h3 id="删除节点"><a href="#删除节点" class="headerlink" title="删除节点"></a>删除节点</h3><p>删除节点时，需要先找到待删除节点的前驱节点，再把这个前驱节点的 next 指针指向待删除节点的下一个节点：</p>
 <ul>
 <li>移动到前驱节点</li>
-<li>使用<code>p-&gt;next = p-&gt;next-&gt;next;</code>删除前驱节点的后一个节点</li>
+<li>用 <code>p-&gt;next = p-&gt;next-&gt;next;</code> 删除前驱节点后面的那个节点</li>
 </ul>
 <h4 id="特殊：在尾部删除节点"><a href="#特殊：在尾部删除节点" class="headerlink" title="特殊：在尾部删除节点"></a>特殊：在尾部删除节点</h4><ul>
 <li>找到倒数第二个节点 </li>
 <li>把它的 next 指针置为 null </li>
 <li>使用<code>p-&gt;next = nullptr;</code>删除最后一个节点</li>
 </ul>
-<h2 id="双链表"><a href="#双链表" class="headerlink" title="双链表"></a>双链表</h2><p>双链表通过引入<code>前驱指针</code>，牺牲部分空间开销换取了<code>双向遍历能力</code>和<code>操作灵活性</code>，适用于需要频繁双向访问或插入删除操作的场景。</p>
+<h2 id="双链表"><a href="#双链表" class="headerlink" title="双链表"></a>双链表</h2><p>双链表通过引入前驱指针，以部分空间开销换取了双向遍历能力和更灵活的操作，适用于需要频繁双向访问或插入删除的场景。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line">// 创建一个双链表</span><br><span class="line">DoublyListNode* head = createDoublyLinkedList();</span><br><span class="line">DoublyListNode* tail = nullptr;</span><br><span class="line"></span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
 
@@ -227,36 +227,41 @@
 <h4 id="删除尾结点"><a href="#删除尾结点" class="headerlink" title="删除尾结点"></a>删除尾结点</h4><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line">DoublyListNode* p = head;</span><br><span class="line">// 找到尾结点</span><br><span class="line">while (p-&gt;next != nullptr) &#123;</span><br><span class="line">    p = p-&gt;next;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line">p-&gt;prev-&gt;next = nullptr;</span><br><span class="line">p-&gt;prev = nullptr;     //断开与前一个节点的连接</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"></span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
 
-<p>补：</p>
+<p>补充：</p>
 <ul>
-<li>第三个节点后面插入，第三个节点是前驱节点</li>
-<li>第三个节点索引是2<br>使用<code>for (int i = 0; i &lt; 2; i++)</code>移动到第三个节点</li>
+<li>若要在第三个节点之后插入，那么第三个节点就是前驱节点</li>
+<li>第三个节点的索引是 2</li>
+<li>用 <code>for (int i = 0; i &lt; 2; i++)</code> 即可移动到第三个节点</li>
 </ul>
-<h1 id="栈的介绍"><a href="#栈的介绍" class="headerlink" title="栈的介绍"></a>栈的介绍</h1><p>栈只允许在栈顶插入元素，从栈顶删除元素。<br>所有操作时间复杂度都是 O(1)</p>
+<h1 id="栈的介绍"><a href="#栈的介绍" class="headerlink" title="栈的介绍"></a>栈的介绍</h1><p>栈只允许在栈顶插入元素、从栈顶删除元素，所有操作的时间复杂度都是 O(1)。</p>
 <ul>
-<li>栈是<code>做什么 </code>的抽象定义</li>
-<li>链表&#x2F;数组是<code>怎么做</code>的具体实现</li>
+<li>栈是对「做什么」的抽象定义</li>
+<li>链表 &#x2F; 数组是对「怎么做」的具体实现</li>
 </ul>
 <p>&#x3D;&#x3D;栈不是一个数据结构，而是一种操作受限的线性表&#x3D;&#x3D;</p>
 <p><img src="/2026/01/31/9.%E9%93%BE%E8%A1%A8%E6%A0%88%E9%98%9F%E5%88%97/xw_20260204225503.png" alt="alt text"></p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line">template &lt;typename E&gt;</span><br><span class="line">class MyStack &#123;</span><br><span class="line">public:</span><br><span class="line">    // 向栈顶插入元素</span><br><span class="line">    void push(const E&amp; e);</span><br><span class="line"></span><br><span class="line">    // 从栈顶删除元素</span><br><span class="line">    E pop();</span><br><span class="line"></span><br><span class="line">    // 查看栈顶元素</span><br><span class="line">    E peek() const;</span><br><span class="line"></span><br><span class="line">    // 返回栈中的元素个数</span><br><span class="line">    int size() const;</span><br><span class="line">&#125;;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
-<h2 id="用链表实现栈"><a href="#用链表实现栈" class="headerlink" title="用链表实现栈"></a>用链表实现栈</h2><h3 id="双链表尾部作为栈顶"><a href="#双链表尾部作为栈顶" class="headerlink" title="双链表尾部作为栈顶"></a>双链表尾部作为栈顶</h3><p>适用场景：需同时支持队列操作<br>需要注意：</p>
+<h2 id="用链表实现栈"><a href="#用链表实现栈" class="headerlink" title="用链表实现栈"></a>用链表实现栈</h2><h3 id="双链表尾部作为栈顶"><a href="#双链表尾部作为栈顶" class="headerlink" title="双链表尾部作为栈顶"></a>双链表尾部作为栈顶</h3><p>适用场景：需要同时支持队列操作。</p>
+<p>需要注意：</p>
 <ul>
-<li>非空列情况，入队时只需要更新尾指针（空列情况需同时更新头指针）</li>
-<li>非空列情况，出队时只需要更新头指针（空列情况需同时更新尾指针）</li>
-<li>需维护的指针：head,tail,next,prev<br>需严格测试边界情况</li>
+<li>队列非空时，入队只需更新尾指针（空队列时需要同时更新头指针）</li>
+<li>队列非空时，出队只需更新头指针（空队列时需要同时更新尾指针）</li>
+<li>需要维护的指针：head、tail、next、prev</li>
 </ul>
+<p>边界情况需要严格测试。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line">// 入栈：尾部添加元素</span><br><span class="line">void push(const E&amp; e) &#123;</span><br><span class="line">    Node* newNode = new Node(e);</span><br><span class="line">    if (isEmpty()) &#123;</span><br><span class="line">        head = tail = newNode; // 同时更新头尾指针</span><br><span class="line">    &#125; else &#123;</span><br><span class="line">        tail-&gt;next = newNode;</span><br><span class="line">        newNode-&gt;prev = tail;</span><br><span class="line">        tail = newNode; // 仅更新尾指针</span><br><span class="line">    &#125;</span><br><span class="line">    size++;</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
-<h3 id="双链表头部作为栈顶"><a href="#双链表头部作为栈顶" class="headerlink" title="双链表头部作为栈顶"></a>双链表头部作为栈顶</h3><p> 适用场景：仅需栈操作</p>
-<p> 仅需维护头指针（ head ），无需尾指针，代码逻辑更简单。<br> 与栈的传统直观理解（新元素堆积在顶部）略有差异（新元素添加在链表头部）。<br> 需维护的指针：head,next,prev</p>
+<h3 id="双链表头部作为栈顶"><a href="#双链表头部作为栈顶" class="headerlink" title="双链表头部作为栈顶"></a>双链表头部作为栈顶</h3><p>适用场景：只需要栈操作。</p>
+<p>只需维护头指针（head），无需尾指针，代码逻辑更简单。</p>
+<p>与栈的传统直观理解（新元素堆积在顶部）略有差异——这里的新元素添加在链表头部。</p>
+<p>需要维护的指针：head、next、prev。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line">// 入栈：头部添加元素</span><br><span class="line">void push(const E&amp; e) &#123;</span><br><span class="line">    Node* newNode = new Node(e);</span><br><span class="line">    if (head) &#123;</span><br><span class="line">        newNode-&gt;next = head;</span><br><span class="line">        head-&gt;prev = newNode;</span><br><span class="line">    &#125;</span><br><span class="line">    head = newNode; // 仅更新头指针</span><br><span class="line">    size++;</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
 
 
 
-<h2 id="用数组实现栈"><a href="#用数组实现栈" class="headerlink" title="用数组实现栈"></a>用数组实现栈</h2><p>把动态数组的尾部作为栈顶，然后调用动态数组的 API </p>
+<h2 id="用数组实现栈"><a href="#用数组实现栈" class="headerlink" title="用数组实现栈"></a>用数组实现栈</h2><p>把动态数组的尾部作为栈顶，然后调用动态数组的 API 即可。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line">// 用数组作为底层数据结构实现栈</span><br><span class="line">#include &lt;vector&gt;</span><br><span class="line"></span><br><span class="line">template&lt;typename E&gt;</span><br><span class="line">class MyArrayStack &#123;</span><br><span class="line">private:</span><br><span class="line">    std::vector&lt;E&gt; arr;</span><br><span class="line"></span><br><span class="line">public:</span><br><span class="line">    // 向栈顶加入元素，时间复杂度 O(1)</span><br><span class="line">    void push(const E&amp; e) &#123;</span><br><span class="line">        arr.push_back(e);</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    // 从栈顶弹出元素，时间复杂度 O(1)</span><br><span class="line">    E pop() &#123;</span><br><span class="line">        E topElement = arr.back();</span><br><span class="line">        arr.pop_back();</span><br><span class="line">        return topElement;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    // 查看栈顶元素，时间复杂度 O(1)</span><br><span class="line">    E peek() const &#123;</span><br><span class="line">        return arr.back();</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    // 返回栈中的元素个数，时间复杂度 O(1)</span><br><span class="line">    int size() const &#123;</span><br><span class="line">        return arr.size();</span><br><span class="line">    &#125;</span><br><span class="line">&#125;;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
 
@@ -265,40 +270,32 @@
 
 
 
-<h1 id="队列介绍"><a href="#队列介绍" class="headerlink" title="队列介绍"></a>队列介绍</h1><p>队列只允许在队尾插入元素，在队头删除元素，<br>所有操作时间复杂度都是 O(1)</p>
+<h1 id="队列介绍"><a href="#队列介绍" class="headerlink" title="队列介绍"></a>队列介绍</h1><p>队列只允许在队尾插入元素、在队头删除元素，所有操作的时间复杂度都是 O(1)。</p>
 <p><img src="/2026/01/31/9.%E9%93%BE%E8%A1%A8%E6%A0%88%E9%98%9F%E5%88%97/xw_20260204225503.png" alt="alt text"></p>
 <ul>
-<li>队列是<code>做什么</code>的抽象定义</li>
-<li>链表&#x2F;数组是<code>怎么做</code>的具体实现</li>
+<li>队列是对「做什么」的抽象定义</li>
+<li>链表 &#x2F; 数组是对「怎么做」的具体实现</li>
 <li>队列是一种先进先出（FIFO）的数据结构</li>
 <li>队列的操作包括入队（enqueue）和出队（dequeue）</li>
 <li>队列的应用包括任务调度、缓冲区管理等</li>
 </ul>
-<p>队列只允许在队尾插入元素，在队头删除元素，<br>所有操作时间复杂度都是 O(1)</p>
-<p>补：在C++中队列的元素类型必须一致，在Python中队列的元素类型可以不一致。 </p>
+<p>补充：C++ 中队列的元素类型必须一致，而 Python 中队列的元素类型可以不一致。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line">template &lt;typename E&gt;</span><br><span class="line">class MyQueue &#123;</span><br><span class="line">public:</span><br><span class="line">    // 向队尾插入元素</span><br><span class="line">    void push(const E&amp; e);</span><br><span class="line"></span><br><span class="line">    // 从队头删除元素</span><br><span class="line">    E pop();</span><br><span class="line"></span><br><span class="line">    // 查看队头元素</span><br><span class="line">    E peek() const;</span><br><span class="line"></span><br><span class="line">    // 返回队列中的元素个数 </span><br><span class="line">    int size() const;</span><br><span class="line">&#125;;</span><br></pre></td></tr></table></figure>
 
-<h2 id="循环队列"><a href="#循环队列" class="headerlink" title="循环队列"></a>循环队列</h2><p>内存连续，缓存友好</p>
-<p>没有内存分配开销</p>
-<p>内存使用更紧凑</p>
-<p>适合固定大小场景</p>
+<h2 id="循环队列"><a href="#循环队列" class="headerlink" title="循环队列"></a>循环队列</h2><p>内存连续，缓存友好；没有内存分配开销，内存使用更紧凑，适合大小固定的场景。</p>
 <h2 id="用数组实现队列（环形数组）"><a href="#用数组实现队列（环形数组）" class="headerlink" title="用数组实现队列（环形数组）"></a>用数组实现队列（环形数组）</h2><ul>
 <li>环形数组是技术手段</li>
 <li>用数组实现队列是应用目标</li>
 </ul>
-<p>数据量可预估</p>
-<p>需要高性能和缓存友好</p>
-<p>内存使用需要控制</p>
-<h2 id="用链表实现队列"><a href="#用链表实现队列" class="headerlink" title="用链表实现队列"></a>用链表实现队列</h2><p>直接调用双链表的 API </p>
+<p>适用场景：数据量可预估、追求高性能与缓存友好、需要控制内存使用的情况。</p>
+<h2 id="用链表实现队列"><a href="#用链表实现队列" class="headerlink" title="用链表实现队列"></a>用链表实现队列</h2><p>直接调用双链表的 API 即可。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br></pre></td><td class="code"><pre><span class="line">// 用链表作为底层数据结构实现队列</span><br><span class="line">#include &lt;iostream&gt;</span><br><span class="line">#include &lt;list&gt;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">template&lt;typename E&gt;</span><br><span class="line">class MyLinkedQueue &#123;</span><br><span class="line">private:</span><br><span class="line">    std::list&lt;E&gt; list;</span><br><span class="line"></span><br><span class="line">public:</span><br><span class="line">    // 向队尾插入元素，时间复杂度 O(1)</span><br><span class="line">    void push(const E &amp;e) &#123;</span><br><span class="line">        list.push_back(e);</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    // 从队头删除元素，时间复杂度 O(1)</span><br><span class="line">    E pop() &#123;</span><br><span class="line">        E front = list.front();</span><br><span class="line">        list.pop_front();</span><br><span class="line">        return front;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    // 查看队头元素，时间复杂度 O(1)</span><br><span class="line">    E peek() &#123;</span><br><span class="line">        return list.front();</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    // 返回队列中的元素个数，时间复杂度 O(1)</span><br><span class="line">    int size() &#123;</span><br><span class="line">        return list.size();</span><br><span class="line">    &#125;</span><br><span class="line">&#125;;</span><br><span class="line"></span><br><span class="line">int main() &#123;</span><br><span class="line">    MyLinkedQueue&lt;int&gt; queue;</span><br><span class="line">    queue.push(1);</span><br><span class="line">    queue.push(2);</span><br><span class="line">    queue.push(3);</span><br><span class="line"></span><br><span class="line">    std::cout &lt;&lt; queue.peek() &lt;&lt; std::endl; // 1</span><br><span class="line">    std::cout &lt;&lt; queue.pop() &lt;&lt; std::endl; // 1</span><br><span class="line">    std::cout &lt;&lt; queue.pop() &lt;&lt; std::endl; // 2</span><br><span class="line">    std::cout &lt;&lt; queue.peek() &lt;&lt; std::endl; // 3</span><br><span class="line"></span><br><span class="line">    return 0;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
 
 
 
 
-<p>数据量不可预测</p>
-<p>频繁插入删除</p>
-<p>内存碎片不是主要问题</p>
+<p>适用场景：数据量不可预测、需要频繁插入删除、内存碎片不是主要问题的情况。</p>
 <table>
 <thead>
 <tr>
@@ -402,10 +399,10 @@
       </div>
       <div>
         <span class="icon-brush"></span>
-        8.3k
+        10.3k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
-        00:44
+        00:51
       </div>
       <div>
         <span class="icon-eye"></span>
@@ -438,7 +435,7 @@
 <div class="sidebar-state">
   <div class="sidebar-state-article">
     <div>文章</div>
-    <div class="sidebar-state-number">16</div>
+    <div class="sidebar-state-number">17</div>
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
@@ -446,7 +443,7 @@
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
-    <div class="sidebar-state-number">4</div>
+    <div class="sidebar-state-number">8</div>
   </div>
 </div>
 <div class="sidebar-social" >
@@ -528,9 +525,9 @@
           url: "https://elasxny.github.io/2026/01/31/9.%E9%93%BE%E8%A1%A8%E6%A0%88%E9%98%9F%E5%88%97/",
           excerpt: "梳理链表、栈与队列的结构特点、遍历方式和常见操作。",
           description: "梳理链表、栈与队列的结构特点、遍历方式和常见操作。",
-          stripContent: "梳理链表、栈与队列的结构特点、遍历方式和常见操作。   链表链表是一种物理存储结构上非连续存储结构，数据元素的逻辑顺序是通过链表中的指针链接次序实现的 。 因此无法使用下标访问链表中的元素，只能从前往后遍历链表。 单链表遍历123for (ListNode* p = head; p != nullptr; p = p-&amp;gt;next) &amp;#123;    std::cout &amp;lt;&amp;lt; p-&amp;gt;val &amp;lt;&amp;lt; std::endl;&amp;#125;  头插1234567// 创建",
+          stripContent: "梳理链表、栈与队列的结构特点、遍历方式和常见操作。   链表链表在物理存储上是非连续的结构，数据元素的逻辑顺序通过链表中的指针链接次序来实现。 因此无法用下标直接访问链表中的元素，只能从前往后依次遍历。 单链表遍历123for (ListNode* p = head; p != nullptr; p = p-&amp;gt;next) &amp;#123;    std::cout &amp;lt;&amp;lt; p-&amp;gt;val &amp;lt;&amp;lt; std::endl;&amp;#125;  头插1234567// 创建一条单链表",
           date: "Sat Jan 31 2026 16:54:52 GMT+0800",
-          updated: "Wed Dec 09 2026 14:00:05 GMT+0800",
+          updated: "Tue Dec 22 2026 12:35:32 GMT+0800",
           cover: "/covers/furina-12.jpg",
         };
       </script>

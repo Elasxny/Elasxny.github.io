@@ -20,7 +20,7 @@
 <meta property="og:description" content="整理 OI 与算法竞赛中常见的编程思想，包括泛型编程、递归与贪心等。">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-02-03T10:26:53.000Z">
-<meta property="article:modified_time" content="2026-12-09T06:00:02.870Z">
+<meta property="article:modified_time" content="2026-12-22T04:34:15.244Z">
 <meta property="article:author" content="熄灭月亮陷入你">
 <meta property="article:tag" content="个人博客">
 <meta property="article:tag" content="技术笔记">
@@ -97,7 +97,7 @@
     <div class="sidebar-wrap" data-aos="fade-up">
           <div class="sidebar-toc-sidebar"><h3 class="toc-title">文章目录</h3>
 <div class="sidebar-toc-wrapper toc-div-class" >
-    <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%A8%A1%E6%9D%BF%E7%BC%96%E7%A8%8B-%E6%B3%9B%E5%9E%8B%E7%BC%96%E7%A8%8B"><span class="toc-number">1.</span> <span class="toc-text">模板编程&#x2F;泛型编程</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E8%AE%BF%E9%97%AE%E6%8E%A7%E5%88%B6%E4%B8%8E%E5%B5%8C%E5%A5%97%E7%B1%BB"><span class="toc-number">2.</span> <span class="toc-text">访问控制与嵌套类</span></a></li></ol>
+    <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%A8%A1%E6%9D%BF%E7%BC%96%E7%A8%8B-%E6%B3%9B%E5%9E%8B%E7%BC%96%E7%A8%8B"><span class="toc-number">1.</span> <span class="toc-text">模板编程 &#x2F; 泛型编程</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E8%AE%BF%E9%97%AE%E6%8E%A7%E5%88%B6%E4%B8%8E%E5%B5%8C%E5%A5%97%E7%B1%BB"><span class="toc-number">2.</span> <span class="toc-text">访问控制与嵌套类</span></a></li></ol>
 </div>
 </div>
           <div class="sidebar-common-sidebar hidden"><div class="sidebar-author">
@@ -108,7 +108,7 @@
 <div class="sidebar-state">
   <div class="sidebar-state-article">
     <div>文章</div>
-    <div class="sidebar-state-number">16</div>
+    <div class="sidebar-state-number">17</div>
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
@@ -116,7 +116,7 @@
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
-    <div class="sidebar-state-number">4</div>
+    <div class="sidebar-state-number">8</div>
   </div>
 </div>
 <div class="sidebar-social" >
@@ -172,7 +172,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-02-03T10:26:53.000Z" itemprop="datePublished">2026-02-03</time>
-    <time style="display: none;" id="post-update-time">2026-12-09</time>
+    <time style="display: none;" id="post-update-time">2026-12-22</time>
   </span>
 </div>
 
@@ -184,21 +184,20 @@
         <p>整理 OI 与算法竞赛中常见的编程思想，包括泛型编程、递归与贪心等。</p>
 <span id="more"></span>
 
-
-<h1 id="模板编程-泛型编程"><a href="#模板编程-泛型编程" class="headerlink" title="模板编程&#x2F;泛型编程"></a>模板编程&#x2F;泛型编程</h1><p>核心代码是 template<typename T></p>
+<h1 id="模板编程-泛型编程"><a href="#模板编程-泛型编程" class="headerlink" title="模板编程 &#x2F; 泛型编程"></a>模板编程 &#x2F; 泛型编程</h1><p>核心代码是 <code>template&lt;typename T&gt;</code>。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">// 非泛型代码 - 需要为每种类型重复编写</span><br><span class="line">int max(int a, int b) &#123; return a &gt; b ? a : b; &#125;</span><br><span class="line">float max(float a, float b) &#123; return a &gt; b ? a : b; &#125;</span><br><span class="line">string max(string a, string b) &#123; return a &gt; b ? a : b; &#125;</span><br><span class="line"></span><br><span class="line">// 泛型代码 - 一次编写，适用于多种类型</span><br><span class="line">template&lt;typename T&gt;</span><br><span class="line">T max(T a, T b) &#123; return a &gt; b ? a : b; &#125;</span><br></pre></td></tr></table></figure>
 
-<p>将算法与数据类型分离，实现代码重用</p>
-<h1 id="访问控制与嵌套类"><a href="#访问控制与嵌套类" class="headerlink" title="访问控制与嵌套类"></a>访问控制与嵌套类</h1><p>您是老板（外部类）：您能看所有客户档案，能修改，能管理</p>
-<p>客户（外部用户）：他们只能通过前台（public方法）查询自己的信息</p>
-<p>前台小妹（类的public接口）：她帮客户查，但看不到所有档案的内部链接关系</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line"></span><br><span class="line">private:</span><br><span class="line">    template &lt;typename E&gt;  </span><br><span class="line">    class Node &#123;</span><br><span class="line">    public:</span><br><span class="line">        E val;</span><br><span class="line">        Node* next;</span><br><span class="line">        Node* prev;</span><br><span class="line"></span><br><span class="line">        Node(Node* prev, E element, Node* next) &#123;</span><br><span class="line">            this-&gt;val = element;</span><br><span class="line">            this-&gt;next = next;</span><br><span class="line">            this-&gt;prev = prev;</span><br><span class="line">        &#125;</span><br><span class="line"></span><br><span class="line">        ...</span><br><span class="line">    &#125;;</span><br><span class="line"></span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<p>将算法与数据类型分离，实现代码复用。</p>
+<h1 id="访问控制与嵌套类"><a href="#访问控制与嵌套类" class="headerlink" title="访问控制与嵌套类"></a>访问控制与嵌套类</h1><p>可以用一个生活化的比喻来理解：</p>
+<ul>
+<li>老板（外部类）：能查看所有客户档案，也能修改和管理。</li>
+<li>客户（外部用户）：只能通过前台（public 方法）查询自己的信息。</li>
+<li>前台（类的 public 接口）：帮客户查询，但看不到所有档案之间的内部关联。</li>
+</ul>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br></pre></td><td class="code"><pre><span class="line">private:</span><br><span class="line">    template &lt;typename E&gt;  </span><br><span class="line">    class Node &#123;</span><br><span class="line">    public:</span><br><span class="line">        E val;</span><br><span class="line">        Node* next;</span><br><span class="line">        Node* prev;</span><br><span class="line"></span><br><span class="line">        Node(Node* prev, E element, Node* next) &#123;</span><br><span class="line">            this-&gt;val = element;</span><br><span class="line">            this-&gt;next = next;</span><br><span class="line">            this-&gt;prev = prev;</span><br><span class="line">        &#125;</span><br><span class="line"></span><br><span class="line">        ...</span><br><span class="line">    &#125;;</span><br><span class="line"></span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
-
-<p>上述代码貌似省略了一些内容<br>完整的内容可能是</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line">template &lt;typename E&gt;</span><br><span class="line">class LinkedList &#123;  // 假设这是外部链表类</span><br><span class="line">private:</span><br><span class="line">    template &lt;typename T&gt;</span><br><span class="line">    class Node &#123;</span><br><span class="line">    public:</span><br><span class="line">        T val;</span><br><span class="line">        Node* next;</span><br><span class="line">        Node* prev;</span><br><span class="line">        </span><br><span class="line">        // 使用初始化列表更高效</span><br><span class="line">        Node(Node* prev, const T&amp; element, Node* next) </span><br><span class="line">            : val(element), next(next), prev(prev) &#123;</span><br><span class="line">        &#125;</span><br><span class="line">        </span><br><span class="line">        // 还可以添加其他构造函数</span><br><span class="line">        Node(const T&amp; element) </span><br><span class="line">            : val(element), next(nullptr), prev(nullptr) &#123;</span><br><span class="line">        &#125;</span><br><span class="line">        </span><br><span class="line">        // 析构函数</span><br><span class="line">        ~Node() &#123;</span><br><span class="line">            // 可能需要清理资源</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;;</span><br><span class="line">    </span><br><span class="line">    // 链表类的其他成员...</span><br><span class="line">    Node&lt;E&gt;* head;</span><br><span class="line">    Node&lt;E&gt;* tail;</span><br><span class="line">    size_t size;</span><br><span class="line">    </span><br><span class="line">public:</span><br><span class="line">    // 链表类的公共接口...</span><br><span class="line">&#125;;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-
+<p>上面的代码省略了一些内容，完整形式可能如下：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br></pre></td><td class="code"><pre><span class="line">template &lt;typename E&gt;</span><br><span class="line">class LinkedList &#123;  // 假设这是外部链表类</span><br><span class="line">private:</span><br><span class="line">    template &lt;typename T&gt;</span><br><span class="line">    class Node &#123;</span><br><span class="line">    public:</span><br><span class="line">        T val;</span><br><span class="line">        Node* next;</span><br><span class="line">        Node* prev;</span><br><span class="line">        </span><br><span class="line">        // 使用初始化列表更高效</span><br><span class="line">        Node(Node* prev, const T&amp; element, Node* next) </span><br><span class="line">            : val(element), next(next), prev(prev) &#123;</span><br><span class="line">        &#125;</span><br><span class="line">        </span><br><span class="line">        // 还可以添加其他构造函数</span><br><span class="line">        Node(const T&amp; element) </span><br><span class="line">            : val(element), next(nullptr), prev(nullptr) &#123;</span><br><span class="line">        &#125;</span><br><span class="line">        </span><br><span class="line">        // 析构函数</span><br><span class="line">        ~Node() &#123;</span><br><span class="line">            // 可能需要清理资源</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;;</span><br><span class="line">    </span><br><span class="line">    // 链表类的其他成员...</span><br><span class="line">    Node&lt;E&gt;* head;</span><br><span class="line">    Node&lt;E&gt;* tail;</span><br><span class="line">    size_t size;</span><br><span class="line">    </span><br><span class="line">public:</span><br><span class="line">    // 链表类的公共接口...</span><br><span class="line">&#125;;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
     </div>
     <footer class="article-footer">
@@ -248,10 +247,10 @@
       </div>
       <div>
         <span class="icon-brush"></span>
-        8.3k
+        10.3k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
-        00:44
+        00:51
       </div>
       <div>
         <span class="icon-eye"></span>
@@ -273,7 +272,7 @@
   <div class="sidebar-wrap">
         <div class="sidebar-toc-sidebar"><h3 class="toc-title">文章目录</h3>
 <div class="sidebar-toc-wrapper toc-div-class" >
-    <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%A8%A1%E6%9D%BF%E7%BC%96%E7%A8%8B-%E6%B3%9B%E5%9E%8B%E7%BC%96%E7%A8%8B"><span class="toc-number">1.</span> <span class="toc-text">模板编程&#x2F;泛型编程</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E8%AE%BF%E9%97%AE%E6%8E%A7%E5%88%B6%E4%B8%8E%E5%B5%8C%E5%A5%97%E7%B1%BB"><span class="toc-number">2.</span> <span class="toc-text">访问控制与嵌套类</span></a></li></ol>
+    <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%A8%A1%E6%9D%BF%E7%BC%96%E7%A8%8B-%E6%B3%9B%E5%9E%8B%E7%BC%96%E7%A8%8B"><span class="toc-number">1.</span> <span class="toc-text">模板编程 &#x2F; 泛型编程</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E8%AE%BF%E9%97%AE%E6%8E%A7%E5%88%B6%E4%B8%8E%E5%B5%8C%E5%A5%97%E7%B1%BB"><span class="toc-number">2.</span> <span class="toc-text">访问控制与嵌套类</span></a></li></ol>
 </div>
 </div>
         <div class="sidebar-common-sidebar hidden"><div class="sidebar-author">
@@ -284,7 +283,7 @@
 <div class="sidebar-state">
   <div class="sidebar-state-article">
     <div>文章</div>
-    <div class="sidebar-state-number">16</div>
+    <div class="sidebar-state-number">17</div>
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
@@ -292,7 +291,7 @@
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
-    <div class="sidebar-state-number">4</div>
+    <div class="sidebar-state-number">8</div>
   </div>
 </div>
 <div class="sidebar-social" >
@@ -374,9 +373,9 @@
           url: "https://elasxny.github.io/2026/02/03/11.OI%E5%B8%B8%E8%A7%81%E7%9A%84%E6%80%9D%E6%83%B3/",
           excerpt: "整理 OI 与算法竞赛中常见的编程思想，包括泛型编程、递归与贪心等。",
           description: "整理 OI 与算法竞赛中常见的编程思想，包括泛型编程、递归与贪心等。",
-          stripContent: "整理 OI 与算法竞赛中常见的编程思想，包括泛型编程、递归与贪心等。    模板编程&amp;#x2F;泛型编程核心代码是 template 12345678// 非泛型代码 - 需要为每种类型重复编写int max(int a, int b) &amp;#123; return a &amp;gt; b ? a : b; &amp;#125;float max(float a, float b) &amp;#123; return a &amp;gt; b ? a : b; &amp;#125;string max(string a, string",
+          stripContent: "整理 OI 与算法竞赛中常见的编程思想，包括泛型编程、递归与贪心等。   模板编程 &amp;#x2F; 泛型编程核心代码是 template&amp;lt;typename T&amp;gt;。 12345678// 非泛型代码 - 需要为每种类型重复编写int max(int a, int b) &amp;#123; return a &amp;gt; b ? a : b; &amp;#125;float max(float a, float b) &amp;#123; return a &amp;gt; b ? a : b; &amp;#125;string ",
           date: "Tue Feb 03 2026 18:26:53 GMT+0800",
-          updated: "Wed Dec 09 2026 14:00:02 GMT+0800",
+          updated: "Tue Dec 22 2026 12:34:15 GMT+0800",
           cover: "/covers/furina-10.jpg",
         };
       </script>

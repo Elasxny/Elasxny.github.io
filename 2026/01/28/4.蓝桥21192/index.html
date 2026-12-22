@@ -20,7 +20,7 @@
 <meta property="og:description" content="蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-01-28T11:31:35.000Z">
-<meta property="article:modified_time" content="2026-12-09T05:29:12.147Z">
+<meta property="article:modified_time" content="2026-12-22T04:33:47.146Z">
 <meta property="article:author" content="熄灭月亮陷入你">
 <meta property="article:tag" content="蓝桥">
 <meta name="twitter:card" content="summary">
@@ -105,7 +105,7 @@
 <div class="sidebar-state">
   <div class="sidebar-state-article">
     <div>文章</div>
-    <div class="sidebar-state-number">16</div>
+    <div class="sidebar-state-number">17</div>
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
@@ -113,7 +113,7 @@
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
-    <div class="sidebar-state-number">4</div>
+    <div class="sidebar-state-number">8</div>
   </div>
 </div>
 <div class="sidebar-social" >
@@ -169,7 +169,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-01-28T11:31:35.000Z" itemprop="datePublished">2026-01-28</time>
-    <time style="display: none;" id="post-update-time">2026-12-09</time>
+    <time style="display: none;" id="post-update-time">2026-12-22</time>
   </span>
 </div>
 
@@ -181,29 +181,22 @@
         <p>蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。</p>
 <span id="more"></span>
 
-
-
-<p>通过对字符串s进行遍历，判断当前字符是否在res中出现过，如果没有出现过，就将其加入res中；如果出现过，就将其从res中删除。  </p>
-<p>易得，res中剩余的字符就是不重复的字符，其长度就是不重复字符的个数。</p>
-<p>代码如下</p>
+<p>遍历字符串 s，判断当前字符是否已在 res 中出现：若未出现，则将其加入 res；若已出现，则将其从 res 中删除。</p>
+<p>显然，res 中剩余的字符就是不重复的字符，其长度即为不重复字符的个数。</p>
+<p>代码如下：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br></pre></td><td class="code"><pre><span class="line">#include &lt;iostream&gt;</span><br><span class="line">    #include &lt;string&gt;   </span><br><span class="line">    using namespace std;</span><br><span class="line">    int n;</span><br><span class="line">    string s,res;</span><br><span class="line">    int main()</span><br><span class="line">    &#123;</span><br><span class="line">        cin &gt;&gt; n &gt;&gt; s;</span><br><span class="line">    </span><br><span class="line">        for (int i = 0; i &lt; n; i++) &#123;</span><br><span class="line">            auto pos = res.find(s[i]);</span><br><span class="line">		</span><br><span class="line">            if (pos== string::npos) &#123;</span><br><span class="line">                //no</span><br><span class="line">                res = res + s[i];</span><br><span class="line">				</span><br><span class="line">          </span><br><span class="line">            &#125;</span><br><span class="line">            else &#123;</span><br><span class="line">                //yes</span><br><span class="line">                </span><br><span class="line">                res.erase(pos,1);</span><br><span class="line">            &#125;</span><br><span class="line"></span><br><span class="line">        &#125;</span><br><span class="line">        cout &lt;&lt;  res.size() &lt;&lt; endl;</span><br><span class="line">        return 0;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">    &#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
-
-
-<p>发现通过率90%</p>
-<p>检查得知遗漏了res为空的可能性</p>
-<p>更改如下</p>
+<p>提交后发现通过率为 90%。</p>
+<p>检查后得知，遗漏了 res 为空的情况。</p>
+<p>修改如下：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line">#include &lt;iostream&gt;</span><br><span class="line">#include &lt;string&gt;   </span><br><span class="line">using namespace std;</span><br><span class="line">int n;</span><br><span class="line">string s,res;</span><br><span class="line">int main()</span><br><span class="line">&#123;</span><br><span class="line">    cin &gt;&gt; n &gt;&gt; s;</span><br><span class="line"></span><br><span class="line">    for (int i = 0; i &lt; n; i++) &#123;</span><br><span class="line">        auto pos = res.find(s[i]);</span><br><span class="line">		</span><br><span class="line">        if (pos== string::npos) &#123;</span><br><span class="line">            //no</span><br><span class="line">            res = res + s[i];</span><br><span class="line"></span><br><span class="line">      </span><br><span class="line">        &#125;</span><br><span class="line">        else &#123;</span><br><span class="line">            //yes</span><br><span class="line">            </span><br><span class="line">            res.erase(pos,1);</span><br><span class="line">        &#125;</span><br><span class="line"></span><br><span class="line">    &#125;</span><br><span class="line">    if (res.empty()) &#123;</span><br><span class="line">        cout &lt;&lt; 1 &lt;&lt; endl;</span><br><span class="line">    &#125;</span><br><span class="line">    else &#123;</span><br><span class="line">        cout &lt;&lt; res.size() &lt;&lt; endl;</span><br><span class="line">    &#125;</span><br><span class="line">    return 0;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
-
-
-
-<h1 id="其他解法"><a href="#其他解法" class="headerlink" title="其他解法"></a>其他解法</h1><p>易得：最少回文子串数量 &#x3D; 出现奇数次的字符的个数，但如果这个数为 0，则答案是 1。</p>
-<p>freq 数组用于统计字符串中每个字符出现的次数</p>
+<h1 id="其他解法"><a href="#其他解法" class="headerlink" title="其他解法"></a>其他解法</h1><p>易得：最少回文子串数量等于出现奇数次的字符个数；若该数为 0，则答案为 1。</p>
+<p>freq 数组用于统计字符串中每个字符出现的次数。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br></pre></td><td class="code"><pre><span class="line">using namespace std;</span><br><span class="line"></span><br><span class="line">int main() &#123;</span><br><span class="line">    int n;</span><br><span class="line">    string s;</span><br><span class="line">    cin &gt;&gt; n &gt;&gt; s;</span><br><span class="line"></span><br><span class="line">    </span><br><span class="line">    //统计每个字母在s中出现了几次</span><br><span class="line">    int freq[26] = &#123;0&#125;;</span><br><span class="line">    for (char c : s) &#123;</span><br><span class="line">        freq[c - &#x27;a&#x27;]++;</span><br><span class="line">    &#125;</span><br><span class="line">    </span><br><span class="line"></span><br><span class="line">    //统计出现奇数次的字符的个数</span><br><span class="line">    int odd = 0;</span><br><span class="line">    for (int i = 0; i &lt; 26; i++) &#123;</span><br><span class="line">        if (freq[i] % 2 == 1) &#123;</span><br><span class="line">            odd++;</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line">    </span><br><span class="line">    </span><br><span class="line">    //判断odd是否为0</span><br><span class="line">    cout &lt;&lt; (odd == 0 ? 1 : odd) &lt;&lt; endl;</span><br><span class="line">    </span><br><span class="line">    return 0;</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
-<p><code>char c : s</code>意味着遍历字符串s中的每个字符c（用c来代指这个字符）</p>
-<p><code>freq[c - &#39;a&#39;]++;</code>意味着将字符c转换为对应的数组下标，然后将该下标对应的值加1<br>它将字符 ‘a’ 转换为索引 0，’b’ 转换为索引 1，以此类推。</p>
+<p><code>char c : s</code> 表示遍历字符串 s 中的每个字符，并用 c 代指该字符。</p>
+<p><code>freq[c - &#39;a&#39;]++</code> 表示将字符 c 转换为对应的数组下标，再将该下标处的值加 1：它会把字符 ‘a’ 映射为索引 0，’b’ 映射为索引 1，以此类推。</p>
 
     </div>
     <footer class="article-footer">
@@ -254,10 +247,10 @@
       </div>
       <div>
         <span class="icon-brush"></span>
-        8.3k
+        10.3k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
-        00:44
+        00:51
       </div>
       <div>
         <span class="icon-eye"></span>
@@ -290,7 +283,7 @@
 <div class="sidebar-state">
   <div class="sidebar-state-article">
     <div>文章</div>
-    <div class="sidebar-state-number">16</div>
+    <div class="sidebar-state-number">17</div>
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
@@ -298,7 +291,7 @@
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
-    <div class="sidebar-state-number">4</div>
+    <div class="sidebar-state-number">8</div>
   </div>
 </div>
 <div class="sidebar-social" >
@@ -380,9 +373,9 @@
           url: "https://elasxny.github.io/2026/01/28/4.%E8%93%9D%E6%A1%A521192/",
           excerpt: "蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。",
           description: "蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。",
-          stripContent: "蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。     通过对字符串s进行遍历，判断当前字符是否在res中出现过，如果没有出现过，就将其加入res中；如果出现过，就将其从res中删除。   易得，res中剩余的字符就是不重复的字符，其长度就是不重复字符的个数。 代码如下 12345678910111213141516171819202122232425262728293031#include &amp;lt;iostream&amp;gt;    #include &amp;lt;string&amp;gt;    ",
+          stripContent: "蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。   遍历字符串 s，判断当前字符是否已在 res 中出现：若未出现，则将其加入 res；若已出现，则将其从 res 中删除。 显然，res 中剩余的字符就是不重复的字符，其长度即为不重复字符的个数。 代码如下： 12345678910111213141516171819202122232425262728293031#include &amp;lt;iostream&amp;gt;    #include &amp;lt;string&amp;gt;       usi",
           date: "Wed Jan 28 2026 19:31:35 GMT+0800",
-          updated: "Wed Dec 09 2026 13:29:12 GMT+0800",
+          updated: "Tue Dec 22 2026 12:33:47 GMT+0800",
           cover: "/covers/abstract-violet.svg",
         };
       </script>

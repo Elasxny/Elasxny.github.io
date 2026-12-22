@@ -1,0 +1,493 @@
+  <!DOCTYPE html>
+  <html lang="zh-CN"  data-theme-mode="false">
+  <head>
+  <meta charset="utf-8">
+  
+  
+  
+  <script>window.REIMU_CONFIG = {};window.REIMU_CONFIG.icon_font = '4552607_ex15nbittbh';window.REIMU_CONFIG.clipboard_tips = {"success":{"zh-CN":"复制成功 (*^▽^*)"},"fail":{"zh-CN":"复制失败 (ﾟ⊿ﾟ)ﾂ"},"copyright":{"enable":false,"count":50,"license_type":"by-nc-sa"}};window.REIMU_CONFIG.clipboard_tips.copyright.content = '本博客所有文章除特别声明外，均采用 BY-NC-SA 许可协议。转载请注明出处！';window.REIMU_CONFIG.code_block = {"expand":true};window.REIMU_CONFIG.base = 'https://Elasxny.github.io';window.REIMU_CONFIG.relative = '/';window.REIMU_CONFIG.dark_mode = {"button":true,"mode":"false"};</script>
+  <title>
+    原来提 Issue 可以这么爽：一个小白的开源初体验 | Elasxny
+  </title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap" media="print" onload="this.media='all'">
+    <link rel="preload" href="//at.alicdn.com/t/c/font_4552607_ex15nbittbh.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <meta name="description" content="一个被 GitHub 复杂界面劝退无数次的小白，靠着 AI 助手完成查重、起草、翻译、提交、追踪的全流程，第一次给开源项目提 Issue，还亲眼看着自己的问题被修复。记录这段从「看不懂」到「玩得转」的愉悦经历。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="原来提 Issue 可以这么爽：一个小白的开源初体验">
+<meta property="og:url" content="https://elasxny.github.io/2026/12/22/%E5%8E%9F%E6%9D%A5%E6%8F%90Issue%E5%8F%AF%E4%BB%A5%E8%BF%99%E4%B9%88%E7%88%BD/index.html">
+<meta property="og:site_name" content="Elasxny">
+<meta property="og:description" content="一个被 GitHub 复杂界面劝退无数次的小白，靠着 AI 助手完成查重、起草、翻译、提交、追踪的全流程，第一次给开源项目提 Issue，还亲眼看着自己的问题被修复。记录这段从「看不懂」到「玩得转」的愉悦经历。">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-12-22T04:18:37.000Z">
+<meta property="article:modified_time" content="2026-12-22T04:28:42.562Z">
+<meta property="article:author" content="熄灭月亮陷入你">
+<meta property="article:tag" content="AI 工具">
+<meta property="article:tag" content="GitHub">
+<meta property="article:tag" content="开源">
+<meta property="article:tag" content="新手成长">
+<meta name="twitter:card" content="summary">
+      <meta name="keywords" content="编程, 算法, 技术笔记, 个人博客">
+    <link rel="alternate" href="/atom.xml" title="Elasxny" type="application/atom+xml">
+    <link rel="shortcut icon" href="/images/favicon.ico">
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  <link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://npm.webcache.cn/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei+Zx/1oA/0l8ysE" crossorigin="anonymous">
+    <link rel="stylesheet" href="/css/premium.css">
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+  <body>
+    <div id="copy-tooltip"></div>
+<div id="heatmap-tooltip"></div>
+
+
+    <div id="container">
+      <div id="wrap">
+        <div id="header-nav">
+  <nav id="main-nav" aria-label="Primary navigation">
+        <a class="main-nav-link-wrap" href="/">
+            <div class="main-nav-icon icon rotate">
+                &#xe62b;
+            </div>
+          <span class="main-nav-link">首页</span>
+        </a>
+        <a class="main-nav-link-wrap" href="/archives">
+            <div class="main-nav-icon icon rotate">
+                &#xe62b;
+            </div>
+          <span class="main-nav-link">归档</span>
+        </a>
+        <a class="main-nav-link-wrap" href="/about">
+            <div class="main-nav-icon icon rotate">
+                &#xe62b;
+            </div>
+          <span class="main-nav-link">关于</span>
+        </a>
+        <a class="main-nav-link-wrap" href="/friend">
+            <div class="main-nav-icon icon rotate">
+                &#xe62b;
+            </div>
+          <span class="main-nav-link">友链</span>
+        </a>
+    <a id="main-nav-toggle" class="nav-icon" aria-label="Toggle navigation" role="button"></a>
+  </nav>
+  <nav id="sub-nav" aria-label="Secondary navigation">
+      <a id="nav-rss-link" class="nav-icon" href="/atom.xml" title="RSS 订阅" aria-label="RSS 订阅" target="_blank"></a>
+  </nav>
+</div>
+<header id="header" aria-label="Site header">
+    <picture></picture>
+    <img  fetchpriority="high" src="/covers/abstract-pink.svg" alt="原来提 Issue 可以这么爽：一个小白的开源初体验">
+  <div id="header-outer">
+    <div id="header-title">
+          <span id="logo">
+            <h1 data-aos="slide-up">原来提 Issue 可以这么爽：一个小白的开源初体验</h1>
+          </span>
+        <h2 id="subtitle-wrap" data-aos="slide-down">
+        </h2>
+    </div>
+  </div>
+</header>
+
+        <div id="content" aria-label="Page content" class="sidebar-left"  >
+          <aside id="sidebar" aria-label="Sidebar">
+  <div class="sidebar-wrapper-container sticky">
+  <div class="sidebar-wrapper">
+    <div class="sidebar-wrap" data-aos="fade-up">
+          <div class="sidebar-toc-sidebar"><h3 class="toc-title">文章目录</h3>
+<div class="sidebar-toc-wrapper toc-div-class" >
+    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A2%AB%E5%8A%9D%E9%80%80%E7%9A%84%E9%82%A3%E4%BA%9B%E5%B9%B4"><span class="toc-number">1.</span> <span class="toc-text">被劝退的那些年</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BF%99%E6%AC%A1%E4%B8%8D%E4%B8%80%E6%A0%B7%EF%BC%9A%E6%88%91%E5%A4%9A%E4%BA%86%E4%B8%AA-AI-%E5%B8%AE%E6%89%8B"><span class="toc-number">2.</span> <span class="toc-text">这次不一样：我多了个 AI 帮手</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#AI-%E5%88%B0%E5%BA%95%E5%B8%AE%E6%88%91%E5%81%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E4%BA%8B"><span class="toc-number">3.</span> <span class="toc-text">AI 到底帮我做了哪些事</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E6%9F%A5%E9%87%8D%EF%BC%9A%E5%85%88%E5%88%AB%E6%80%A5%E7%9D%80%E5%86%99%EF%BC%8C%E7%9C%8B%E7%9C%8B%E6%9C%89%E6%B2%A1%E6%9C%89%E4%BA%BA%E6%8F%90%E8%BF%87"><span class="toc-number">3.1.</span> <span class="toc-text">1. 查重：先别急着写，看看有没有人提过</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-%E5%86%B3%E7%AD%96%EF%BC%9A%E6%8A%8A%E3%80%8C%E8%A6%81%E4%B8%8D%E8%A6%81%E6%8F%90%E3%80%8D%E6%8B%86%E6%88%90%E5%87%A0%E4%B8%AA%E6%88%91%E8%83%BD%E5%9B%9E%E7%AD%94%E7%9A%84%E5%B0%8F%E9%97%AE%E9%A2%98"><span class="toc-number">3.2.</span> <span class="toc-text">2. 决策：把「要不要提」拆成几个我能回答的小问题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-%E8%B5%B7%E8%8D%89%E4%B8%8E%E7%BF%BB%E8%AF%91%EF%BC%9A%E6%8A%8A%E5%A4%A7%E7%99%BD%E8%AF%9D%E5%8F%98%E6%88%90%E8%A7%84%E8%8C%83%E7%9A%84-issue"><span class="toc-number">3.3.</span> <span class="toc-text">3. 起草与翻译：把大白话变成规范的 issue</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-%E8%BF%9E%E6%8E%A5%E6%B5%8F%E8%A7%88%E5%99%A8%E6%8F%92%E4%BB%B6%EF%BC%9A%E8%BF%9E%E5%8D%8F%E8%AE%AE%E4%B8%8D%E5%8C%B9%E9%85%8D%E9%83%BD%E8%83%BD%E8%87%AA%E5%B7%B1%E4%BF%AE"><span class="toc-number">3.4.</span> <span class="toc-text">4. 连接浏览器插件：连协议不匹配都能自己修</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-%E5%A1%AB%E8%A1%A8%E4%B8%8E%E6%8F%90%E4%BA%A4%EF%BC%9A%E6%88%91%E7%9C%8B%E7%9D%80%E5%AE%83%E6%8A%8A%E5%86%85%E5%AE%B9%E5%A1%AB%E8%BF%9B%E9%A1%B5%E9%9D%A2"><span class="toc-number">3.5.</span> <span class="toc-text">5. 填表与提交：我看着它把内容填进页面</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-%E8%BF%BD%E8%B8%AA%E8%BF%9B%E5%B1%95%EF%BC%9A%E6%88%91%E6%8F%90%E7%9A%84%E9%97%AE%E9%A2%98%E7%9C%9F%E7%9A%84%E8%A2%AB%E4%BF%AE%E5%A5%BD%E4%BA%86"><span class="toc-number">3.6.</span> <span class="toc-text">6. 追踪进展：我提的问题真的被修好了</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#7-%E9%A1%BA%E6%89%8B%E5%81%9A%E7%9A%84%EF%BC%9A%E6%A2%B3%E7%90%86%E6%95%B4%E4%B8%AA%E5%BE%85%E5%8A%9E%E5%88%97%E8%A1%A8"><span class="toc-number">3.7.</span> <span class="toc-text">7. 顺手做的：梳理整个待办列表</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E8%AF%B4%E3%80%8C%E8%BF%99%E4%B9%88%E7%88%BD%E3%80%8D"><span class="toc-number">4.</span> <span class="toc-text">为什么说「这么爽」</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E"><span class="toc-number">5.</span> <span class="toc-text">写在最后</span></a></li></ol>
+</div>
+</div>
+          <div class="sidebar-common-sidebar hidden"><div class="sidebar-author">
+  <img data-src="/avatar/avatar.svg" data-sizes="auto" alt="熄灭月亮陷入你" class="lazyload">
+  <div class="sidebar-author-name">熄灭月亮陷入你</div>
+  <div class="sidebar-description">Elasxny 的个人博客，记录技术学习、算法笔记与生活片段。</div>
+</div>
+<div class="sidebar-state">
+  <div class="sidebar-state-article">
+    <div>文章</div>
+    <div class="sidebar-state-number">17</div>
+  </div>
+  <div class="sidebar-state-category">
+    <div>分类</div>
+    <div class="sidebar-state-number">4</div>
+  </div>
+  <div class="sidebar-state-tag">
+    <div>标签</div>
+    <div class="sidebar-state-number">8</div>
+  </div>
+</div>
+<div class="sidebar-social" >
+    <div class="icon-github sidebar-social-icon">
+      <a href=https://github.com/Elasxny itemprop="url" target="_blank" aria-label="github" rel="noopener nofollow noreferrer"></a>
+    </div>
+</div>
+<div class="sidebar-menu">
+      <div class="sidebar-menu-link-wrap">
+        <a class="sidebar-menu-link-dummy" href="/" aria-label="首页"></a>
+          <div class="sidebar-menu-icon icon rotate">
+              &#xe62b;
+          </div>
+        <div class="sidebar-menu-link">首页</div>
+      </div>
+      <div class="sidebar-menu-link-wrap">
+        <a class="sidebar-menu-link-dummy" href="/archives" aria-label="归档"></a>
+          <div class="sidebar-menu-icon icon rotate">
+              &#xe62b;
+          </div>
+        <div class="sidebar-menu-link">归档</div>
+      </div>
+      <div class="sidebar-menu-link-wrap">
+        <a class="sidebar-menu-link-dummy" href="/about" aria-label="关于"></a>
+          <div class="sidebar-menu-icon icon rotate">
+              &#xe62b;
+          </div>
+        <div class="sidebar-menu-link">关于</div>
+      </div>
+      <div class="sidebar-menu-link-wrap">
+        <a class="sidebar-menu-link-dummy" href="/friend" aria-label="友链"></a>
+          <div class="sidebar-menu-icon icon rotate">
+              &#xe62b;
+          </div>
+        <div class="sidebar-menu-link">友链</div>
+      </div>
+</div>
+</div>
+          <div class="sidebar-btn-wrapper" style="position:static">
+            <div class="sidebar-toc-btn current"></div>
+            <div class="sidebar-common-btn"></div>
+          </div>
+    </div>
+  </div>
+  <div class="sidebar-widget">
+  </div>
+  </div>
+</aside>
+
+          <section id="main" aria-label="Main content"><article id="post-原来提Issue可以这么爽" class="h-entry article" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-inner" data-aos="fade-up">
+    <div class="article-meta">
+      <div class="article-date">
+  <span class="article-date-link icon-calendar" data-aos="zoom-in">
+    <time datetime="2026-12-22T04:18:37.000Z" itemprop="datePublished">2026-12-22</time>
+    <time style="display: none;" id="post-update-time">2026-12-22</time>
+  </span>
+</div>
+
+    </div>
+    
+    <div class="hr-line"></div>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+        <p>在写这篇文章之前，我跟 GitHub 的关系一直很「塑料」。</p>
+<span id="more"></span>
+
+<h2 id="被劝退的那些年"><a href="#被劝退的那些年" class="headerlink" title="被劝退的那些年"></a>被劝退的那些年</h2><p>我并不是没想过参与开源。相反，我常常有那种冲动——看到喜欢的工具，发现一个小问题，心里冒出「要不我去提个 issue 吧」的念头。然后，这个念头通常活不过三分钟。</p>
+<p>GitHub 的页面对我来说像一座迷宫：issue、PR、fork、rebase、commit……每个词我都认识，连在一起就变成了一堵墙。我怕提的问题太蠢被人笑，怕英文写得不地道，怕格式不对给维护者添麻烦。于是每一次，我都是打开页面，盯着「New issue」按钮发一会儿呆，然后关掉。</p>
+<p>「算了吧，我这种小白还是别去添乱了。」</p>
+<p>这句话我说了很多年。</p>
+<h2 id="这次不一样：我多了个-AI-帮手"><a href="#这次不一样：我多了个-AI-帮手" class="headerlink" title="这次不一样：我多了个 AI 帮手"></a>这次不一样：我多了个 AI 帮手</h2><p>转折点来得很简单：我身边多了一个 AI 助手。</p>
+<p>它让我意识到，困住我的从来不是「提 issue」这件事本身有多难，而是那一串我搞不定的<strong>操作步骤</strong>——查重、组织语言、翻译、填表、提交、追踪。这些步骤每一步单独看都不难，但堆在一起就足以把一个小白劝退。</p>
+<p>而这一次，这些步骤，它一样一样帮我做了。</p>
+<h2 id="AI-到底帮我做了哪些事"><a href="#AI-到底帮我做了哪些事" class="headerlink" title="AI 到底帮我做了哪些事"></a>AI 到底帮我做了哪些事</h2><h3 id="1-查重：先别急着写，看看有没有人提过"><a href="#1-查重：先别急着写，看看有没有人提过" class="headerlink" title="1. 查重：先别急着写，看看有没有人提过"></a>1. 查重：先别急着写，看看有没有人提过</h3><p>我原本的设想是「我发现问题 → 写 issue → 提交」。它做的第一件事却是按住我：<strong>先查重</strong>。</p>
+<p>它去翻了项目的 issue 列表，带回来几个我完全没想到的信息：</p>
+<ul>
+<li>项目已经改过名字，旧链接会跳转到新地址；</li>
+<li>我想提的第一个问题，其实早就有人提过，只是被关闭了，理由是「还没修，先整理列表，新版本如果还有，请新开一条」——也就是说，我正应该重新提一次；</li>
+<li>第二个问题，最新代码里其实已经实现了。</li>
+</ul>
+<p>最后一点尤其让我服气：它帮我判断出<strong>这个问题不用提了</strong>。原来提 issue 之前先确认现状，是这么重要的一件事。这一步如果靠我自己，我根本不知道从哪查起。</p>
+<h3 id="2-决策：把「要不要提」拆成几个我能回答的小问题"><a href="#2-决策：把「要不要提」拆成几个我能回答的小问题" class="headerlink" title="2. 决策：把「要不要提」拆成几个我能回答的小问题"></a>2. 决策：把「要不要提」拆成几个我能回答的小问题</h3><p>查完重，它没有直接替我决定，而是把决策拆成几个我力所能及的选择题：</p>
+<ul>
+<li>两个问题分开提，还是合在一起？</li>
+<li>用什么语言写？（中英双语 &#x2F; 英文 &#x2F; 中文）</li>
+<li>已经实现的那个问题，还写不写？</li>
+</ul>
+<p>我只需要凭直觉点选，剩下的它来落地。这种「把大问题拆成小选择」的方式，让我这个小白第一次觉得自己也能做主。</p>
+<h3 id="3-起草与翻译：把大白话变成规范的-issue"><a href="#3-起草与翻译：把大白话变成规范的-issue" class="headerlink" title="3. 起草与翻译：把大白话变成规范的 issue"></a>3. 起草与翻译：把大白话变成规范的 issue</h3><p>我给它的只是几句口语化的描述：「这个按钮不透明，看着很突兀」「希望能有个提示音」。</p>
+<p>它帮我转成了一份结构清晰的英文 issue：交代背景、引用之前那条被关闭的记录作为依据、描述复现步骤、填入环境信息。我看了看，几乎不用改。</p>
+<p>对我这种英文和安全感都不太够的人来说，这一步等于帮我把最怵的那关直接过了。</p>
+<h3 id="4-连接浏览器插件：连协议不匹配都能自己修"><a href="#4-连接浏览器插件：连协议不匹配都能自己修" class="headerlink" title="4. 连接浏览器插件：连协议不匹配都能自己修"></a>4. 连接浏览器插件：连协议不匹配都能自己修</h3><p>真正提交，用到了一个浏览器插件。中间出了个小插曲：本地的命令行工具版本太旧，和浏览器扩展的「协议版本」对不上，两边连不上。</p>
+<p>它的处理方式是：下载最新版工具、升级、重新连接。几秒钟后，扩展自动连上了——我全程什么都没懂，但事情就这么成了。</p>
+<p>以前遇到这种报错，我大概率会直接放弃。现在我发现，这类「技术性杂活」其实可以放心交给工具。</p>
+<h3 id="5-填表与提交：我看着它把内容填进页面"><a href="#5-填表与提交：我看着它把内容填进页面" class="headerlink" title="5. 填表与提交：我看着它把内容填进页面"></a>5. 填表与提交：我看着它把内容填进页面</h3><p>它打开新建 issue 的页面，把标题和正文填进去，提交前还让我确认了一遍内容。点击提交后，页面刷新，我的 issue 真的出现在了项目里。</p>
+<p>从「盯着按钮发呆」到「看着自己的 issue 出现在页面上」，中间隔着的那些步骤，是它一步一步带我走完的。</p>
+<h3 id="6-追踪进展：我提的问题真的被修好了"><a href="#6-追踪进展：我提的问题真的被修好了" class="headerlink" title="6. 追踪进展：我提的问题真的被修好了"></a>6. 追踪进展：我提的问题真的被修好了</h3><p>如果故事到这里结束，那只是「终于敢提了」。真正让我觉得「爽」的，是后面的事。</p>
+<p>过了两天，它帮我去查进展，发现那条 issue 已经被关闭、状态是 Done，还有一个专门的改动修复了这个问题。我提的一个小问题，真的有人看、有人改、有人合并了。</p>
+<p>后来它还帮我追了版本更新，确认我关心的几件事都在新版本里修好了。</p>
+<p>那种感觉很难形容：你不再只是一个「用一用」的用户，你的声音变成了项目里一条可追踪的记录，并且真的推动了改变。</p>
+<h3 id="7-顺手做的：梳理整个待办列表"><a href="#7-顺手做的：梳理整个待办列表" class="headerlink" title="7. 顺手做的：梳理整个待办列表"></a>7. 顺手做的：梳理整个待办列表</h3><p>再后来，我让它帮我看看项目的待办列表。它把几十条待办按 bug、功能请求、和我相关的几个方向分好类，还标出了哪些是官方承认的已知问题。</p>
+<p>这种整理，靠我自己一条条点开看，可能要花一下午；它几分钟就给了我一张清晰的地图。</p>
+<h2 id="为什么说「这么爽」"><a href="#为什么说「这么爽」" class="headerlink" title="为什么说「这么爽」"></a>为什么说「这么爽」</h2><p>回头看，我想把这份愉悦拆开分享给和我一样的人：</p>
+<p><strong>第一，门槛没有想象中那么高。</strong> issue 本质上就是一句「我发现了个问题」或者「我想要个功能」。你不需要写出完美的代码，也不需要把英文写得像母语者。把现象说清楚、把环境写明白，就已经是一份合格的 issue 了。</p>
+<p><strong>第二，步骤多不等于难。</strong> 困住我的从来不是某一件事很难，而是一串琐碎步骤叠在一起。当有人帮你把这些步骤一件件接过去，你会发现自己其实完全跟得上。</p>
+<p><strong>第三，你的声音真的会被听见。</strong> 在 GitHub 上，一个 issue 不是丢进黑洞的吐槽，它会变成一条可追踪的记录，会被讨论、被修复、被合并。当看到自己提的问题真的被改掉，那种参与感是「用一用」永远给不了的。</p>
+<p><strong>第四，查重是一种礼貌，引用是一种尊重。</strong> 提之前先看看有没有人提过，有的就补充、没有就新开，并在正文里引用相关的讨论。这些小细节，会让维护者更愿意认真对待你。</p>
+<h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>如果你也曾经站在 GitHub 的「New issue」按钮前发呆，犹豫要不要点下去——</p>
+<p>我想说，点下去吧。</p>
+<p>你不需要先变成大佬才有资格参与。你只要带着一双发现问题的眼睛，和一颗想让它变好的心。至于那些复杂的页面、陌生的术语、蹩脚的英文、对不上的协议版本——现在都有人能陪你一起跨过去。</p>
+<p>我是一个小白，这是我第一次提 issue，也是第一次觉得——原来参与开源，可以这么爽。</p>
+<hr>
+<p><em>这篇博客本身，也是那位 AI 助手帮我写的。</em></p>
+
+    </div>
+    <footer class="article-footer">
+        <a class="article-category-link" href="/categories/%E7%94%9F%E6%B4%BB%E8%AE%B0%E5%BD%95/" title="生活记录" data-aos="zoom-in">生活记录</a>
+
+        <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item" data-aos="zoom-in"><a class="article-tag-list-link" href="/tags/AI-%E5%B7%A5%E5%85%B7/" rel="tag" title="AI 工具">AI 工具</a></li><li class="article-tag-list-item" data-aos="zoom-in"><a class="article-tag-list-link" href="/tags/GitHub/" rel="tag" title="GitHub">GitHub</a></li><li class="article-tag-list-item" data-aos="zoom-in"><a class="article-tag-list-link" href="/tags/%E5%BC%80%E6%BA%90/" rel="tag" title="开源">开源</a></li><li class="article-tag-list-item" data-aos="zoom-in"><a class="article-tag-list-link" href="/tags/%E6%96%B0%E6%89%8B%E6%88%90%E9%95%BF/" rel="tag" title="新手成长">新手成长</a></li></ul>
+
+    </footer>
+  </div>
+    <nav id="article-nav" aria-label="Article navigation" data-aos="fade-up">
+    <div class="article-nav-link-wrap right">
+        <img data-src="/covers/furina-04.jpg" data-sizes="auto" alt="yolo训练图像识别模型" class="lazyload">
+      <a href="/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/" aria-label="后一篇: yolo训练图像识别模型"  title="后一篇: yolo训练图像识别模型"></a>
+      <div class="article-nav-caption">后一篇</div>
+      <h3 class="article-nav-title">
+          yolo训练图像识别模型
+      </h3>
+    </div>
+  </nav>
+
+</article>
+
+
+</section>
+        </div>
+        <footer id="footer" aria-label="Site footer">
+  <div style="width: 100%; overflow: hidden">
+    <div class="footer-line"></div>
+  </div>
+  <div id="footer-info">
+    <div>
+      <span class="icon-copyright"></span>
+        2020-2026
+        <span class="footer-info-sep rotate"></span>
+      熄灭月亮陷入你
+    </div>
+      <div>
+        基于&nbsp;<a href="https://hexo.io/" rel="noopener nofollow noreferrer" target="_blank">Hexo</a>&nbsp;
+        Theme.<a href="https://github.com/D-Sketon/hexo-theme-reimu" rel="noopener nofollow noreferrer" target="_blank">Reimu</a>
+      </div>
+      <div>
+        <span class="icon-brush"></span>
+        10.3k
+        &nbsp;|&nbsp;
+        <span class="icon-coffee"></span>
+        00:51
+      </div>
+      <div>
+        <span class="icon-eye"></span>
+        <span id="busuanzi_container_site_pv">总访问量&nbsp;<span id="busuanzi_value_site_pv"></span></span>
+        &nbsp;|&nbsp;
+        <span class="icon-user"></span>
+        <span id="busuanzi_container_site_uv">总访客量&nbsp;<span id="busuanzi_value_site_uv"></span></span>
+      </div>
+  </div>
+</footer>
+
+          <div class="sidebar-top">
+            <div class="sidebar-top-taichi rotate"></div>
+            <div class="arrow-up"></div>
+          </div>
+        <div id="mask" class="hide"></div>
+      </div>
+      <nav id="mobile-nav" aria-label="Mobile navigation">
+  <div class="sidebar-wrap">
+        <div class="sidebar-toc-sidebar"><h3 class="toc-title">文章目录</h3>
+<div class="sidebar-toc-wrapper toc-div-class" >
+    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A2%AB%E5%8A%9D%E9%80%80%E7%9A%84%E9%82%A3%E4%BA%9B%E5%B9%B4"><span class="toc-number">1.</span> <span class="toc-text">被劝退的那些年</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BF%99%E6%AC%A1%E4%B8%8D%E4%B8%80%E6%A0%B7%EF%BC%9A%E6%88%91%E5%A4%9A%E4%BA%86%E4%B8%AA-AI-%E5%B8%AE%E6%89%8B"><span class="toc-number">2.</span> <span class="toc-text">这次不一样：我多了个 AI 帮手</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#AI-%E5%88%B0%E5%BA%95%E5%B8%AE%E6%88%91%E5%81%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E4%BA%8B"><span class="toc-number">3.</span> <span class="toc-text">AI 到底帮我做了哪些事</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E6%9F%A5%E9%87%8D%EF%BC%9A%E5%85%88%E5%88%AB%E6%80%A5%E7%9D%80%E5%86%99%EF%BC%8C%E7%9C%8B%E7%9C%8B%E6%9C%89%E6%B2%A1%E6%9C%89%E4%BA%BA%E6%8F%90%E8%BF%87"><span class="toc-number">3.1.</span> <span class="toc-text">1. 查重：先别急着写，看看有没有人提过</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-%E5%86%B3%E7%AD%96%EF%BC%9A%E6%8A%8A%E3%80%8C%E8%A6%81%E4%B8%8D%E8%A6%81%E6%8F%90%E3%80%8D%E6%8B%86%E6%88%90%E5%87%A0%E4%B8%AA%E6%88%91%E8%83%BD%E5%9B%9E%E7%AD%94%E7%9A%84%E5%B0%8F%E9%97%AE%E9%A2%98"><span class="toc-number">3.2.</span> <span class="toc-text">2. 决策：把「要不要提」拆成几个我能回答的小问题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-%E8%B5%B7%E8%8D%89%E4%B8%8E%E7%BF%BB%E8%AF%91%EF%BC%9A%E6%8A%8A%E5%A4%A7%E7%99%BD%E8%AF%9D%E5%8F%98%E6%88%90%E8%A7%84%E8%8C%83%E7%9A%84-issue"><span class="toc-number">3.3.</span> <span class="toc-text">3. 起草与翻译：把大白话变成规范的 issue</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-%E8%BF%9E%E6%8E%A5%E6%B5%8F%E8%A7%88%E5%99%A8%E6%8F%92%E4%BB%B6%EF%BC%9A%E8%BF%9E%E5%8D%8F%E8%AE%AE%E4%B8%8D%E5%8C%B9%E9%85%8D%E9%83%BD%E8%83%BD%E8%87%AA%E5%B7%B1%E4%BF%AE"><span class="toc-number">3.4.</span> <span class="toc-text">4. 连接浏览器插件：连协议不匹配都能自己修</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-%E5%A1%AB%E8%A1%A8%E4%B8%8E%E6%8F%90%E4%BA%A4%EF%BC%9A%E6%88%91%E7%9C%8B%E7%9D%80%E5%AE%83%E6%8A%8A%E5%86%85%E5%AE%B9%E5%A1%AB%E8%BF%9B%E9%A1%B5%E9%9D%A2"><span class="toc-number">3.5.</span> <span class="toc-text">5. 填表与提交：我看着它把内容填进页面</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-%E8%BF%BD%E8%B8%AA%E8%BF%9B%E5%B1%95%EF%BC%9A%E6%88%91%E6%8F%90%E7%9A%84%E9%97%AE%E9%A2%98%E7%9C%9F%E7%9A%84%E8%A2%AB%E4%BF%AE%E5%A5%BD%E4%BA%86"><span class="toc-number">3.6.</span> <span class="toc-text">6. 追踪进展：我提的问题真的被修好了</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#7-%E9%A1%BA%E6%89%8B%E5%81%9A%E7%9A%84%EF%BC%9A%E6%A2%B3%E7%90%86%E6%95%B4%E4%B8%AA%E5%BE%85%E5%8A%9E%E5%88%97%E8%A1%A8"><span class="toc-number">3.7.</span> <span class="toc-text">7. 顺手做的：梳理整个待办列表</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E8%AF%B4%E3%80%8C%E8%BF%99%E4%B9%88%E7%88%BD%E3%80%8D"><span class="toc-number">4.</span> <span class="toc-text">为什么说「这么爽」</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E"><span class="toc-number">5.</span> <span class="toc-text">写在最后</span></a></li></ol>
+</div>
+</div>
+        <div class="sidebar-common-sidebar hidden"><div class="sidebar-author">
+  <img data-src="/avatar/avatar.svg" data-sizes="auto" alt="熄灭月亮陷入你" class="lazyload">
+  <div class="sidebar-author-name">熄灭月亮陷入你</div>
+  <div class="sidebar-description">Elasxny 的个人博客，记录技术学习、算法笔记与生活片段。</div>
+</div>
+<div class="sidebar-state">
+  <div class="sidebar-state-article">
+    <div>文章</div>
+    <div class="sidebar-state-number">17</div>
+  </div>
+  <div class="sidebar-state-category">
+    <div>分类</div>
+    <div class="sidebar-state-number">4</div>
+  </div>
+  <div class="sidebar-state-tag">
+    <div>标签</div>
+    <div class="sidebar-state-number">8</div>
+  </div>
+</div>
+<div class="sidebar-social" >
+    <div class="icon-github sidebar-social-icon">
+      <a href=https://github.com/Elasxny itemprop="url" target="_blank" aria-label="github" rel="noopener nofollow noreferrer"></a>
+    </div>
+</div>
+<div class="sidebar-menu">
+      <div class="sidebar-menu-link-wrap">
+        <a class="sidebar-menu-link-dummy" href="/" aria-label="首页"></a>
+          <div class="sidebar-menu-icon icon rotate">
+              &#xe62b;
+          </div>
+        <div class="sidebar-menu-link">首页</div>
+      </div>
+      <div class="sidebar-menu-link-wrap">
+        <a class="sidebar-menu-link-dummy" href="/archives" aria-label="归档"></a>
+          <div class="sidebar-menu-icon icon rotate">
+              &#xe62b;
+          </div>
+        <div class="sidebar-menu-link">归档</div>
+      </div>
+      <div class="sidebar-menu-link-wrap">
+        <a class="sidebar-menu-link-dummy" href="/about" aria-label="关于"></a>
+          <div class="sidebar-menu-icon icon rotate">
+              &#xe62b;
+          </div>
+        <div class="sidebar-menu-link">关于</div>
+      </div>
+      <div class="sidebar-menu-link-wrap">
+        <a class="sidebar-menu-link-dummy" href="/friend" aria-label="友链"></a>
+          <div class="sidebar-menu-icon icon rotate">
+              &#xe62b;
+          </div>
+        <div class="sidebar-menu-link">友链</div>
+      </div>
+</div>
+</div>
+  </div>
+      <div class="sidebar-btn-wrapper">
+        <div class="sidebar-toc-btn current"></div>
+        <div class="sidebar-common-btn"></div>
+      </div>
+</nav>
+
+    </div>
+    
+<script src="https://npm.webcache.cn/lazysizes@5.3.2/lazysizes.min.js" integrity="sha384-3gT&#x2F;vsepWkfz&#x2F;ff7PpWNUeMzeWoH3cDhm&#x2F;A8jM7ouoAK0&#x2F;fP&#x2F;9bcHHR5kHq2nf+e" crossorigin="anonymous"></script>
+
+
+<script src="https://npm.webcache.cn/clipboard@2.0.11/dist/clipboard.min.js" integrity="sha384-J08i8An&#x2F;QeARD9ExYpvphB8BsyOj3Gh2TSh1aLINKO3L0cMSH2dN3E22zFoXEi0Q" crossorigin="anonymous"></script>
+
+
+
+
+<script src="/js/script.js"></script>
+
+
+
+
+<script src="/js/pjax_script.js" data-pjax></script>
+
+
+
+
+
+
+
+
+
+<div id="lazy-script">
+  <div>
+      
+      
+      <script data-pjax>
+        window.REIMU_POST = {
+          author: "熄灭月亮陷入你",
+          title: "原来提 Issue 可以这么爽：一个小白的开源初体验",
+          url: "https://elasxny.github.io/2026/12/22/%E5%8E%9F%E6%9D%A5%E6%8F%90Issue%E5%8F%AF%E4%BB%A5%E8%BF%99%E4%B9%88%E7%88%BD/",
+          excerpt: "在写这篇文章之前，我跟 GitHub 的关系一直很「塑料」。",
+          description: "一个被 GitHub 复杂界面劝退无数次的小白，靠着 AI 助手完成查重、起草、翻译、提交、追踪的全流程，第一次给开源项目提 Issue，还亲眼看着自己的问题被修复。记录这段从「看不懂」到「玩得转」的愉悦经历。",
+          stripContent: "在写这篇文章之前，我跟 GitHub 的关系一直很「塑料」。   被劝退的那些年我并不是没想过参与开源。相反，我常常有那种冲动——看到喜欢的工具，发现一个小问题，心里冒出「要不我去提个 issue 吧」的念头。然后，这个念头通常活不过三分钟。 GitHub 的页面对我来说像一座迷宫：issue、PR、fork、rebase、commit……每个词我都认识，连在一起就变成了一堵墙。我怕提的问题太蠢被人笑，怕英文写得不地道，怕格式不对给维护者添麻烦。于是每一次，我都是打开页面，盯着「New issu",
+          date: "Tue Dec 22 2026 12:18:37 GMT+0800",
+          updated: "Tue Dec 22 2026 12:28:42 GMT+0800",
+          cover: "/covers/abstract-pink.svg",
+        };
+      </script>
+        
+<script src="/js/insert_highlight.js" data-pjax></script>
+
+      
+<script src="/js/tabs.js" data-pjax defer></script>
+
+      <script type="module" data-pjax>
+        (async () => {
+          const PhotoSwipeLightbox = (await safeImport("https://npm.webcache.cn/photoswipe@5.4.4/dist/photoswipe-lightbox.esm.min.js", "sha384-DiL6M/gG+wmTxmCRZyD1zee6lIhawn5TGvED0FOh7fXcN9B0aZ9dexSF/N6lrZi/")).default;
+          const initPswp = (gallery, children) => {
+            if (_$$(`${gallery} ${children}`).length > 0) {
+              new PhotoSwipeLightbox({
+                gallery,
+                children,
+                pswpModule: () => safeImport("https://npm.webcache.cn/photoswipe@5.4.4/dist/photoswipe.esm.min.js", "sha384-WkkO3GCmgkC3VQWpaV8DqhKJqpzpF9JoByxDmnV8+oTJ7m3DfYEWX1fu1scuS4+s")
+              }).init();
+            }
+          }
+          const pswp = () => {
+            initPswp('.article-entry', 'a.article-gallery-item');
+            initPswp('.article-gallery', 'a.article-gallery-item');
+          }
+          pswp();
+        })();
+      </script>
+        
+
+
+  </div>
+</div>
+
+
+  <script>
+    console.log(String.raw`%c 
+ ______     ______     __     __    __     __  __    
+/\  == \   /\  ___\   /\ \   /\ "-./  \   /\ \/\ \   
+\ \  __<   \ \  __\   \ \ \  \ \ \-./\ \  \ \ \_\ \  
+ \ \_\ \_\  \ \_____\  \ \_\  \ \_\ \ \_\  \ \_____\ 
+  \/_/ /_/   \/_____/   \/_/   \/_/  \/_/   \/_____/ 
+                                                  
+`,'color: #ff5252;')
+    console.log('%c Theme.Reimu v' + '1.12.6' + ' %c https://github.com/D-Sketon/hexo-theme-reimu ', 'color: white; background: #ff5252; padding:5px 0;', 'padding:4px;border:1px solid #ff5252;')
+  </script>
+  
+
+
+  
+<script src="https://npm.webcache.cn/busuanzi@2.3.0/bsz.pure.mini.js" integrity="sha384-0M75wtSkhjIInv4coYlaJU83+OypaRCIq2SukQVQX04eGTCBXJDuWAbJet56id+S" crossorigin="anonymous" async></script>
+
+
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.getRegistrations().then((registrations) => {
+      for (let registration of registrations) {
+        registration.unregister();
+      }
+    });
+  }
+</script>
+
+
+
+
+      <nav class="floating-rail" aria-label="快捷导航">
+  <a class="rail-link" href="/" data-path="/" aria-label="首页">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg>
+  </a>
+  <a class="rail-link" href="/archives" data-path="/archives" aria-label="归档">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg>
+  </a>
+  <a class="rail-link" href="/atom.xml" aria-label="RSS 订阅">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+  </a>
+  <a class="rail-link" href="https://github.com/Elasxny" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.1 2.3 5 2.6 5 2.6a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 3.6 9c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+  </a>
+  <button class="rail-theme" type="button" aria-label="切换明暗主题">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.5 6.5 0 0 0 9.8 9.8z"/></svg>
+  </button>
+</nav>
+<div id="reading-progress"></div>
+<script src="/js/reading-progress.js"></script>
+<script src="/js/dashboard.js"></script>
+
+  </body>
+  </html>

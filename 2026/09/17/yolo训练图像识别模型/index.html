@@ -25,7 +25,7 @@
 <meta property="og:image" content="https://elasxny.github.io/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/%E6%9C%80%E7%BB%88%E7%BB%93%E6%9E%9C%E9%9D%99%E6%80%81.jpg">
 <meta property="og:image" content="https://elasxny.github.io/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/%E6%9C%80%E7%BB%88%E7%BB%93%E6%9E%9C.png">
 <meta property="article:published_time" content="2026-09-17T09:42:01.000Z">
-<meta property="article:modified_time" content="2026-12-09T05:30:02.601Z">
+<meta property="article:modified_time" content="2026-12-22T04:36:47.672Z">
 <meta property="article:author" content="熄灭月亮陷入你">
 <meta property="article:tag" content="个人博客">
 <meta property="article:tag" content="技术笔记">
@@ -103,7 +103,7 @@
     <div class="sidebar-wrap" data-aos="fade-up">
           <div class="sidebar-toc-sidebar"><h3 class="toc-title">文章目录</h3>
 <div class="sidebar-toc-wrapper toc-div-class" >
-    <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#1%E7%B3%BB%E7%BB%9F%E5%AE%89%E8%A3%85"><span class="toc-number">1.</span> <span class="toc-text">1系统安装</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#U%E7%9B%98%E5%BC%95%E5%AF%BC"><span class="toc-number">1.1.</span> <span class="toc-text">U盘引导</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#2%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E5%87%86%E5%A4%87"><span class="toc-number">2.</span> <span class="toc-text">2模型训练准备</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AE%BF%E9%97%AEgithub"><span class="toc-number">2.1.</span> <span class="toc-text">访问github</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85"><span class="toc-number">2.2.</span> <span class="toc-text">软件安装</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#3%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83"><span class="toc-number">3.</span> <span class="toc-text">3模型训练</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#4%E6%A8%A1%E5%9E%8B%E4%BC%98%E5%8C%96"><span class="toc-number">4.</span> <span class="toc-text">4模型优化</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AF%86%E5%88%AB%E7%B1%BB%E5%9E%8B%E5%90%8D%E7%A7%B0"><span class="toc-number">4.1.</span> <span class="toc-text">识别类型名称</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%95%B0%E6%8D%AE%E9%9B%86%E6%B7%B7%E5%90%88"><span class="toc-number">4.2.</span> <span class="toc-text">数据集混合</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%A2%84%E6%B5%8B%E6%95%88%E6%9E%9C%E4%B8%8D%E4%BD%B3"><span class="toc-number">4.3.</span> <span class="toc-text">预测效果不佳</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#5%E5%8F%91%E7%8E%B0%E9%97%AE%E9%A2%98"><span class="toc-number">5.</span> <span class="toc-text">5发现问题</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#6%E5%86%8D%E6%AC%A1%E4%BC%98%E5%8C%96"><span class="toc-number">6.</span> <span class="toc-text">6再次优化</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9C%80%E7%BB%88%E8%AE%AD%E7%BB%83%E5%91%BD%E4%BB%A4%E5%8F%82%E6%95%B0"><span class="toc-number">6.1.</span> <span class="toc-text">最终训练命令参数</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E6%95%B0%E8%A7%A3%E9%87%8A"><span class="toc-number">6.2.</span> <span class="toc-text">参数解释</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%9C%80%E7%BB%88%E7%BB%93%E6%9E%9C"><span class="toc-number">7.</span> <span class="toc-text">最终结果</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%B8%AA%E4%BA%BA%E6%94%B6%E8%8E%B7"><span class="toc-number">8.</span> <span class="toc-text">个人收获</span></a></li></ol>
+    <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#1-%E7%B3%BB%E7%BB%9F%E5%AE%89%E8%A3%85"><span class="toc-number">1.</span> <span class="toc-text">1 系统安装</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#U-%E7%9B%98%E5%BC%95%E5%AF%BC"><span class="toc-number">1.1.</span> <span class="toc-text">U 盘引导</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#2-%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E5%87%86%E5%A4%87"><span class="toc-number">2.</span> <span class="toc-text">2 模型训练准备</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AE%BF%E9%97%AE-GitHub"><span class="toc-number">2.1.</span> <span class="toc-text">访问 GitHub</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85"><span class="toc-number">2.2.</span> <span class="toc-text">软件安装</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#3-%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83"><span class="toc-number">3.</span> <span class="toc-text">3 模型训练</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#4-%E6%A8%A1%E5%9E%8B%E4%BC%98%E5%8C%96"><span class="toc-number">4.</span> <span class="toc-text">4 模型优化</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AF%86%E5%88%AB%E7%B1%BB%E5%9E%8B%E5%90%8D%E7%A7%B0"><span class="toc-number">4.1.</span> <span class="toc-text">识别类型名称</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%95%B0%E6%8D%AE%E9%9B%86%E6%B7%B7%E5%90%88"><span class="toc-number">4.2.</span> <span class="toc-text">数据集混合</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%A2%84%E6%B5%8B%E6%95%88%E6%9E%9C%E4%B8%8D%E4%BD%B3"><span class="toc-number">4.3.</span> <span class="toc-text">预测效果不佳</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#5-%E5%8F%91%E7%8E%B0%E9%97%AE%E9%A2%98"><span class="toc-number">5.</span> <span class="toc-text">5 发现问题</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#6-%E5%86%8D%E6%AC%A1%E4%BC%98%E5%8C%96"><span class="toc-number">6.</span> <span class="toc-text">6 再次优化</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9C%80%E7%BB%88%E8%AE%AD%E7%BB%83%E5%91%BD%E4%BB%A4%E5%8F%82%E6%95%B0"><span class="toc-number">6.1.</span> <span class="toc-text">最终训练命令参数</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E6%95%B0%E8%A7%A3%E9%87%8A"><span class="toc-number">6.2.</span> <span class="toc-text">参数解释</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%9C%80%E7%BB%88%E7%BB%93%E6%9E%9C"><span class="toc-number">7.</span> <span class="toc-text">最终结果</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%B8%AA%E4%BA%BA%E6%94%B6%E8%8E%B7"><span class="toc-number">8.</span> <span class="toc-text">个人收获</span></a></li></ol>
 </div>
 </div>
           <div class="sidebar-common-sidebar hidden"><div class="sidebar-author">
@@ -114,7 +114,7 @@
 <div class="sidebar-state">
   <div class="sidebar-state-article">
     <div>文章</div>
-    <div class="sidebar-state-number">16</div>
+    <div class="sidebar-state-number">17</div>
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
@@ -122,7 +122,7 @@
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
-    <div class="sidebar-state-number">4</div>
+    <div class="sidebar-state-number">8</div>
   </div>
 </div>
 <div class="sidebar-social" >
@@ -178,7 +178,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-09-17T09:42:01.000Z" itemprop="datePublished">2026-09-17</time>
-    <time style="display: none;" id="post-update-time">2026-12-09</time>
+    <time style="display: none;" id="post-update-time">2026-12-22</time>
   </span>
 </div>
 
@@ -191,76 +191,65 @@
 <span id="more"></span>
 
 
-<p>此为学校机器人实验室入组考核材料</p>
+<p>这是学校机器人实验室的入组考核材料。</p>
 <p>原始考核材料仓库：<a target="_blank" rel="noopener" href="https://github.com/wei-a11y/yolov5_master.git">https://github.com/wei-a11y/yolov5_master.git</a></p>
-<p>——————————————————</p>
+<hr>
 <p>训练显卡：GTX 1650</p>
 <p>系统：Ubuntu 22.04.5 LTS</p>
 <p>电脑品牌：拯救者</p>
-<p>————————————</p>
-<p>以下为完成考核的过程，以及遇到的一些问题及解决方案</p>
-<h1 id="1系统安装"><a href="#1系统安装" class="headerlink" title="1系统安装"></a>1系统安装</h1><p>根据教程  BV1Cc41127B9  安装Ubuntu 22.04.5 LTS</p>
-<p>此版本为稳定版本</p>
-<p>教程评论区的大部分问题都是没有下载22.04版本,而是下载了更新的版本导致的</p>
-<h2 id="U盘引导"><a href="#U盘引导" class="headerlink" title="U盘引导"></a>U盘引导</h2><p>跟着B站的教程视频安装了U盘引导</p>
-<p>选择cmdpe作为备用救急系统（早些年的付费资源，现在官网已经停止维护，使用的是个人网盘的版本）</p>
-<h1 id="2模型训练准备"><a href="#2模型训练准备" class="headerlink" title="2模型训练准备"></a>2模型训练准备</h1><h2 id="访问github"><a href="#访问github" class="headerlink" title="访问github"></a>访问github</h2><p>考核点1：Ubuntu中可以使用watt tookit，解压后右键Steam++.sh文件选择作为程序运行即可</p>
+<hr>
+<p>以下记录完成考核的过程，以及遇到的问题和解决方案。</p>
+<h1 id="1-系统安装"><a href="#1-系统安装" class="headerlink" title="1 系统安装"></a>1 系统安装</h1><p>根据教程 BV1Cc41127B9 安装 Ubuntu 22.04.5 LTS。</p>
+<p>此版本为稳定版。教程评论区里的大部分问题，都是因为下载了比 22.04 更新的版本导致的。</p>
+<h2 id="U-盘引导"><a href="#U-盘引导" class="headerlink" title="U 盘引导"></a>U 盘引导</h2><p>参照 B 站教程制作了 U 盘引导盘。</p>
+<p>选择 cmdpe 作为备用救急系统（早些年的付费资源，如今官网已停止维护，使用的是个人网盘上的版本）。</p>
+<h1 id="2-模型训练准备"><a href="#2-模型训练准备" class="headerlink" title="2 模型训练准备"></a>2 模型训练准备</h1><h2 id="访问-GitHub"><a href="#访问-GitHub" class="headerlink" title="访问 GitHub"></a>访问 GitHub</h2><p>考核点 1：在 Ubuntu 中可以使用 Watt Toolkit，解压后右键 <code>Steam++.sh</code> 文件，选择「作为程序运行」即可。</p>
 <h2 id="软件安装"><a href="#软件安装" class="headerlink" title="软件安装"></a>软件安装</h2><ul>
-<li><p>git </p>
-</li>
-<li><p>anconda</p>
-</li>
-<li><p>vs code</p>
-</li>
+<li>git</li>
+<li>anconda</li>
+<li>vs code</li>
 </ul>
-<p>[Ubuntu装vscode真爽，输输指令就自己装好了，运行只需要命令行输入code就能启动]</p>
-<h1 id="3模型训练"><a href="#3模型训练" class="headerlink" title="3模型训练"></a>3模型训练</h1><p>跟着教程完整走过一遍后，发现存在一些问题</p>
+<p>在 Ubuntu 上安装 VS Code 非常顺畅，输入几条指令就能自动装好，之后在命令行输入 <code>code</code> 即可启动。</p>
+<h1 id="3-模型训练"><a href="#3-模型训练" class="headerlink" title="3 模型训练"></a>3 模型训练</h1><p>完整跟着教程走一遍后，发现了以下问题：</p>
 <ul>
-<li><p>识别类型名称为remote</p>
-</li>
-<li><p>自己的数据集和官方的coco数据集混在一起</p>
-</li>
-<li><p>模型预测的概率偏低，静态图片仅为0.52</p>
-</li>
+<li>识别类型名称为 remote</li>
+<li>自己的数据集和官方的 COCO 数据集混在了一起</li>
+<li>模型预测的概率偏低，静态图片仅为 0.52</li>
 </ul>
-<h1 id="4模型优化"><a href="#4模型优化" class="headerlink" title="4模型优化"></a>4模型优化</h1><p>考核点2：yolov5训练流程.ipynb中4.2的训练命令没有把前面下载的预训练yolov5s.yaml加入运算</p>
-<p>考核点3：conda和pip混用，容易装错labelimg</p>
-<p>针对3中存在的问题进行了一些分析和整改</p>
-<h2 id="识别类型名称"><a href="#识别类型名称" class="headerlink" title="识别类型名称"></a>识别类型名称</h2><p>remote为coco数据集的类别，并非命名错误，本质上还是训练的时候把coco数据集一起训练进去，且我自己的数据权重极低，导致不可能被识别出来，才让我误判了问题类型</p>
-<h2 id="数据集混合"><a href="#数据集混合" class="headerlink" title="数据集混合"></a>数据集混合</h2><p>在第570行  –data的默认参数是coco数据集，如果不写这个参数就会默认使用coco数据集，说明第一次的训练并没有加入我自己的数据，而是我的识别物体与coco数据集的其他物体形态相近导致出现了标注框，让我再次误判了问题类型</p>
-<p>想要纠正这个错误，只需要在训练命令中加入–data参数即可纠正这个全篇最大的问题</p>
-<h2 id="预测效果不佳"><a href="#预测效果不佳" class="headerlink" title="预测效果不佳"></a>预测效果不佳</h2><p>第一轮训练的图片样本数量较少，不足10个，导致拟合效果不佳，后期增加训练图片数量到46（20%作为验证集）<br>静态图片识别率到了0.79，摄像头识别率到了0.33</p>
+<h1 id="4-模型优化"><a href="#4-模型优化" class="headerlink" title="4 模型优化"></a>4 模型优化</h1><p>考核点 2：<code>yolov5训练流程.ipynb</code> 中 4.2 的训练命令，没有把前面下载的预训练 <code>yolov5s.yaml</code> 纳入计算。</p>
+<p>考核点 3：conda 与 pip 混用，容易装错 labelimg。</p>
+<p>针对上述问题做了一些分析和整改。</p>
+<h2 id="识别类型名称"><a href="#识别类型名称" class="headerlink" title="识别类型名称"></a>识别类型名称</h2><p>remote 是 COCO 数据集中的类别，并非命名错误。本质上还是训练时把 COCO 数据集一起训练了进去，而我自己数据的权重极低，导致目标根本不可能被识别出来，这才让我误判了问题类型。</p>
+<h2 id="数据集混合"><a href="#数据集混合" class="headerlink" title="数据集混合"></a>数据集混合</h2><p>在第 570 行，<code>--data</code> 的默认参数是 COCO 数据集。如果不写这个参数，就会默认使用 COCO 数据集——这说明第一次训练并没有加入我自己的数据，而是我的识别物体与 COCO 数据集中的其他物体形态相近，才出现了标注框，让我再次误判了问题类型。</p>
+<p>要纠正这个错误，只需在训练命令中加入 <code>--data</code> 参数即可。这是全篇最关键的修正。</p>
+<h2 id="预测效果不佳"><a href="#预测效果不佳" class="headerlink" title="预测效果不佳"></a>预测效果不佳</h2><p>第一轮训练的样本数量较少，不足 10 张，导致拟合效果不佳。后期将训练图片增加到 46 张（其中 20% 作为验证集）。</p>
+<p>静态图片识别率提升到了 0.79，摄像头识别率仅为 0.33。</p>
 <p><img src="/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/%E7%AC%AC%E4%BA%8C%E8%BD%AE%E9%9D%99%E6%80%81.jpg" alt="alt text"></p>
 <p><img src="/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/%E7%AC%AC%E4%BA%8C%E8%BD%AE.png" alt="alt text"></p>
-<h1 id="5发现问题"><a href="#5发现问题" class="headerlink" title="5发现问题"></a>5发现问题</h1><p>发现静态图片和摄像头识别率相差过大，查找资料后认定是数据泄露和过拟合，本质上还是训练样本数量不足</p>
-<p>另外，在前期的训练图片中，场景和光照都十分相似，这也是导致训练效果不佳的一个重要原因</p>
-<h1 id="6再次优化"><a href="#6再次优化" class="headerlink" title="6再次优化"></a>6再次优化</h1><p>查了一些资料，发现前期对数据集的划分有一些问题</p>
-<p>AI说更好的情况是，数据集应该有80%左右是真实背景，20%是纯色背景</p>
-<p>而且还需要加入一些负样本（图片中不存在目标物体）</p>
-<p>但是我实际执行中发现，如果不在labelImg中拉框，则这个图片会被transform.py文件自动跳过</p>
-<p>考虑到图像识别对背景的状态较为敏感，因此想快速提高摄像头识别率的方法也简单，就是截图一些摄像头拍摄的图片，把这些图片放到训练集中。</p>
-<p>虽然说这方法为一开始认为有点作弊（数据泄露抄答案），但同时我了解到在真实生产应用中也会常常把大量真实工作场景作为背景加入到模型的训练中。</p>
+<h1 id="5-发现问题"><a href="#5-发现问题" class="headerlink" title="5 发现问题"></a>5 发现问题</h1><p>静态图片与摄像头的识别率相差过大，查阅资料后判断是数据泄露与过拟合所致，本质上仍是训练样本数量不足。</p>
+<p>此外，前期训练图片的场景和光照都十分相似，这也是导致训练效果不佳的一个重要原因。</p>
+<h1 id="6-再次优化"><a href="#6-再次优化" class="headerlink" title="6 再次优化"></a>6 再次优化</h1><p>查了一些资料，发现前期对数据集的划分存在一些问题。</p>
+<p>AI 建议：数据集中约 80% 应为真实背景，20% 为纯色背景；此外还要加入一些负样本（即图片中不存在目标物体）。</p>
+<p>但实际执行中发现，如果不在 labelImg 中拉框，这张图片就会被 <code>transform.py</code> 自动跳过。</p>
+<p>考虑到图像识别对背景状态较为敏感，快速提高摄像头识别率的方法其实也很直接：截取一些摄像头拍摄的画面，把这些图片加入训练集。</p>
+<p>起初我觉得这种做法有点像「作弊」（数据泄露、抄答案），但后来了解到，在真实生产应用中也常常把大量真实工作场景作为背景加入模型训练。</p>
 <h2 id="最终训练命令参数"><a href="#最终训练命令参数" class="headerlink" title="最终训练命令参数"></a>最终训练命令参数</h2><p>python train.py <br>  –data data&#x2F;my_dataset.yaml <br>  –weights yolov5s.pt <br>  –img 640 <br>  –batch 8 <br>  –nbs 8 <br>  –noamp <br>  –epochs 200 <br>  –name my_zhijiadao_v6</p>
 <h2 id="参数解释"><a href="#参数解释" class="headerlink" title="参数解释"></a>参数解释</h2><ul>
-<li><p>模型训练图片较少，仅为50张，根据图片数量设定nbs参数为8</p>
-</li>
-<li><p>受显卡GTX 1650的限制（4GB），batch参数降低到8</p>
-</li>
-<li><p>关闭 AMP 自动混合精度，实测如果开启会溢出产生NaN导致训练无效</p>
-</li>
+<li>训练图片较少，仅 50 张，因此根据图片数量将 nbs 参数设为 8。</li>
+<li>受 GTX 1650 显卡（4GB 显存）限制，batch 参数降低到 8。</li>
+<li>关闭 AMP 自动混合精度：实测开启后会溢出产生 NaN，导致训练无效。</li>
 </ul>
 <p><img src="/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/%E8%AE%AD%E7%BB%83%E5%9B%BE%E7%89%87.png" alt="训练图片"></p>
-<h1 id="最终结果"><a href="#最终结果" class="headerlink" title="最终结果"></a>最终结果</h1><p>静态图片识别准确率提升到0.88</p>
+<h1 id="最终结果"><a href="#最终结果" class="headerlink" title="最终结果"></a>最终结果</h1><p>静态图片识别准确率提升到 0.88。</p>
 <p><img src="/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/%E6%9C%80%E7%BB%88%E7%BB%93%E6%9E%9C%E9%9D%99%E6%80%81.jpg" alt="最终结果_静态图"></p>
-<p>摄像头识别准确率提升到0.84</p>
-<p>还是那句话，识别准确率与背景关系大，晚上宿舍关灯后物体更加突出</p>
-<p>识别准确率就提高了更多</p>
+<p>摄像头识别准确率提升到 0.84。</p>
+<p>还是那句话：识别准确率与背景关系密切，晚上宿舍关灯后物体更加突出，识别准确率也随之提高了更多。</p>
 <p><img src="/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/%E6%9C%80%E7%BB%88%E7%BB%93%E6%9E%9C.png" alt="最终结果_摄像头"></p>
 <h1 id="个人收获"><a href="#个人收获" class="headerlink" title="个人收获"></a>个人收获</h1><ul>
-<li>学会Ubuntu的安装和基础使用</li>
-<li>更新自己的U盘引导工具</li>
-<li>独立完成了图像模型训练的全流程，明白数据标注、模型调优的原理</li>
-<li>对conda有了更深的理解</li>
+<li>学会 Ubuntu 的安装和基础使用</li>
+<li>更新了自己的 U 盘引导工具</li>
+<li>独立完成图像模型训练的全流程，理解了数据标注与模型调优的原理</li>
+<li>对 conda 有了更深的理解</li>
 </ul>
 
     </div>
@@ -271,6 +260,14 @@
     </footer>
   </div>
     <nav id="article-nav" aria-label="Article navigation" data-aos="fade-up">
+      <div class="article-nav-link-wrap left">
+          <img data-src="/covers/abstract-pink.svg" data-sizes="auto" alt="原来提 Issue 可以这么爽：一个小白的开源初体验" class="lazyload">
+        <a href="/2026/12/22/%E5%8E%9F%E6%9D%A5%E6%8F%90Issue%E5%8F%AF%E4%BB%A5%E8%BF%99%E4%B9%88%E7%88%BD/" aria-label="前一篇: 原来提 Issue 可以这么爽：一个小白的开源初体验" title="前一篇: 原来提 Issue 可以这么爽：一个小白的开源初体验"></a>
+        <div class="article-nav-caption">前一篇</div>
+        <h3 class="article-nav-title">
+            原来提 Issue 可以这么爽：一个小白的开源初体验
+        </h3>
+      </div>
     <div class="article-nav-link-wrap right">
         <img data-src="/covers/furina-05.jpg" data-sizes="auto" alt="markdown语法" class="lazyload">
       <a href="/2026/09/12/markdown%E8%AF%AD%E6%B3%95/" aria-label="后一篇: markdown语法"  title="后一篇: markdown语法"></a>
@@ -303,10 +300,10 @@
       </div>
       <div>
         <span class="icon-brush"></span>
-        8.3k
+        10.3k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
-        00:44
+        00:51
       </div>
       <div>
         <span class="icon-eye"></span>
@@ -328,7 +325,7 @@
   <div class="sidebar-wrap">
         <div class="sidebar-toc-sidebar"><h3 class="toc-title">文章目录</h3>
 <div class="sidebar-toc-wrapper toc-div-class" >
-    <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#1%E7%B3%BB%E7%BB%9F%E5%AE%89%E8%A3%85"><span class="toc-number">1.</span> <span class="toc-text">1系统安装</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#U%E7%9B%98%E5%BC%95%E5%AF%BC"><span class="toc-number">1.1.</span> <span class="toc-text">U盘引导</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#2%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E5%87%86%E5%A4%87"><span class="toc-number">2.</span> <span class="toc-text">2模型训练准备</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AE%BF%E9%97%AEgithub"><span class="toc-number">2.1.</span> <span class="toc-text">访问github</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85"><span class="toc-number">2.2.</span> <span class="toc-text">软件安装</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#3%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83"><span class="toc-number">3.</span> <span class="toc-text">3模型训练</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#4%E6%A8%A1%E5%9E%8B%E4%BC%98%E5%8C%96"><span class="toc-number">4.</span> <span class="toc-text">4模型优化</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AF%86%E5%88%AB%E7%B1%BB%E5%9E%8B%E5%90%8D%E7%A7%B0"><span class="toc-number">4.1.</span> <span class="toc-text">识别类型名称</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%95%B0%E6%8D%AE%E9%9B%86%E6%B7%B7%E5%90%88"><span class="toc-number">4.2.</span> <span class="toc-text">数据集混合</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%A2%84%E6%B5%8B%E6%95%88%E6%9E%9C%E4%B8%8D%E4%BD%B3"><span class="toc-number">4.3.</span> <span class="toc-text">预测效果不佳</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#5%E5%8F%91%E7%8E%B0%E9%97%AE%E9%A2%98"><span class="toc-number">5.</span> <span class="toc-text">5发现问题</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#6%E5%86%8D%E6%AC%A1%E4%BC%98%E5%8C%96"><span class="toc-number">6.</span> <span class="toc-text">6再次优化</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9C%80%E7%BB%88%E8%AE%AD%E7%BB%83%E5%91%BD%E4%BB%A4%E5%8F%82%E6%95%B0"><span class="toc-number">6.1.</span> <span class="toc-text">最终训练命令参数</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E6%95%B0%E8%A7%A3%E9%87%8A"><span class="toc-number">6.2.</span> <span class="toc-text">参数解释</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%9C%80%E7%BB%88%E7%BB%93%E6%9E%9C"><span class="toc-number">7.</span> <span class="toc-text">最终结果</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%B8%AA%E4%BA%BA%E6%94%B6%E8%8E%B7"><span class="toc-number">8.</span> <span class="toc-text">个人收获</span></a></li></ol>
+    <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#1-%E7%B3%BB%E7%BB%9F%E5%AE%89%E8%A3%85"><span class="toc-number">1.</span> <span class="toc-text">1 系统安装</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#U-%E7%9B%98%E5%BC%95%E5%AF%BC"><span class="toc-number">1.1.</span> <span class="toc-text">U 盘引导</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#2-%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E5%87%86%E5%A4%87"><span class="toc-number">2.</span> <span class="toc-text">2 模型训练准备</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AE%BF%E9%97%AE-GitHub"><span class="toc-number">2.1.</span> <span class="toc-text">访问 GitHub</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85"><span class="toc-number">2.2.</span> <span class="toc-text">软件安装</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#3-%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83"><span class="toc-number">3.</span> <span class="toc-text">3 模型训练</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#4-%E6%A8%A1%E5%9E%8B%E4%BC%98%E5%8C%96"><span class="toc-number">4.</span> <span class="toc-text">4 模型优化</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AF%86%E5%88%AB%E7%B1%BB%E5%9E%8B%E5%90%8D%E7%A7%B0"><span class="toc-number">4.1.</span> <span class="toc-text">识别类型名称</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%95%B0%E6%8D%AE%E9%9B%86%E6%B7%B7%E5%90%88"><span class="toc-number">4.2.</span> <span class="toc-text">数据集混合</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%A2%84%E6%B5%8B%E6%95%88%E6%9E%9C%E4%B8%8D%E4%BD%B3"><span class="toc-number">4.3.</span> <span class="toc-text">预测效果不佳</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#5-%E5%8F%91%E7%8E%B0%E9%97%AE%E9%A2%98"><span class="toc-number">5.</span> <span class="toc-text">5 发现问题</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#6-%E5%86%8D%E6%AC%A1%E4%BC%98%E5%8C%96"><span class="toc-number">6.</span> <span class="toc-text">6 再次优化</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9C%80%E7%BB%88%E8%AE%AD%E7%BB%83%E5%91%BD%E4%BB%A4%E5%8F%82%E6%95%B0"><span class="toc-number">6.1.</span> <span class="toc-text">最终训练命令参数</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E6%95%B0%E8%A7%A3%E9%87%8A"><span class="toc-number">6.2.</span> <span class="toc-text">参数解释</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%9C%80%E7%BB%88%E7%BB%93%E6%9E%9C"><span class="toc-number">7.</span> <span class="toc-text">最终结果</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%B8%AA%E4%BA%BA%E6%94%B6%E8%8E%B7"><span class="toc-number">8.</span> <span class="toc-text">个人收获</span></a></li></ol>
 </div>
 </div>
         <div class="sidebar-common-sidebar hidden"><div class="sidebar-author">
@@ -339,7 +336,7 @@
 <div class="sidebar-state">
   <div class="sidebar-state-article">
     <div>文章</div>
-    <div class="sidebar-state-number">16</div>
+    <div class="sidebar-state-number">17</div>
   </div>
   <div class="sidebar-state-category">
     <div>分类</div>
@@ -347,7 +344,7 @@
   </div>
   <div class="sidebar-state-tag">
     <div>标签</div>
-    <div class="sidebar-state-number">4</div>
+    <div class="sidebar-state-number">8</div>
   </div>
 </div>
 <div class="sidebar-social" >
@@ -429,9 +426,9 @@
           url: "https://elasxny.github.io/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/",
           excerpt: "学校机器人实验室入组考核记录：在 Ubuntu 与 GTX 1650 环境下完成 YOLOv5 训练的全过程与踩坑总结。",
           description: "学校机器人实验室入组考核记录：在 Ubuntu 与 GTX 1650 环境下完成 YOLOv5 训练。",
-          stripContent: "学校机器人实验室入组考核记录：在 Ubuntu 与 GTX 1650 环境下完成 YOLOv5 训练的全过程与踩坑总结。    此为学校机器人实验室入组考核材料 原始考核材料仓库：https://github.com/wei-a11y/yolov5_master.git —————————————————— 训练显卡：GTX 1650 系统：Ubuntu 22.04.5 LTS 电脑品牌：拯救者 ———————————— 以下为完成考核的过程，以及遇到的一些问题及解决方案 1系统安装根据教程  ",
+          stripContent: "学校机器人实验室入组考核记录：在 Ubuntu 与 GTX 1650 环境下完成 YOLOv5 训练的全过程与踩坑总结。    这是学校机器人实验室的入组考核材料。 原始考核材料仓库：https://github.com/wei-a11y/yolov5_master.git  训练显卡：GTX 1650 系统：Ubuntu 22.04.5 LTS 电脑品牌：拯救者  以下记录完成考核的过程，以及遇到的问题和解决方案。 1 系统安装根据教程 BV1Cc41127B9 安装 Ubuntu 22.04",
           date: "Thu Sep 17 2026 17:42:01 GMT+0800",
-          updated: "Wed Dec 09 2026 13:30:02 GMT+0800",
+          updated: "Tue Dec 22 2026 12:36:47 GMT+0800",
           cover: "/covers/furina-04.jpg",
         };
       </script>
