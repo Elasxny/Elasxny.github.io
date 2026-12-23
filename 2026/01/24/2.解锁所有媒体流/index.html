@@ -20,7 +20,7 @@
 <meta property="og:description" content="记录使用 AudioVisual 项目解锁媒体流的流程与环境准备。">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-01-24T04:03:06.000Z">
-<meta property="article:modified_time" content="2026-12-22T04:33:27.319Z">
+<meta property="article:modified_time" content="2026-12-23T02:26:29.204Z">
 <meta property="article:author" content="熄灭月亮陷入你">
 <meta property="article:tag" content="github推荐">
 <meta name="twitter:card" content="summary">
@@ -169,7 +169,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-01-24T04:03:06.000Z" itemprop="datePublished">2026-01-24</time>
-    <time style="display: none;" id="post-update-time">2026-12-22</time>
+    <time style="display: none;" id="post-update-time">2026-12-23</time>
   </span>
 </div>
 
@@ -181,15 +181,15 @@
         <p>记录使用 AudioVisual 项目解锁媒体流的流程与环境准备。</p>
 <span id="more"></span>
 
-<p>&#x3D;&#x3D;本文意在记录个人使用 AudioVisual 项目的流程。&#x3D;&#x3D;</p>
+<p>&#x3D;&#x3D;本文记录个人使用 AudioVisual 项目的完整流程。&#x3D;&#x3D;</p>
 <p>&#x3D;&#x3D;操作系统：Windows 11&#x3D;&#x3D;</p>
-<p>&#x3D;&#x3D;Linux &#x2F; macOS 请移步 issue。&#x3D;&#x3D;</p>
+<p>&#x3D;&#x3D;Linux &#x2F; macOS 环境请参阅项目 issue。&#x3D;&#x3D;</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">GitHub 项目地址</span><br><span class="line">https://github.com/RemotePinee/AudioVisual</span><br></pre></td></tr></table></figure>
 
 <h2 id="运行前置条件"><a href="#运行前置条件" class="headerlink" title="运行前置条件"></a>运行前置条件</h2><ul>
 <li>node.js 16.x 或更高版本</li>
 <li>npm 8.x 或更高版本</li>
-<li>git（用于把项目克隆到本地）</li>
+<li>git（用于将项目克隆至本地）</li>
 </ul>
 <h2 id="安装-Node-js-和-npm"><a href="#安装-Node-js-和-npm" class="headerlink" title="安装 Node.js 和 npm"></a>安装 Node.js 和 npm</h2><p>安装 Node.js：</p>
 <p><a target="_blank" rel="noopener" href="https://nodejs.org/zh-cn/download">https://nodejs.org/zh-cn/download</a></p>
@@ -202,10 +202,10 @@
 <h2 id="安装步骤"><a href="#安装步骤" class="headerlink" title="安装步骤"></a>安装步骤</h2><p>进入命令行工具（CMD），依次执行以下命令：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">git clone https://github.com/RemotePinee/AudioVisual.git</span><br><span class="line"></span><br><span class="line">cd AudioVisual</span><br><span class="line"></span><br><span class="line">npm install</span><br><span class="line"></span><br><span class="line">npm start</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
-<p>补充：</p>
+<p>补充说明：</p>
 <ul>
 <li><code>npm install</code> 耗时较长，请耐心等待。</li>
-<li>B 站部分视频解析失败，可前往奈飞工厂。</li>
+<li>部分 B 站视频解析失败，可前往奈飞工厂。</li>
 </ul>
 <h2 id="报错及解决方法"><a href="#报错及解决方法" class="headerlink" title="报错及解决方法"></a>报错及解决方法</h2><h3 id="npm-error-RequestError-unable-to-verify-the-first-certificate-if-the-root-CA-is-installed-locally-try-running-Node-js-with-–use-system-ca"><a href="#npm-error-RequestError-unable-to-verify-the-first-certificate-if-the-root-CA-is-installed-locally-try-running-Node-js-with-–use-system-ca" class="headerlink" title="npm error RequestError: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with –use-system-ca"></a>npm error RequestError: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with –use-system-ca</h3><p>设置环境变量以跳过 SSL 验证（来自 DeepSeek）：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">// 临时设置环境变量</span><br><span class="line">set NODE_TLS_REJECT_UNAUTHORIZED=0</span><br><span class="line"></span><br><span class="line">或</span><br><span class="line"></span><br><span class="line">// 禁用 npm 的严格 SSL 检查</span><br><span class="line">npm config set strict-ssl false</span><br><span class="line"></span><br></pre></td></tr></table></figure>
@@ -259,10 +259,10 @@
       </div>
       <div>
         <span class="icon-brush"></span>
-        14.9k
+        14.8k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
-        01:08
+        01:07
       </div>
       <div>
         <span class="icon-eye"></span>
@@ -385,9 +385,9 @@
           url: "https://elasxny.github.io/2026/01/24/2.%E8%A7%A3%E9%94%81%E6%89%80%E6%9C%89%E5%AA%92%E4%BD%93%E6%B5%81/",
           excerpt: "记录使用 AudioVisual 项目解锁媒体流的流程与环境准备。",
           description: "记录使用 AudioVisual 项目解锁媒体流的流程与环境准备。",
-          stripContent: "记录使用 AudioVisual 项目解锁媒体流的流程与环境准备。   &amp;#x3D;&amp;#x3D;本文意在记录个人使用 AudioVisual 项目的流程。&amp;#x3D;&amp;#x3D; &amp;#x3D;&amp;#x3D;操作系统：Windows 11&amp;#x3D;&amp;#x3D; &amp;#x3D;&amp;#x3D;Linux &amp;#x2F; macOS 请移步 issue。&amp;#x3D;&amp;#x3D; 12GitHub 项目地址https://github.com/RemotePinee/AudioVisual  运行前置条件 no",
+          stripContent: "记录使用 AudioVisual 项目解锁媒体流的流程与环境准备。   &amp;#x3D;&amp;#x3D;本文记录个人使用 AudioVisual 项目的完整流程。&amp;#x3D;&amp;#x3D; &amp;#x3D;&amp;#x3D;操作系统：Windows 11&amp;#x3D;&amp;#x3D; &amp;#x3D;&amp;#x3D;Linux &amp;#x2F; macOS 环境请参阅项目 issue。&amp;#x3D;&amp;#x3D; 12GitHub 项目地址https://github.com/RemotePinee/AudioVisual  运行前置条",
           date: "Sat Jan 24 2026 12:03:06 GMT+0800",
-          updated: "Tue Dec 22 2026 12:33:27 GMT+0800",
+          updated: "Wed Dec 23 2026 10:26:29 GMT+0800",
           cover: "/covers/abstract-blue.svg",
         };
       </script>

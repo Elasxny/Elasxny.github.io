@@ -20,7 +20,7 @@
 <meta property="og:description" content="蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-01-28T11:31:35.000Z">
-<meta property="article:modified_time" content="2026-12-22T04:33:47.146Z">
+<meta property="article:modified_time" content="2026-12-23T02:26:38.461Z">
 <meta property="article:author" content="熄灭月亮陷入你">
 <meta property="article:tag" content="蓝桥">
 <meta name="twitter:card" content="summary">
@@ -169,7 +169,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-01-28T11:31:35.000Z" itemprop="datePublished">2026-01-28</time>
-    <time style="display: none;" id="post-update-time">2026-12-22</time>
+    <time style="display: none;" id="post-update-time">2026-12-23</time>
   </span>
 </div>
 
@@ -181,13 +181,13 @@
         <p>蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。</p>
 <span id="more"></span>
 
-<p>遍历字符串 s，判断当前字符是否已在 res 中出现：若未出现，则将其加入 res；若已出现，则将其从 res 中删除。</p>
-<p>显然，res 中剩余的字符就是不重复的字符，其长度即为不重复字符的个数。</p>
+<p>遍历字符串 s，判断当前字符是否已存在于 res 中：若未出现，则将其加入 res；若已出现，则将其从 res 中删除。</p>
+<p>由此可见，res 中剩余的字符即为互不重复的字符，其长度即为不重复字符的个数。</p>
 <p>代码如下：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br></pre></td><td class="code"><pre><span class="line">#include &lt;iostream&gt;</span><br><span class="line">    #include &lt;string&gt;   </span><br><span class="line">    using namespace std;</span><br><span class="line">    int n;</span><br><span class="line">    string s,res;</span><br><span class="line">    int main()</span><br><span class="line">    &#123;</span><br><span class="line">        cin &gt;&gt; n &gt;&gt; s;</span><br><span class="line">    </span><br><span class="line">        for (int i = 0; i &lt; n; i++) &#123;</span><br><span class="line">            auto pos = res.find(s[i]);</span><br><span class="line">		</span><br><span class="line">            if (pos== string::npos) &#123;</span><br><span class="line">                //no</span><br><span class="line">                res = res + s[i];</span><br><span class="line">				</span><br><span class="line">          </span><br><span class="line">            &#125;</span><br><span class="line">            else &#123;</span><br><span class="line">                //yes</span><br><span class="line">                </span><br><span class="line">                res.erase(pos,1);</span><br><span class="line">            &#125;</span><br><span class="line"></span><br><span class="line">        &#125;</span><br><span class="line">        cout &lt;&lt;  res.size() &lt;&lt; endl;</span><br><span class="line">        return 0;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">    &#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
-<p>提交后发现通过率为 90%。</p>
-<p>检查后得知，遗漏了 res 为空的情况。</p>
+<p>提交后通过率为 90%。</p>
+<p>经检查，遗漏了 res 为空的情形。</p>
 <p>修改如下：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line">#include &lt;iostream&gt;</span><br><span class="line">#include &lt;string&gt;   </span><br><span class="line">using namespace std;</span><br><span class="line">int n;</span><br><span class="line">string s,res;</span><br><span class="line">int main()</span><br><span class="line">&#123;</span><br><span class="line">    cin &gt;&gt; n &gt;&gt; s;</span><br><span class="line"></span><br><span class="line">    for (int i = 0; i &lt; n; i++) &#123;</span><br><span class="line">        auto pos = res.find(s[i]);</span><br><span class="line">		</span><br><span class="line">        if (pos== string::npos) &#123;</span><br><span class="line">            //no</span><br><span class="line">            res = res + s[i];</span><br><span class="line"></span><br><span class="line">      </span><br><span class="line">        &#125;</span><br><span class="line">        else &#123;</span><br><span class="line">            //yes</span><br><span class="line">            </span><br><span class="line">            res.erase(pos,1);</span><br><span class="line">        &#125;</span><br><span class="line"></span><br><span class="line">    &#125;</span><br><span class="line">    if (res.empty()) &#123;</span><br><span class="line">        cout &lt;&lt; 1 &lt;&lt; endl;</span><br><span class="line">    &#125;</span><br><span class="line">    else &#123;</span><br><span class="line">        cout &lt;&lt; res.size() &lt;&lt; endl;</span><br><span class="line">    &#125;</span><br><span class="line">    return 0;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
@@ -247,10 +247,10 @@
       </div>
       <div>
         <span class="icon-brush"></span>
-        14.9k
+        14.8k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
-        01:08
+        01:07
       </div>
       <div>
         <span class="icon-eye"></span>
@@ -373,9 +373,9 @@
           url: "https://elasxny.github.io/2026/01/28/4.%E8%93%9D%E6%A1%A521192/",
           excerpt: "蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。",
           description: "蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。",
-          stripContent: "蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。   遍历字符串 s，判断当前字符是否已在 res 中出现：若未出现，则将其加入 res；若已出现，则将其从 res 中删除。 显然，res 中剩余的字符就是不重复的字符，其长度即为不重复字符的个数。 代码如下： 12345678910111213141516171819202122232425262728293031#include &amp;lt;iostream&amp;gt;    #include &amp;lt;string&amp;gt;       usi",
+          stripContent: "蓝桥杯练习记录：利用集合思想筛选字符串中重复出现的字符。   遍历字符串 s，判断当前字符是否已存在于 res 中：若未出现，则将其加入 res；若已出现，则将其从 res 中删除。 由此可见，res 中剩余的字符即为互不重复的字符，其长度即为不重复字符的个数。 代码如下： 12345678910111213141516171819202122232425262728293031#include &amp;lt;iostream&amp;gt;    #include &amp;lt;string&amp;gt;       ",
           date: "Wed Jan 28 2026 19:31:35 GMT+0800",
-          updated: "Tue Dec 22 2026 12:33:47 GMT+0800",
+          updated: "Wed Dec 23 2026 10:26:38 GMT+0800",
           cover: "/covers/abstract-violet.svg",
         };
       </script>

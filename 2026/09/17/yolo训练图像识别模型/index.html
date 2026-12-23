@@ -25,7 +25,7 @@
 <meta property="og:image" content="https://elasxny.github.io/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/%E6%9C%80%E7%BB%88%E7%BB%93%E6%9E%9C%E9%9D%99%E6%80%81.jpg">
 <meta property="og:image" content="https://elasxny.github.io/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/%E6%9C%80%E7%BB%88%E7%BB%93%E6%9E%9C.png">
 <meta property="article:published_time" content="2026-09-17T09:42:01.000Z">
-<meta property="article:modified_time" content="2026-12-22T04:36:47.672Z">
+<meta property="article:modified_time" content="2026-12-23T02:27:46.784Z">
 <meta property="article:author" content="熄灭月亮陷入你">
 <meta property="article:tag" content="个人博客">
 <meta property="article:tag" content="技术笔记">
@@ -178,7 +178,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-09-17T09:42:01.000Z" itemprop="datePublished">2026-09-17</time>
-    <time style="display: none;" id="post-update-time">2026-12-22</time>
+    <time style="display: none;" id="post-update-time">2026-12-23</time>
   </span>
 </div>
 
@@ -187,11 +187,11 @@
     <div class="hr-line"></div>
     
     <div class="e-content article-entry" itemprop="articleBody">
-        <p>学校机器人实验室入组考核记录：在 Ubuntu 与 GTX 1650 环境下完成 YOLOv5 训练的全过程与踩坑总结。</p>
+        <p>学校机器人实验室入组考核记录：在 Ubuntu 与 GTX 1650 环境下完成 YOLOv5 训练的全过程与问题排查总结。</p>
 <span id="more"></span>
 
 
-<p>这是学校机器人实验室的入组考核材料。</p>
+<p>本文为学校机器人实验室的入组考核材料整理。</p>
 <p>原始考核材料仓库：<a target="_blank" rel="noopener" href="https://github.com/wei-a11y/yolov5_master.git">https://github.com/wei-a11y/yolov5_master.git</a></p>
 <hr>
 <p>训练显卡：GTX 1650</p>
@@ -209,7 +209,7 @@
 <li>anconda</li>
 <li>vs code</li>
 </ul>
-<p>在 Ubuntu 上安装 VS Code 非常顺畅，输入几条指令就能自动装好，之后在命令行输入 <code>code</code> 即可启动。</p>
+<p>在 Ubuntu 上安装 VS Code 较为便捷，通过数条指令即可完成安装，随后在命令行输入 <code>code</code> 即可启动。</p>
 <h1 id="3-模型训练"><a href="#3-模型训练" class="headerlink" title="3 模型训练"></a>3 模型训练</h1><p>完整跟着教程走一遍后，发现了以下问题：</p>
 <ul>
 <li>识别类型名称为 remote</li>
@@ -219,20 +219,20 @@
 <h1 id="4-模型优化"><a href="#4-模型优化" class="headerlink" title="4 模型优化"></a>4 模型优化</h1><p>考核点 2：<code>yolov5训练流程.ipynb</code> 中 4.2 的训练命令，没有把前面下载的预训练 <code>yolov5s.yaml</code> 纳入计算。</p>
 <p>考核点 3：conda 与 pip 混用，容易装错 labelimg。</p>
 <p>针对上述问题做了一些分析和整改。</p>
-<h2 id="识别类型名称"><a href="#识别类型名称" class="headerlink" title="识别类型名称"></a>识别类型名称</h2><p>remote 是 COCO 数据集中的类别，并非命名错误。本质上还是训练时把 COCO 数据集一起训练了进去，而我自己数据的权重极低，导致目标根本不可能被识别出来，这才让我误判了问题类型。</p>
-<h2 id="数据集混合"><a href="#数据集混合" class="headerlink" title="数据集混合"></a>数据集混合</h2><p>在第 570 行，<code>--data</code> 的默认参数是 COCO 数据集。如果不写这个参数，就会默认使用 COCO 数据集——这说明第一次训练并没有加入我自己的数据，而是我的识别物体与 COCO 数据集中的其他物体形态相近，才出现了标注框，让我再次误判了问题类型。</p>
-<p>要纠正这个错误，只需在训练命令中加入 <code>--data</code> 参数即可。这是全篇最关键的修正。</p>
+<h2 id="识别类型名称"><a href="#识别类型名称" class="headerlink" title="识别类型名称"></a>识别类型名称</h2><p>remote 是 COCO 数据集中的类别，并非命名错误。原因在于训练时同时引入了 COCO 数据集，而自有数据的权重极低，导致目标物体无法被识别，从而误判了问题类型。</p>
+<h2 id="数据集混合"><a href="#数据集混合" class="headerlink" title="数据集混合"></a>数据集混合</h2><p>在第 570 行，<code>--data</code> 的默认参数为 COCO 数据集。若未显式指定该参数，训练将默认使用 COCO 数据集。这表明首次训练并未纳入自有数据，而是待识别物体与 COCO 数据集中的物体形态相近，因而产生了标注框，导致再次误判问题类型。</p>
+<p>修正方式是在训练命令中显式加入 <code>--data</code> 参数，这是整个过程中最关键的一处调整。</p>
 <h2 id="预测效果不佳"><a href="#预测效果不佳" class="headerlink" title="预测效果不佳"></a>预测效果不佳</h2><p>第一轮训练的样本数量较少，不足 10 张，导致拟合效果不佳。后期将训练图片增加到 46 张（其中 20% 作为验证集）。</p>
 <p>静态图片识别率提升到了 0.79，摄像头识别率仅为 0.33。</p>
 <p><img src="/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/%E7%AC%AC%E4%BA%8C%E8%BD%AE%E9%9D%99%E6%80%81.jpg" alt="alt text"></p>
 <p><img src="/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/%E7%AC%AC%E4%BA%8C%E8%BD%AE.png" alt="alt text"></p>
 <h1 id="5-发现问题"><a href="#5-发现问题" class="headerlink" title="5 发现问题"></a>5 发现问题</h1><p>静态图片与摄像头的识别率相差过大，查阅资料后判断是数据泄露与过拟合所致，本质上仍是训练样本数量不足。</p>
 <p>此外，前期训练图片的场景和光照都十分相似，这也是导致训练效果不佳的一个重要原因。</p>
-<h1 id="6-再次优化"><a href="#6-再次优化" class="headerlink" title="6 再次优化"></a>6 再次优化</h1><p>查了一些资料，发现前期对数据集的划分存在一些问题。</p>
-<p>AI 建议：数据集中约 80% 应为真实背景，20% 为纯色背景；此外还要加入一些负样本（即图片中不存在目标物体）。</p>
-<p>但实际执行中发现，如果不在 labelImg 中拉框，这张图片就会被 <code>transform.py</code> 自动跳过。</p>
-<p>考虑到图像识别对背景状态较为敏感，快速提高摄像头识别率的方法其实也很直接：截取一些摄像头拍摄的画面，把这些图片加入训练集。</p>
-<p>起初我觉得这种做法有点像「作弊」（数据泄露、抄答案），但后来了解到，在真实生产应用中也常常把大量真实工作场景作为背景加入模型训练。</p>
+<h1 id="6-再次优化"><a href="#6-再次优化" class="headerlink" title="6 再次优化"></a>6 再次优化</h1><p>查阅相关资料后，发现前期对数据集的划分存在一定问题。</p>
+<p>相关建议如下：数据集中约 80% 应为真实背景，20% 为纯色背景；此外还需加入若干负样本，即不包含目标物体的图片。</p>
+<p>但实际执行时发现，若未在 labelImg 中标注边框，该图片会被 <code>transform.py</code> 自动跳过。</p>
+<p>考虑到图像识别对背景状态较为敏感，提升摄像头识别率的直接方法是截取若干摄像头拍摄的画面，并将其加入训练集。</p>
+<p>起初认为该做法接近数据泄露，但后续了解到，在实际生产应用中也常将大量真实工作场景作为背景纳入模型训练。</p>
 <h2 id="最终训练命令参数"><a href="#最终训练命令参数" class="headerlink" title="最终训练命令参数"></a>最终训练命令参数</h2><p>python train.py <br>  –data data&#x2F;my_dataset.yaml <br>  –weights yolov5s.pt <br>  –img 640 <br>  –batch 8 <br>  –nbs 8 <br>  –noamp <br>  –epochs 200 <br>  –name my_zhijiadao_v6</p>
 <h2 id="参数解释"><a href="#参数解释" class="headerlink" title="参数解释"></a>参数解释</h2><ul>
 <li>训练图片较少，仅 50 张，因此根据图片数量将 nbs 参数设为 8。</li>
@@ -243,7 +243,7 @@
 <h1 id="最终结果"><a href="#最终结果" class="headerlink" title="最终结果"></a>最终结果</h1><p>静态图片识别准确率提升到 0.88。</p>
 <p><img src="/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/%E6%9C%80%E7%BB%88%E7%BB%93%E6%9E%9C%E9%9D%99%E6%80%81.jpg" alt="最终结果_静态图"></p>
 <p>摄像头识别准确率提升到 0.84。</p>
-<p>还是那句话：识别准确率与背景关系密切，晚上宿舍关灯后物体更加突出，识别准确率也随之提高了更多。</p>
+<p>由此可见，识别准确率与背景条件密切相关：夜间宿舍关灯后目标物体更为突出，识别准确率也随之进一步提升。</p>
 <p><img src="/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/%E6%9C%80%E7%BB%88%E7%BB%93%E6%9E%9C.png" alt="最终结果_摄像头"></p>
 <h1 id="个人收获"><a href="#个人收获" class="headerlink" title="个人收获"></a>个人收获</h1><ul>
 <li>学会 Ubuntu 的安装和基础使用</li>
@@ -300,10 +300,10 @@
       </div>
       <div>
         <span class="icon-brush"></span>
-        14.9k
+        14.8k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
-        01:08
+        01:07
       </div>
       <div>
         <span class="icon-eye"></span>
@@ -424,11 +424,11 @@
           author: "熄灭月亮陷入你",
           title: "yolo训练图像识别模型",
           url: "https://elasxny.github.io/2026/09/17/yolo%E8%AE%AD%E7%BB%83%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E6%A8%A1%E5%9E%8B/",
-          excerpt: "学校机器人实验室入组考核记录：在 Ubuntu 与 GTX 1650 环境下完成 YOLOv5 训练的全过程与踩坑总结。",
+          excerpt: "学校机器人实验室入组考核记录：在 Ubuntu 与 GTX 1650 环境下完成 YOLOv5 训练的全过程与问题排查总结。",
           description: "学校机器人实验室入组考核记录：在 Ubuntu 与 GTX 1650 环境下完成 YOLOv5 训练。",
-          stripContent: "学校机器人实验室入组考核记录：在 Ubuntu 与 GTX 1650 环境下完成 YOLOv5 训练的全过程与踩坑总结。    这是学校机器人实验室的入组考核材料。 原始考核材料仓库：https://github.com/wei-a11y/yolov5_master.git  训练显卡：GTX 1650 系统：Ubuntu 22.04.5 LTS 电脑品牌：拯救者  以下记录完成考核的过程，以及遇到的问题和解决方案。 1 系统安装根据教程 BV1Cc41127B9 安装 Ubuntu 22.04",
+          stripContent: "学校机器人实验室入组考核记录：在 Ubuntu 与 GTX 1650 环境下完成 YOLOv5 训练的全过程与问题排查总结。    本文为学校机器人实验室的入组考核材料整理。 原始考核材料仓库：https://github.com/wei-a11y/yolov5_master.git  训练显卡：GTX 1650 系统：Ubuntu 22.04.5 LTS 电脑品牌：拯救者  以下记录完成考核的过程，以及遇到的问题和解决方案。 1 系统安装根据教程 BV1Cc41127B9 安装 Ubuntu ",
           date: "Thu Sep 17 2026 17:42:01 GMT+0800",
-          updated: "Tue Dec 22 2026 12:36:47 GMT+0800",
+          updated: "Wed Dec 23 2026 10:27:46 GMT+0800",
           cover: "/covers/furina-04.jpg",
         };
       </script>

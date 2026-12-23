@@ -20,7 +20,7 @@
 <meta property="og:description" content="用固定数组配合取余运算模拟环形结构，实现循环队列与环形遍历。">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-02-05T12:59:15.000Z">
-<meta property="article:modified_time" content="2026-12-22T04:34:20.052Z">
+<meta property="article:modified_time" content="2026-12-23T02:27:07.446Z">
 <meta property="article:author" content="熄灭月亮陷入你">
 <meta property="article:tag" content="个人博客">
 <meta property="article:tag" content="技术笔记">
@@ -172,7 +172,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-02-05T12:59:15.000Z" itemprop="datePublished">2026-02-05</time>
-    <time style="display: none;" id="post-update-time">2026-12-22</time>
+    <time style="display: none;" id="post-update-time">2026-12-23</time>
   </span>
 </div>
 
@@ -184,12 +184,12 @@
         <p>用固定数组配合取余运算模拟环形结构，实现循环队列与环形遍历。</p>
 <span id="more"></span>
 
-<p>数组本身并非环形结构，但可以通过逻辑处理让它呈现出环形效果。</p>
-<p>例如，用固定大小的数组实现循环队列：当队尾到达数组末尾时，下一个元素可以从数组开头继续存储。</p>
+<p>数组在物理存储上并非环形结构，但可通过逻辑处理模拟出环形效果。</p>
+<p>例如，使用固定大小的数组实现循环队列：当队尾到达数组末尾时，下一个元素可从数组开头继续存储。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line">while (i &lt; arr.size()) &#123;</span><br><span class="line">    cout &lt;&lt; arr[i] &lt;&lt; endl;</span><br><span class="line">    i = (i + 1) % arr.size();</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
 <p>&#x3D;&#x3D;这段代码的关键在于取余运算。&#x3D;&#x3D;</p>
-<p>当 i 到达数组末尾时，<code>i + 1</code> 对 <code>arr.size()</code> 取余会重新变为 0，也就是回到数组头部。这样就在逻辑上形成了一个环形数组，可以一直遍历下去。</p>
+<p>当 i 到达数组末尾时，<code>i + 1</code> 对 <code>arr.size()</code> 取余后重新变为 0，即回到数组头部。由此在逻辑上构成环形数组，可循环遍历。</p>
 
     </div>
     <footer class="article-footer">
@@ -239,10 +239,10 @@
       </div>
       <div>
         <span class="icon-brush"></span>
-        14.9k
+        14.8k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
-        01:08
+        01:07
       </div>
       <div>
         <span class="icon-eye"></span>
@@ -365,9 +365,9 @@
           url: "https://elasxny.github.io/2026/02/05/12-%E7%8E%AF%E5%BD%A2%E6%95%B0%E7%BB%84/",
           excerpt: "用固定数组配合取余运算模拟环形结构，实现循环队列与环形遍历。",
           description: "用固定数组配合取余运算模拟环形结构，实现循环队列与环形遍历。",
-          stripContent: "用固定数组配合取余运算模拟环形结构，实现循环队列与环形遍历。   数组本身并非环形结构，但可以通过逻辑处理让它呈现出环形效果。 例如，用固定大小的数组实现循环队列：当队尾到达数组末尾时，下一个元素可以从数组开头继续存储。 123456while (i &amp;lt; arr.size()) &amp;#123;    cout &amp;lt;&amp;lt; arr[i] &amp;lt;&amp;lt; endl;    i = (i + 1) % arr.size();&amp;#125;  &amp;#x3D;&amp;#x3D;这段代码的关键在于取余运算",
+          stripContent: "用固定数组配合取余运算模拟环形结构，实现循环队列与环形遍历。   数组在物理存储上并非环形结构，但可通过逻辑处理模拟出环形效果。 例如，使用固定大小的数组实现循环队列：当队尾到达数组末尾时，下一个元素可从数组开头继续存储。 123456while (i &amp;lt; arr.size()) &amp;#123;    cout &amp;lt;&amp;lt; arr[i] &amp;lt;&amp;lt; endl;    i = (i + 1) % arr.size();&amp;#125;  &amp;#x3D;&amp;#x3D;这段代码的关键在于取余运",
           date: "Thu Feb 05 2026 20:59:15 GMT+0800",
-          updated: "Tue Dec 22 2026 12:34:20 GMT+0800",
+          updated: "Wed Dec 23 2026 10:27:07 GMT+0800",
           cover: "/covers/furina-09.jpg",
         };
       </script>

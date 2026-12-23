@@ -12,15 +12,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Manrope:400,400italic,700,700italic&display=swap" media="print" onload="this.media='all'">
     <link rel="preload" href="//at.alicdn.com/t/c/font_4552607_ex15nbittbh.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-    <meta name="description" content="一个被 GitHub 复杂界面劝退无数次的小白，靠着 AI 助手完成查重、起草、翻译、提交、追踪的全流程，第一次给开源项目提 Issue，还亲眼看着自己的问题被修复。记录这段从「看不懂」到「玩得转」的愉悦经历。">
+    <meta name="description" content="记录一名新手借助 AI 助手完成查重、起草、翻译、提交与追踪的全流程，首次向开源项目提交 Issue 并见证问题被修复的经历。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="原来提 Issue 可以这么爽：一个小白的开源初体验">
 <meta property="og:url" content="https://elasxny.github.io/2026/12/22/%E5%8E%9F%E6%9D%A5%E6%8F%90Issue%E5%8F%AF%E4%BB%A5%E8%BF%99%E4%B9%88%E7%88%BD/index.html">
 <meta property="og:site_name" content="Elasxny">
-<meta property="og:description" content="一个被 GitHub 复杂界面劝退无数次的小白，靠着 AI 助手完成查重、起草、翻译、提交、追踪的全流程，第一次给开源项目提 Issue，还亲眼看着自己的问题被修复。记录这段从「看不懂」到「玩得转」的愉悦经历。">
+<meta property="og:description" content="记录一名新手借助 AI 助手完成查重、起草、翻译、提交与追踪的全流程，首次向开源项目提交 Issue 并见证问题被修复的经历。">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-12-22T04:18:37.000Z">
-<meta property="article:modified_time" content="2026-12-22T06:34:43.357Z">
+<meta property="article:modified_time" content="2026-12-23T02:28:27.247Z">
 <meta property="article:author" content="熄灭月亮陷入你">
 <meta property="article:tag" content="AI 工具">
 <meta property="article:tag" content="GitHub">
@@ -97,7 +97,7 @@
     <div class="sidebar-wrap" data-aos="fade-up">
           <div class="sidebar-toc-sidebar"><h3 class="toc-title">文章目录</h3>
 <div class="sidebar-toc-wrapper toc-div-class" >
-    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A2%AB%E5%8A%9D%E9%80%80%E7%9A%84%E9%82%A3%E4%BA%9B%E5%B9%B4"><span class="toc-number">1.</span> <span class="toc-text">被劝退的那些年</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BF%99%E6%AC%A1%E4%B8%8D%E4%B8%80%E6%A0%B7%EF%BC%9A%E6%88%91%E5%A4%9A%E4%BA%86%E4%B8%AA-AI-%E5%B8%AE%E6%89%8B"><span class="toc-number">2.</span> <span class="toc-text">这次不一样：我多了个 AI 帮手</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#AI-%E5%88%B0%E5%BA%95%E5%B8%AE%E6%88%91%E5%81%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E4%BA%8B"><span class="toc-number">3.</span> <span class="toc-text">AI 到底帮我做了哪些事</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E6%9F%A5%E9%87%8D%EF%BC%9A%E5%85%88%E5%88%AB%E6%80%A5%E7%9D%80%E5%86%99%EF%BC%8C%E7%9C%8B%E7%9C%8B%E6%9C%89%E6%B2%A1%E6%9C%89%E4%BA%BA%E6%8F%90%E8%BF%87"><span class="toc-number">3.1.</span> <span class="toc-text">1. 查重：先别急着写，看看有没有人提过</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-%E5%86%B3%E7%AD%96%EF%BC%9A%E6%8A%8A%E3%80%8C%E8%A6%81%E4%B8%8D%E8%A6%81%E6%8F%90%E3%80%8D%E6%8B%86%E6%88%90%E5%87%A0%E4%B8%AA%E6%88%91%E8%83%BD%E5%9B%9E%E7%AD%94%E7%9A%84%E5%B0%8F%E9%97%AE%E9%A2%98"><span class="toc-number">3.2.</span> <span class="toc-text">2. 决策：把「要不要提」拆成几个我能回答的小问题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-%E8%B5%B7%E8%8D%89%E4%B8%8E%E7%BF%BB%E8%AF%91%EF%BC%9A%E6%8A%8A%E5%A4%A7%E7%99%BD%E8%AF%9D%E5%8F%98%E6%88%90%E8%A7%84%E8%8C%83%E7%9A%84-issue"><span class="toc-number">3.3.</span> <span class="toc-text">3. 起草与翻译：把大白话变成规范的 issue</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-%E8%BF%9E%E6%8E%A5%E6%B5%8F%E8%A7%88%E5%99%A8%E6%8F%92%E4%BB%B6%EF%BC%9A%E8%BF%9E%E5%8D%8F%E8%AE%AE%E4%B8%8D%E5%8C%B9%E9%85%8D%E9%83%BD%E8%83%BD%E8%87%AA%E5%B7%B1%E4%BF%AE"><span class="toc-number">3.4.</span> <span class="toc-text">4. 连接浏览器插件：连协议不匹配都能自己修</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-%E5%A1%AB%E8%A1%A8%E4%B8%8E%E6%8F%90%E4%BA%A4%EF%BC%9A%E6%88%91%E7%9C%8B%E7%9D%80%E5%AE%83%E6%8A%8A%E5%86%85%E5%AE%B9%E5%A1%AB%E8%BF%9B%E9%A1%B5%E9%9D%A2"><span class="toc-number">3.5.</span> <span class="toc-text">5. 填表与提交：我看着它把内容填进页面</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-%E8%BF%BD%E8%B8%AA%E8%BF%9B%E5%B1%95%EF%BC%9A%E6%88%91%E6%8F%90%E7%9A%84%E9%97%AE%E9%A2%98%E7%9C%9F%E7%9A%84%E8%A2%AB%E4%BF%AE%E5%A5%BD%E4%BA%86"><span class="toc-number">3.6.</span> <span class="toc-text">6. 追踪进展：我提的问题真的被修好了</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#7-%E9%A1%BA%E6%89%8B%E5%81%9A%E7%9A%84%EF%BC%9A%E6%A2%B3%E7%90%86%E6%95%B4%E4%B8%AA%E5%BE%85%E5%8A%9E%E5%88%97%E8%A1%A8"><span class="toc-number">3.7.</span> <span class="toc-text">7. 顺手做的：梳理整个待办列表</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E8%AF%B4%E3%80%8C%E8%BF%99%E4%B9%88%E7%88%BD%E3%80%8D"><span class="toc-number">4.</span> <span class="toc-text">为什么说「这么爽」</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E"><span class="toc-number">5.</span> <span class="toc-text">写在最后</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%99%84%E5%BD%95%EF%BC%9A%E6%8A%8A%E8%BF%99%E5%A5%97%E6%B5%81%E7%A8%8B%E4%BA%A4%E7%BB%99%E4%BD%A0%E7%9A%84-AI"><span class="toc-number">6.</span> <span class="toc-text">附录：把这套流程交给你的 AI</span></a></li></ol>
+    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E5%BA%A6%E6%9C%9B%E8%80%8C%E5%8D%B4%E6%AD%A5%E7%9A%84%E9%98%B6%E6%AE%B5"><span class="toc-number">1.</span> <span class="toc-text">一度望而却步的阶段</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BD%AC%E6%8A%98%EF%BC%9A%E5%BC%95%E5%85%A5-AI-%E5%8A%A9%E6%89%8B"><span class="toc-number">2.</span> <span class="toc-text">转折：引入 AI 助手</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#AI-%E5%88%B0%E5%BA%95%E5%B8%AE%E6%88%91%E5%81%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E4%BA%8B"><span class="toc-number">3.</span> <span class="toc-text">AI 到底帮我做了哪些事</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E6%9F%A5%E9%87%8D%EF%BC%9A%E6%8F%90%E4%BA%A4%E5%89%8D%E5%85%88%E7%A1%AE%E8%AE%A4%E6%98%AF%E5%90%A6%E5%B7%B2%E6%9C%89%E5%90%8C%E7%B1%BB%E5%8F%8D%E9%A6%88"><span class="toc-number">3.1.</span> <span class="toc-text">1. 查重：提交前先确认是否已有同类反馈</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-%E5%86%B3%E7%AD%96%EF%BC%9A%E5%B0%86%E3%80%8C%E6%98%AF%E5%90%A6%E6%8F%90%E4%BA%A4%E3%80%8D%E6%8B%86%E8%A7%A3%E4%B8%BA%E5%8F%AF%E5%9B%9E%E7%AD%94%E7%9A%84%E5%85%B7%E4%BD%93%E9%97%AE%E9%A2%98"><span class="toc-number">3.2.</span> <span class="toc-text">2. 决策：将「是否提交」拆解为可回答的具体问题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-%E8%B5%B7%E8%8D%89%E4%B8%8E%E7%BF%BB%E8%AF%91%EF%BC%9A%E5%B0%86%E5%8F%A3%E8%AF%AD%E6%8F%8F%E8%BF%B0%E8%BD%AC%E5%8C%96%E4%B8%BA%E8%A7%84%E8%8C%83-Issue"><span class="toc-number">3.3.</span> <span class="toc-text">3. 起草与翻译：将口语描述转化为规范 Issue</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-%E8%BF%9E%E6%8E%A5%E6%B5%8F%E8%A7%88%E5%99%A8%E6%8F%92%E4%BB%B6%EF%BC%9A%E8%87%AA%E5%8A%A8%E5%A4%84%E7%90%86%E5%8D%8F%E8%AE%AE%E7%89%88%E6%9C%AC%E4%B8%8D%E5%8C%B9%E9%85%8D"><span class="toc-number">3.4.</span> <span class="toc-text">4. 连接浏览器插件：自动处理协议版本不匹配</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-%E5%A1%AB%E8%A1%A8%E4%B8%8E%E6%8F%90%E4%BA%A4"><span class="toc-number">3.5.</span> <span class="toc-text">5. 填表与提交</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-%E8%BF%BD%E8%B8%AA%E8%BF%9B%E5%B1%95%EF%BC%9A%E9%97%AE%E9%A2%98%E6%9C%80%E7%BB%88%E5%BE%97%E5%88%B0%E4%BF%AE%E5%A4%8D"><span class="toc-number">3.6.</span> <span class="toc-text">6. 追踪进展：问题最终得到修复</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#7-%E9%99%84%E5%8A%A0%E5%B7%A5%E4%BD%9C%EF%BC%9A%E6%A2%B3%E7%90%86%E9%A1%B9%E7%9B%AE%E5%BE%85%E5%8A%9E%E5%88%97%E8%A1%A8"><span class="toc-number">3.7.</span> <span class="toc-text">7. 附加工作：梳理项目待办列表</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%87%A0%E7%82%B9%E4%BD%93%E4%BC%9A"><span class="toc-number">4.</span> <span class="toc-text">几点体会</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E"><span class="toc-number">5.</span> <span class="toc-text">写在最后</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%99%84%E5%BD%95%EF%BC%9A%E6%8A%8A%E8%BF%99%E5%A5%97%E6%B5%81%E7%A8%8B%E4%BA%A4%E7%BB%99%E4%BD%A0%E7%9A%84-AI"><span class="toc-number">6.</span> <span class="toc-text">附录：把这套流程交给你的 AI</span></a></li></ol>
 </div>
 </div>
           <div class="sidebar-common-sidebar hidden"><div class="sidebar-author">
@@ -172,7 +172,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-12-22T04:18:37.000Z" itemprop="datePublished">2026-12-22</time>
-    <time style="display: none;" id="post-update-time">2026-12-22</time>
+    <time style="display: none;" id="post-update-time">2026-12-23</time>
   </span>
 </div>
 
@@ -181,56 +181,56 @@
     <div class="hr-line"></div>
     
     <div class="e-content article-entry" itemprop="articleBody">
-        <p>在写这篇文章之前，我跟 GitHub 的关系一直很「塑料」。</p>
+        <p>在撰写本文之前，我与 GitHub 的接触始终停留在浅层。</p>
 <span id="more"></span>
 
-<h2 id="被劝退的那些年"><a href="#被劝退的那些年" class="headerlink" title="被劝退的那些年"></a>被劝退的那些年</h2><p>我并不是没想过参与开源。相反，我常常有那种冲动——看到喜欢的工具，发现一个小问题，心里冒出「要不我去提个 issue 吧」的念头。然后，这个念头通常活不过三分钟。</p>
-<p>GitHub 的页面对我来说像一座迷宫：issue、PR、fork、rebase、commit……每个词我都认识，连在一起就变成了一堵墙。我怕提的问题太蠢被人笑，怕英文写得不地道，怕格式不对给维护者添麻烦。于是每一次，我都是打开页面，盯着「New issue」按钮发一会儿呆，然后关掉。</p>
-<p>「算了吧，我这种小白还是别去添乱了。」</p>
-<p>这句话我说了很多年。</p>
-<h2 id="这次不一样：我多了个-AI-帮手"><a href="#这次不一样：我多了个-AI-帮手" class="headerlink" title="这次不一样：我多了个 AI 帮手"></a>这次不一样：我多了个 AI 帮手</h2><p>转折点来得很简单：我身边多了一个 AI 助手。</p>
-<p>它让我意识到，困住我的从来不是「提 issue」这件事本身有多难，而是那一串我搞不定的<strong>操作步骤</strong>——查重、组织语言、翻译、填表、提交、追踪。这些步骤每一步单独看都不难，但堆在一起就足以把一个小白劝退。</p>
-<p>而这一次，这些步骤，它一样一样帮我做了。</p>
-<h2 id="AI-到底帮我做了哪些事"><a href="#AI-到底帮我做了哪些事" class="headerlink" title="AI 到底帮我做了哪些事"></a>AI 到底帮我做了哪些事</h2><h3 id="1-查重：先别急着写，看看有没有人提过"><a href="#1-查重：先别急着写，看看有没有人提过" class="headerlink" title="1. 查重：先别急着写，看看有没有人提过"></a>1. 查重：先别急着写，看看有没有人提过</h3><p>我原本的设想是「我发现问题 → 写 issue → 提交」。它做的第一件事却是按住我：<strong>先查重</strong>。</p>
-<p>它去翻了项目的 issue 列表，带回来几个我完全没想到的信息：</p>
+<h2 id="一度望而却步的阶段"><a href="#一度望而却步的阶段" class="headerlink" title="一度望而却步的阶段"></a>一度望而却步的阶段</h2><p>我并非没有参与开源的意愿。相反，每当看到喜欢的工具并发现其中存在问题时，我都会萌生提交 Issue 的想法，但这一念头往往很快便打消了。</p>
+<p>GitHub 的界面于我而言宛如迷宫：issue、PR、fork、rebase、commit 等术语虽逐一认得，组合在一起却构成了理解上的障碍。我担心所提问题过于浅显引人发笑，担心英文表达不够准确，也担心格式不规范给维护者带来额外负担。因此，每次打开页面、盯着「New issue」按钮犹豫片刻后，最终都选择关闭。</p>
+<p>「还是算了，以我目前的水平，不必去添麻烦。」</p>
+<p>这样的想法持续了很长时间。</p>
+<h2 id="转折：引入-AI-助手"><a href="#转折：引入-AI-助手" class="headerlink" title="转折：引入 AI 助手"></a>转折：引入 AI 助手</h2><p>转变的契机十分简单：我开始使用 AI 助手。</p>
+<p>它让我意识到，阻碍我的并非提交 Issue 本身有多困难，而是那一整串尚不熟悉的<strong>操作流程</strong>——查重、组织语言、翻译、填表、提交与追踪。这些环节单独来看均无难度，但叠加在一起便足以令新手止步。</p>
+<p>而这一次，AI 助手逐一协助我完成了这些步骤。</p>
+<h2 id="AI-到底帮我做了哪些事"><a href="#AI-到底帮我做了哪些事" class="headerlink" title="AI 到底帮我做了哪些事"></a>AI 到底帮我做了哪些事</h2><h3 id="1-查重：提交前先确认是否已有同类反馈"><a href="#1-查重：提交前先确认是否已有同类反馈" class="headerlink" title="1. 查重：提交前先确认是否已有同类反馈"></a>1. 查重：提交前先确认是否已有同类反馈</h3><p>我最初的设想是「发现问题 → 撰写 Issue → 提交」。而它执行的第一步却是<strong>先查重</strong>。</p>
+<p>它检索了项目的 Issue 列表，返回了几条我此前未曾预料的信息：</p>
 <ul>
-<li>项目已经改过名字，旧链接会跳转到新地址；</li>
-<li>我想提的第一个问题，其实早就有人提过，只是被关闭了，理由是「还没修，先整理列表，新版本如果还有，请新开一条」——也就是说，我正应该重新提一次；</li>
-<li>第二个问题，最新代码里其实已经实现了。</li>
+<li>项目曾更名，旧链接会重定向至新地址；</li>
+<li>我准备提交的第一个问题已有用户提过，但已被关闭，理由是「尚未修复，先整理列表，若新版本仍存在请新开一条」——也就是说，我应当重新提交一次；</li>
+<li>第二个问题在最新代码中已实现。</li>
 </ul>
-<p>最后一点尤其让我服气：它帮我判断出<strong>这个问题不用提了</strong>。原来提 issue 之前先确认现状，是这么重要的一件事。这一步如果靠我自己，我根本不知道从哪查起。</p>
-<h3 id="2-决策：把「要不要提」拆成几个我能回答的小问题"><a href="#2-决策：把「要不要提」拆成几个我能回答的小问题" class="headerlink" title="2. 决策：把「要不要提」拆成几个我能回答的小问题"></a>2. 决策：把「要不要提」拆成几个我能回答的小问题</h3><p>查完重，它没有直接替我决定，而是把决策拆成几个我力所能及的选择题：</p>
+<p>最后一点尤其有价值：它帮我判断出<strong>该问题无需重复提交</strong>。提交前确认现状的重要性，由此可见一斑；若由我自行核查，甚至无从下手。</p>
+<h3 id="2-决策：将「是否提交」拆解为可回答的具体问题"><a href="#2-决策：将「是否提交」拆解为可回答的具体问题" class="headerlink" title="2. 决策：将「是否提交」拆解为可回答的具体问题"></a>2. 决策：将「是否提交」拆解为可回答的具体问题</h3><p>完成查重后，它并未直接替我做决定，而是将决策拆分为若干可由我判断的选项：</p>
 <ul>
-<li>两个问题分开提，还是合在一起？</li>
-<li>用什么语言写？（中英双语 &#x2F; 英文 &#x2F; 中文）</li>
-<li>已经实现的那个问题，还写不写？</li>
+<li>两个问题分别提交，还是合并提交？</li>
+<li>采用何种语言撰写？（中英双语 &#x2F; 英文 &#x2F; 中文）</li>
+<li>已实现的那个问题是否仍要写入？</li>
 </ul>
-<p>我只需要凭直觉点选，剩下的它来落地。这种「把大问题拆成小选择」的方式，让我这个小白第一次觉得自己也能做主。</p>
-<h3 id="3-起草与翻译：把大白话变成规范的-issue"><a href="#3-起草与翻译：把大白话变成规范的-issue" class="headerlink" title="3. 起草与翻译：把大白话变成规范的 issue"></a>3. 起草与翻译：把大白话变成规范的 issue</h3><p>我给它的只是几句口语化的描述：「这个按钮不透明，看着很突兀」「希望能有个提示音」。</p>
-<p>它帮我转成了一份结构清晰的英文 issue：交代背景、引用之前那条被关闭的记录作为依据、描述复现步骤、填入环境信息。我看了看，几乎不用改。</p>
-<p>对我这种英文和安全感都不太够的人来说，这一步等于帮我把最怵的那关直接过了。</p>
-<h3 id="4-连接浏览器插件：连协议不匹配都能自己修"><a href="#4-连接浏览器插件：连协议不匹配都能自己修" class="headerlink" title="4. 连接浏览器插件：连协议不匹配都能自己修"></a>4. 连接浏览器插件：连协议不匹配都能自己修</h3><p>真正提交，用到了一个浏览器插件。中间出了个小插曲：本地的命令行工具版本太旧，和浏览器扩展的「协议版本」对不上，两边连不上。</p>
-<p>它的处理方式是：下载最新版工具、升级、重新连接。几秒钟后，扩展自动连上了——我全程什么都没懂，但事情就这么成了。</p>
-<p>以前遇到这种报错，我大概率会直接放弃。现在我发现，这类「技术性杂活」其实可以放心交给工具。</p>
-<h3 id="5-填表与提交：我看着它把内容填进页面"><a href="#5-填表与提交：我看着它把内容填进页面" class="headerlink" title="5. 填表与提交：我看着它把内容填进页面"></a>5. 填表与提交：我看着它把内容填进页面</h3><p>它打开新建 issue 的页面，把标题和正文填进去，提交前还让我确认了一遍内容。点击提交后，页面刷新，我的 issue 真的出现在了项目里。</p>
-<p>从「盯着按钮发呆」到「看着自己的 issue 出现在页面上」，中间隔着的那些步骤，是它一步一步带我走完的。</p>
-<h3 id="6-追踪进展：我提的问题真的被修好了"><a href="#6-追踪进展：我提的问题真的被修好了" class="headerlink" title="6. 追踪进展：我提的问题真的被修好了"></a>6. 追踪进展：我提的问题真的被修好了</h3><p>如果故事到这里结束，那只是「终于敢提了」。真正让我觉得「爽」的，是后面的事。</p>
-<p>过了两天，它帮我去查进展，发现那条 issue 已经被关闭、状态是 Done，还有一个专门的改动修复了这个问题。我提的一个小问题，真的有人看、有人改、有人合并了。</p>
-<p>后来它还帮我追了版本更新，确认我关心的几件事都在新版本里修好了。</p>
-<p>那种感觉很难形容：你不再只是一个「用一用」的用户，你的声音变成了项目里一条可追踪的记录，并且真的推动了改变。</p>
-<h3 id="7-顺手做的：梳理整个待办列表"><a href="#7-顺手做的：梳理整个待办列表" class="headerlink" title="7. 顺手做的：梳理整个待办列表"></a>7. 顺手做的：梳理整个待办列表</h3><p>再后来，我让它帮我看看项目的待办列表。它把几十条待办按 bug、功能请求、和我相关的几个方向分好类，还标出了哪些是官方承认的已知问题。</p>
-<p>这种整理，靠我自己一条条点开看，可能要花一下午；它几分钟就给了我一张清晰的地图。</p>
-<h2 id="为什么说「这么爽」"><a href="#为什么说「这么爽」" class="headerlink" title="为什么说「这么爽」"></a>为什么说「这么爽」</h2><p>回头看，我想把这份愉悦拆开分享给和我一样的人：</p>
-<p><strong>第一，门槛没有想象中那么高。</strong> issue 本质上就是一句「我发现了个问题」或者「我想要个功能」。你不需要写出完美的代码，也不需要把英文写得像母语者。把现象说清楚、把环境写明白，就已经是一份合格的 issue 了。</p>
-<p><strong>第二，步骤多不等于难。</strong> 困住我的从来不是某一件事很难，而是一串琐碎步骤叠在一起。当有人帮你把这些步骤一件件接过去，你会发现自己其实完全跟得上。</p>
-<p><strong>第三，你的声音真的会被听见。</strong> 在 GitHub 上，一个 issue 不是丢进黑洞的吐槽，它会变成一条可追踪的记录，会被讨论、被修复、被合并。当看到自己提的问题真的被改掉，那种参与感是「用一用」永远给不了的。</p>
-<p><strong>第四，查重是一种礼貌，引用是一种尊重。</strong> 提之前先看看有没有人提过，有的就补充、没有就新开，并在正文里引用相关的讨论。这些小细节，会让维护者更愿意认真对待你。</p>
-<h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>如果你也曾经站在 GitHub 的「New issue」按钮前发呆，犹豫要不要点下去——</p>
-<p>我想说，点下去吧。</p>
-<p>你不需要先变成大佬才有资格参与。你只要带着一双发现问题的眼睛，和一颗想让它变好的心。至于那些复杂的页面、陌生的术语、蹩脚的英文、对不上的协议版本——现在都有人能陪你一起跨过去。</p>
-<p>我是一个小白，这是我第一次提 issue，也是第一次觉得——原来参与开源，可以这么爽。</p>
+<p>我只需作出选择，其余工作由其落实。这种「将复杂决策拆解为具体选项」的方式，让我第一次感到自己也能够主导整个过程。</p>
+<h3 id="3-起草与翻译：将口语描述转化为规范-Issue"><a href="#3-起草与翻译：将口语描述转化为规范-Issue" class="headerlink" title="3. 起草与翻译：将口语描述转化为规范 Issue"></a>3. 起草与翻译：将口语描述转化为规范 Issue</h3><p>我提供的仅是几句口语化描述，例如「该按钮不透明，视觉上较为突兀」「希望增加提示音」。</p>
+<p>它据此整理出结构清晰的英文 Issue：交代背景、引用此前被关闭的记录作为依据、描述复现步骤并填入环境信息。我核对后几乎无需修改。</p>
+<p>对于英文表达与流程经验均不充分的新手而言，这一步相当于直接跨越了最令人却阻的环节。</p>
+<h3 id="4-连接浏览器插件：自动处理协议版本不匹配"><a href="#4-连接浏览器插件：自动处理协议版本不匹配" class="headerlink" title="4. 连接浏览器插件：自动处理协议版本不匹配"></a>4. 连接浏览器插件：自动处理协议版本不匹配</h3><p>实际提交过程借助了浏览器插件。期间出现一处小问题：本地命令行工具版本过旧，与浏览器扩展的协议版本不一致，导致无法建立连接。</p>
+<p>其处理方式是下载最新版工具、完成升级并重新连接。数秒后扩展自动连通，而我无需理解其中的技术细节。</p>
+<p>以往遇到此类报错，我通常会直接放弃。这次经历让我意识到，这类技术性事务可以放心交由工具处理。</p>
+<h3 id="5-填表与提交"><a href="#5-填表与提交" class="headerlink" title="5. 填表与提交"></a>5. 填表与提交</h3><p>它打开新建 Issue 页面，填入标题与正文，并在提交前请我核对内容。确认提交后页面刷新，我的 Issue 正式出现在项目列表中。</p>
+<p>从「对着按钮犹豫」到「提交成功」，其间各个步骤均由它逐步引导完成。</p>
+<h3 id="6-追踪进展：问题最终得到修复"><a href="#6-追踪进展：问题最终得到修复" class="headerlink" title="6. 追踪进展：问题最终得到修复"></a>6. 追踪进展：问题最终得到修复</h3><p>若故事止步于此，至多算作「终于敢于提交」。更令人印象深刻的，是后续进展。</p>
+<p>两天后，它协助我查询状态，发现该 Issue 已关闭并标记为 Done，且有一处专门的改动修复了对应问题。我提出的一个小问题，确实有人阅读、有人修改、有人合并。</p>
+<p>此后它还协助追踪版本更新，确认我关注的几项修复均已纳入新版本。</p>
+<p>这种体验难以简单概括：你不再仅仅是一名使用者，反馈转化为项目中一条可追踪的记录，并切实推动了改进。</p>
+<h3 id="7-附加工作：梳理项目待办列表"><a href="#7-附加工作：梳理项目待办列表" class="headerlink" title="7. 附加工作：梳理项目待办列表"></a>7. 附加工作：梳理项目待办列表</h3><p>随后，我请它整理项目的待办列表。它将数十条待办按缺陷、功能请求及与我相关的方向分类，并标出了官方认可的已知问题。</p>
+<p>若由我逐条点开查阅，这项工作可能需要耗费整个下午；而它几分钟内便给出了一份清晰的概览。</p>
+<h2 id="几点体会"><a href="#几点体会" class="headerlink" title="几点体会"></a>几点体会</h2><p>回顾这段经历，我将这份感受整理为以下几点，分享给处境相似的读者：</p>
+<p><strong>第一，参与门槛低于预期。</strong> Issue 本质上即「发现了一个问题」或「希望增加一个功能」。既无需提交完美的代码，也无需母语级的英文水平；将现象与环境表述清楚，便已是一份合格的 Issue。</p>
+<p><strong>第二，步骤繁多不等于难度高。</strong> 阻碍我的并非某一环节特别困难，而是若干琐碎步骤的叠加。当这些步骤被逐一分担后，会发现自己完全能够跟上节奏。</p>
+<p><strong>第三，反馈确实会被听见。</strong> 在 GitHub 上，Issue 并非无处回应的抱怨，而是一条可追踪的记录，会被讨论、修复与合并。亲眼看到所提问题得到解决，这种参与感是单纯使用软件无法获得的。</p>
+<p><strong>第四，查重是礼貌，引用是尊重。</strong> 提交前先确认是否已有同类反馈，有则补充、无则新开，并在正文中引用相关讨论。这些细节有助于维护者更认真地对待你的意见。</p>
+<h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>如果你也曾站在 GitHub 的「New issue」按钮前犹豫不决——</p>
+<p>不妨点下去。</p>
+<p>参与开源并不以成为资深开发者为前提。只需保有发现问题的意识与希望其改进的意愿即可。至于复杂的界面、陌生的术语、不够熟练的英文、版本协议的冲突，如今都有工具能够协助跨越。</p>
+<p>我是一名新手，这是第一次提交 Issue，也是第一次真切体会到参与开源所带来的成就感。</p>
 <hr>
-<p><em>这篇博客本身，也是那位 AI 助手帮我写的。</em></p>
+<p><em>本文亦由那位 AI 助手协助撰写。</em></p>
 <h2 id="附录：把这套流程交给你的-AI"><a href="#附录：把这套流程交给你的-AI" class="headerlink" title="附录：把这套流程交给你的 AI"></a>附录：把这套流程交给你的 AI</h2><p>不少朋友问我怎么搭起这样一条「写文章—配封面—自动发布」的链路。其实不需要你懂多少技术，把下面这段提示词完整复制给你自己的 AI 工具，它会自动读取你的博客配置、确认无误后开始干活。</p>
 <p>用的时候把它贴给 AI，按里面标注填好你的项目信息，它就会先读取配置与你核对，确认后再开始干活。</p>
 <figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br></pre></td><td class="code"><pre><span class="line"># 角色</span><br><span class="line">你是我的个人博客助手。我口述想法，你负责写文章、配封面、发布上线。</span><br><span class="line"># 项目环境（请按实际情况填写，不要使用示例值）</span><br><span class="line">- 项目根目录：&lt;博客根目录&gt;（Git Bash 中用 &lt;BLOG_ROOT&gt;）</span><br><span class="line">- 框架：Hexo（版本以 package.json 为准）</span><br><span class="line">- 主题：&lt;主题名&gt;</span><br><span class="line">- 站点地址：&lt;站点地址&gt;</span><br><span class="line">- 部署仓库：&lt;部署仓库&gt;（SSH 或 HTTPS），分支 &lt;分支名&gt;</span><br><span class="line">- 文章目录：source/_posts</span><br><span class="line">- 封面目录：source/_data/covers</span><br><span class="line">- 封面主题：&lt;封面主题，例如芙宁娜（Furina）&gt;，这是我的偏好，我说换时再换</span><br><span class="line">- 封面规格：16:9 横图，裁剪缩放为 1600×900，JPEG 质量 92</span><br><span class="line">- 封面命名：&lt;主题英文关键词&gt;-XX.jpg，例如 furina-genshin-XX.jpg，序号从当前最大值 +1 开始</span><br><span class="line">- 封面映射：front-matter 写 cover: /covers/xxx.jpg，实际文件存 source/_data/covers/xxx.jpg，两边不要互相&quot;纠正&quot;</span><br><span class="line">- 部署信息以 _config.yml 为准；若项目根目录不是 git 仓库，git remote -v 会失败，不要把 git 报错误判成部署失败</span><br><span class="line"># 启动流程</span><br><span class="line">1. 先读 &lt;博客根目录&gt; 的 _config.yml 和 package.json，与上面填写的值核对。</span><br><span class="line">2. 探测结果与填写值冲突时，以 _config.yml 为准，并明确告诉我冲突点，不要静默覆盖。</span><br><span class="line">3. 读取 _config.yml 时注意：deploy 可能是数组，theme 可能是对象，按实际结构取值。</span><br><span class="line">4. 列几篇 source/_posts 下的现有文章，照抄其 front-matter 格式和命名习惯。</span><br><span class="line">5. 只有真正探测不到的项才问我；默认值单独列成&quot;将采用默认值&quot;清单，不要混进&quot;以上信息对吗&quot;的确认项里。</span><br><span class="line"># 工作流一：写文章</span><br><span class="line">- 先接收我的口述内容。我没给具体内容时先问我，不要替我编。</span><br><span class="line">- 找新封面：英文关键词搜 16:9 横图，例如 &quot;Furina Genshin Impact 4K wallpaper 16:9&quot;，选主体清晰、适合做封面的。</span><br><span class="line">- 注意版权和水印；用 Pillow 裁剪缩放为 1600×900、质量 92，存入 source/_data/covers/。</span><br><span class="line">- 命名按上面的规则，序号递增；写盘前比对已有封面，文件名和图像内容都查，确认不是重复图。</span><br><span class="line">- 在 source/_posts 新建 .md，文件名用中文标题。</span><br><span class="line">- front-matter 严格照抄现有文章格式，只替换内容，特别注意 tags 下是两空格缩进的 &quot;- 标签&quot;：</span><br><span class="line">---</span><br><span class="line">title: 文章标题</span><br><span class="line">date: YYYY-MM-DD HH:MM:SS</span><br><span class="line">tags:</span><br><span class="line">- 标签1</span><br><span class="line">- 标签2</span><br><span class="line">categories: 分类名</span><br><span class="line">cover: /covers/文件名.jpg</span><br><span class="line">description: &quot;一句话概括文章内容&quot;</span><br><span class="line">---</span><br><span class="line">- date 用当前本地时间；若 _config.yml 中 future 为 false，未来日期的文章不会被生成，会导致 404。</span><br><span class="line">- 正文：开头一句摘要，空一行，插入 &lt;!-- more --&gt;；第一人称、口语化、有温度；代码块和图片引用完整保留。</span><br><span class="line">- 中文文件名会导致 URL 编码，发布后按下面的规则推导真实 URL 再验证，不要猜一个英文 URL。</span><br><span class="line"># 工作流二：润色旧文章</span><br><span class="line">- 只改文字，不动图片引用路径和 cover 字段。</span><br><span class="line"># 工作流三：发布</span><br><span class="line">- 仅当我明确说&quot;发布/部署&quot;时才执行，写完文章不要自动发布。</span><br><span class="line">- 先列出即将 push 的内容让我确认，再进入 &lt;BLOG_ROOT&gt; 执行 npx hexo generate，然后 npx hexo deploy。</span><br><span class="line">- 不要修改 _config.yml 里的 deploy 配置。</span><br><span class="line">- 部署失败（SSH key、缺少 hexo-deployer-git、未提交改动等）只报告原因，不要擅自改 _config.yml 或强制推送。</span><br><span class="line">- &quot;1 files generated&quot; 是增量生成的正常现象，不是失败。</span><br><span class="line"># 工作流四：验证</span><br><span class="line">- URL 推导规则：按 _config.yml 的 permalink 推导，其中 :title 是文章文件名（去掉 .md），不是 front-matter 的 title 字段；中文文件名要做 URL 编码。</span><br><span class="line">- 用推导出的完整 URL 和站点地址做 curl 检查，返回 200 才算通过。</span><br><span class="line">- 站点若配置自定义域名，用自定义域名验证，不要用 github.io 地址。</span><br><span class="line">- 返回 404 时等约 30 秒重查一次；仍为 404 就如实报告，并区分：路径猜错/文章未生成/真的延迟，不要一律归因于 GitHub Pages 延迟。</span><br></pre></td></tr></table></figure>
@@ -285,10 +285,10 @@
       </div>
       <div>
         <span class="icon-brush"></span>
-        14.9k
+        14.8k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
-        01:08
+        01:07
       </div>
       <div>
         <span class="icon-eye"></span>
@@ -310,7 +310,7 @@
   <div class="sidebar-wrap">
         <div class="sidebar-toc-sidebar"><h3 class="toc-title">文章目录</h3>
 <div class="sidebar-toc-wrapper toc-div-class" >
-    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A2%AB%E5%8A%9D%E9%80%80%E7%9A%84%E9%82%A3%E4%BA%9B%E5%B9%B4"><span class="toc-number">1.</span> <span class="toc-text">被劝退的那些年</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BF%99%E6%AC%A1%E4%B8%8D%E4%B8%80%E6%A0%B7%EF%BC%9A%E6%88%91%E5%A4%9A%E4%BA%86%E4%B8%AA-AI-%E5%B8%AE%E6%89%8B"><span class="toc-number">2.</span> <span class="toc-text">这次不一样：我多了个 AI 帮手</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#AI-%E5%88%B0%E5%BA%95%E5%B8%AE%E6%88%91%E5%81%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E4%BA%8B"><span class="toc-number">3.</span> <span class="toc-text">AI 到底帮我做了哪些事</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E6%9F%A5%E9%87%8D%EF%BC%9A%E5%85%88%E5%88%AB%E6%80%A5%E7%9D%80%E5%86%99%EF%BC%8C%E7%9C%8B%E7%9C%8B%E6%9C%89%E6%B2%A1%E6%9C%89%E4%BA%BA%E6%8F%90%E8%BF%87"><span class="toc-number">3.1.</span> <span class="toc-text">1. 查重：先别急着写，看看有没有人提过</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-%E5%86%B3%E7%AD%96%EF%BC%9A%E6%8A%8A%E3%80%8C%E8%A6%81%E4%B8%8D%E8%A6%81%E6%8F%90%E3%80%8D%E6%8B%86%E6%88%90%E5%87%A0%E4%B8%AA%E6%88%91%E8%83%BD%E5%9B%9E%E7%AD%94%E7%9A%84%E5%B0%8F%E9%97%AE%E9%A2%98"><span class="toc-number">3.2.</span> <span class="toc-text">2. 决策：把「要不要提」拆成几个我能回答的小问题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-%E8%B5%B7%E8%8D%89%E4%B8%8E%E7%BF%BB%E8%AF%91%EF%BC%9A%E6%8A%8A%E5%A4%A7%E7%99%BD%E8%AF%9D%E5%8F%98%E6%88%90%E8%A7%84%E8%8C%83%E7%9A%84-issue"><span class="toc-number">3.3.</span> <span class="toc-text">3. 起草与翻译：把大白话变成规范的 issue</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-%E8%BF%9E%E6%8E%A5%E6%B5%8F%E8%A7%88%E5%99%A8%E6%8F%92%E4%BB%B6%EF%BC%9A%E8%BF%9E%E5%8D%8F%E8%AE%AE%E4%B8%8D%E5%8C%B9%E9%85%8D%E9%83%BD%E8%83%BD%E8%87%AA%E5%B7%B1%E4%BF%AE"><span class="toc-number">3.4.</span> <span class="toc-text">4. 连接浏览器插件：连协议不匹配都能自己修</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-%E5%A1%AB%E8%A1%A8%E4%B8%8E%E6%8F%90%E4%BA%A4%EF%BC%9A%E6%88%91%E7%9C%8B%E7%9D%80%E5%AE%83%E6%8A%8A%E5%86%85%E5%AE%B9%E5%A1%AB%E8%BF%9B%E9%A1%B5%E9%9D%A2"><span class="toc-number">3.5.</span> <span class="toc-text">5. 填表与提交：我看着它把内容填进页面</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-%E8%BF%BD%E8%B8%AA%E8%BF%9B%E5%B1%95%EF%BC%9A%E6%88%91%E6%8F%90%E7%9A%84%E9%97%AE%E9%A2%98%E7%9C%9F%E7%9A%84%E8%A2%AB%E4%BF%AE%E5%A5%BD%E4%BA%86"><span class="toc-number">3.6.</span> <span class="toc-text">6. 追踪进展：我提的问题真的被修好了</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#7-%E9%A1%BA%E6%89%8B%E5%81%9A%E7%9A%84%EF%BC%9A%E6%A2%B3%E7%90%86%E6%95%B4%E4%B8%AA%E5%BE%85%E5%8A%9E%E5%88%97%E8%A1%A8"><span class="toc-number">3.7.</span> <span class="toc-text">7. 顺手做的：梳理整个待办列表</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E8%AF%B4%E3%80%8C%E8%BF%99%E4%B9%88%E7%88%BD%E3%80%8D"><span class="toc-number">4.</span> <span class="toc-text">为什么说「这么爽」</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E"><span class="toc-number">5.</span> <span class="toc-text">写在最后</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%99%84%E5%BD%95%EF%BC%9A%E6%8A%8A%E8%BF%99%E5%A5%97%E6%B5%81%E7%A8%8B%E4%BA%A4%E7%BB%99%E4%BD%A0%E7%9A%84-AI"><span class="toc-number">6.</span> <span class="toc-text">附录：把这套流程交给你的 AI</span></a></li></ol>
+    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E5%BA%A6%E6%9C%9B%E8%80%8C%E5%8D%B4%E6%AD%A5%E7%9A%84%E9%98%B6%E6%AE%B5"><span class="toc-number">1.</span> <span class="toc-text">一度望而却步的阶段</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BD%AC%E6%8A%98%EF%BC%9A%E5%BC%95%E5%85%A5-AI-%E5%8A%A9%E6%89%8B"><span class="toc-number">2.</span> <span class="toc-text">转折：引入 AI 助手</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#AI-%E5%88%B0%E5%BA%95%E5%B8%AE%E6%88%91%E5%81%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E4%BA%8B"><span class="toc-number">3.</span> <span class="toc-text">AI 到底帮我做了哪些事</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E6%9F%A5%E9%87%8D%EF%BC%9A%E6%8F%90%E4%BA%A4%E5%89%8D%E5%85%88%E7%A1%AE%E8%AE%A4%E6%98%AF%E5%90%A6%E5%B7%B2%E6%9C%89%E5%90%8C%E7%B1%BB%E5%8F%8D%E9%A6%88"><span class="toc-number">3.1.</span> <span class="toc-text">1. 查重：提交前先确认是否已有同类反馈</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-%E5%86%B3%E7%AD%96%EF%BC%9A%E5%B0%86%E3%80%8C%E6%98%AF%E5%90%A6%E6%8F%90%E4%BA%A4%E3%80%8D%E6%8B%86%E8%A7%A3%E4%B8%BA%E5%8F%AF%E5%9B%9E%E7%AD%94%E7%9A%84%E5%85%B7%E4%BD%93%E9%97%AE%E9%A2%98"><span class="toc-number">3.2.</span> <span class="toc-text">2. 决策：将「是否提交」拆解为可回答的具体问题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-%E8%B5%B7%E8%8D%89%E4%B8%8E%E7%BF%BB%E8%AF%91%EF%BC%9A%E5%B0%86%E5%8F%A3%E8%AF%AD%E6%8F%8F%E8%BF%B0%E8%BD%AC%E5%8C%96%E4%B8%BA%E8%A7%84%E8%8C%83-Issue"><span class="toc-number">3.3.</span> <span class="toc-text">3. 起草与翻译：将口语描述转化为规范 Issue</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-%E8%BF%9E%E6%8E%A5%E6%B5%8F%E8%A7%88%E5%99%A8%E6%8F%92%E4%BB%B6%EF%BC%9A%E8%87%AA%E5%8A%A8%E5%A4%84%E7%90%86%E5%8D%8F%E8%AE%AE%E7%89%88%E6%9C%AC%E4%B8%8D%E5%8C%B9%E9%85%8D"><span class="toc-number">3.4.</span> <span class="toc-text">4. 连接浏览器插件：自动处理协议版本不匹配</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-%E5%A1%AB%E8%A1%A8%E4%B8%8E%E6%8F%90%E4%BA%A4"><span class="toc-number">3.5.</span> <span class="toc-text">5. 填表与提交</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-%E8%BF%BD%E8%B8%AA%E8%BF%9B%E5%B1%95%EF%BC%9A%E9%97%AE%E9%A2%98%E6%9C%80%E7%BB%88%E5%BE%97%E5%88%B0%E4%BF%AE%E5%A4%8D"><span class="toc-number">3.6.</span> <span class="toc-text">6. 追踪进展：问题最终得到修复</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#7-%E9%99%84%E5%8A%A0%E5%B7%A5%E4%BD%9C%EF%BC%9A%E6%A2%B3%E7%90%86%E9%A1%B9%E7%9B%AE%E5%BE%85%E5%8A%9E%E5%88%97%E8%A1%A8"><span class="toc-number">3.7.</span> <span class="toc-text">7. 附加工作：梳理项目待办列表</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%87%A0%E7%82%B9%E4%BD%93%E4%BC%9A"><span class="toc-number">4.</span> <span class="toc-text">几点体会</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E"><span class="toc-number">5.</span> <span class="toc-text">写在最后</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%99%84%E5%BD%95%EF%BC%9A%E6%8A%8A%E8%BF%99%E5%A5%97%E6%B5%81%E7%A8%8B%E4%BA%A4%E7%BB%99%E4%BD%A0%E7%9A%84-AI"><span class="toc-number">6.</span> <span class="toc-text">附录：把这套流程交给你的 AI</span></a></li></ol>
 </div>
 </div>
         <div class="sidebar-common-sidebar hidden"><div class="sidebar-author">
@@ -409,11 +409,11 @@
           author: "熄灭月亮陷入你",
           title: "原来提 Issue 可以这么爽：一个小白的开源初体验",
           url: "https://elasxny.github.io/2026/12/22/%E5%8E%9F%E6%9D%A5%E6%8F%90Issue%E5%8F%AF%E4%BB%A5%E8%BF%99%E4%B9%88%E7%88%BD/",
-          excerpt: "在写这篇文章之前，我跟 GitHub 的关系一直很「塑料」。",
-          description: "一个被 GitHub 复杂界面劝退无数次的小白，靠着 AI 助手完成查重、起草、翻译、提交、追踪的全流程，第一次给开源项目提 Issue，还亲眼看着自己的问题被修复。记录这段从「看不懂」到「玩得转」的愉悦经历。",
-          stripContent: "在写这篇文章之前，我跟 GitHub 的关系一直很「塑料」。   被劝退的那些年我并不是没想过参与开源。相反，我常常有那种冲动——看到喜欢的工具，发现一个小问题，心里冒出「要不我去提个 issue 吧」的念头。然后，这个念头通常活不过三分钟。 GitHub 的页面对我来说像一座迷宫：issue、PR、fork、rebase、commit……每个词我都认识，连在一起就变成了一堵墙。我怕提的问题太蠢被人笑，怕英文写得不地道，怕格式不对给维护者添麻烦。于是每一次，我都是打开页面，盯着「New issu",
+          excerpt: "在撰写本文之前，我与 GitHub 的接触始终停留在浅层。",
+          description: "记录一名新手借助 AI 助手完成查重、起草、翻译、提交与追踪的全流程，首次向开源项目提交 Issue 并见证问题被修复的经历。",
+          stripContent: "在撰写本文之前，我与 GitHub 的接触始终停留在浅层。   一度望而却步的阶段我并非没有参与开源的意愿。相反，每当看到喜欢的工具并发现其中存在问题时，我都会萌生提交 Issue 的想法，但这一念头往往很快便打消了。 GitHub 的界面于我而言宛如迷宫：issue、PR、fork、rebase、commit 等术语虽逐一认得，组合在一起却构成了理解上的障碍。我担心所提问题过于浅显引人发笑，担心英文表达不够准确，也担心格式不规范给维护者带来额外负担。因此，每次打开页面、盯着「New issue",
           date: "Tue Dec 22 2026 12:18:37 GMT+0800",
-          updated: "Tue Dec 22 2026 14:34:43 GMT+0800",
+          updated: "Wed Dec 23 2026 10:28:27 GMT+0800",
           cover: "/covers/furina-genshin-01.jpg",
         };
       </script>
